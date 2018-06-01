@@ -2,8 +2,8 @@
  * Authentication API
      * [Request an Access Token][RequestanAccessToken]
  * Study List
-     * [Study List][StudyList]
-     * [Study Metadata][StudyMetadata]
+     * [Get a list of studies][StudyList]
+     * [Get metadata for a study][StudyMetadata]
  * Working with the Inbox
      * [Give a user access to a study][Send-Study]
      * [Give a user access to a specific series][Send-Series]
