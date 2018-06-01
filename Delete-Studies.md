@@ -1,6 +1,4 @@
-## Removes a study from the user's *Inbox*
-
-Relinquishes access to all series in the specified study.
+Removes a study from the user's *Inbox* by relinquishes access to all series in the specified study.
 
 **URL** : `/users/{user}/studies/{StudyInstanceUID}/series/{SeriesInstanceUID}`
 
