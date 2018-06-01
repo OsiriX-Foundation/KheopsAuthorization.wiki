@@ -2,7 +2,7 @@
 
 Relinquishes access to the specified series.
 
-**URL** : `/users/{user}/studies/{StudyInstanceUID}series/{SeriesInstanceUID}`
+**URL** : `/users/{user}/studies/{StudyInstanceUID}/series/{SeriesInstanceUID}`
 
 **Method** : `DELETE`
 
