@@ -1,4 +1,4 @@
-# Removes a specific series from the user's *Inbox*
+## Removes a specific series from the user's *Inbox*
 
 Relinquishes access to the specified series.
 
