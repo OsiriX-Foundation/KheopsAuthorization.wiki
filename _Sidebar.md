@@ -8,7 +8,7 @@
      * [Give a user access to a study][Send-Study]
      * [Give a user access to a specific series][Send-Series]
      * [Remove a study from the Inbox][Delete-Study]
-     * [Remove a specific series from the Inbox][]
+     * [Remove a specific series from the Inbox][Delete-Series]
  * DICOMweb Capability Tokens
  * Webhooks
  * Working with Albums
