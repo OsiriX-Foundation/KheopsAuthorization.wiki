@@ -41,7 +41,7 @@ User authentication is out of the scope of the *Authorization Server*. The *Auth
 
 Based on this assertion, or an *Authorization Server* provided *Capability Token*, the user can use this API to obtain *Access Tokens* that can then be used to access secured resources on this server and on the DICOMweb server.
 
-* [Request Access Token](docs/post_token.md) : `POST /token`
+* [[Request an Access Token|Request an Access Token]] : `POST /token`
 
 ## Study List
 
@@ -49,14 +49,14 @@ Since the DICOMWeb server doesnot keep a stateful representation of which users 
 
 APIs used to request a list of studies are based on QIDO-RS. Only subset of the QIDO specification is implemented.
 
-* [Get a list of studies](get_users_studies.md) : `GET /users/{user}/studies` <br>
+* [[Get a list of studies|Study List]] : `GET /users/{user}/studies` <br>
 *Requires an Access Token with the user as the sub claim.*
 
     Without specific non-QIDO parameters, this resource will return all studies the user has access to, including the user's *Inbox*, and all studies within *Albums* the user has access to.
     
 Study-level metadata WADO-RS queries follow the WADO-RS specification.
 
-* [Get metadata for a study](get_users_study_metadata.md) : `GET /{user}/studies/{studyInstanceUID}/metadata` <br>
+* [[Get metadata for a study|Study Metadata]] : `GET /{user}/studies/{studyInstanceUID}/metadata` <br>
 *Requires an Access Token with the user as the sub claim.*
 
    Will return metadata for the series the user has access to.
@@ -65,12 +65,12 @@ Study-level metadata WADO-RS queries follow the WADO-RS specification.
 
 While these resources are very similar in appearance to STOR-RS resources, they don't accept DICOM objects, and should be considered to be entirely different.
 
-* [Give a user access to a study](put_users_studies.md) : `PUT /users/{user}/studies/{StudyInstanceUID}`<br>
+* [[Give a user access to a study|Send Study]] : `PUT /users/{user}/studies/{StudyInstanceUID}`<br>
 *Requires an Access Token with a sub claim that specifies a user who has access to at least one series in the study.*
 
     This resource can be used by a user that has access to at least one series of the specified study to share all accessible series with another user.
 
-* [Give a user access to a specific series](put_users_studies_series.md) : `PUT /users/{user}/studies/{StudyInstanceUID}/series/{SeriesInstanceUID}`<br>
+* [[Give a user access to a specific series|Send Series]] : `PUT /users/{user}/studies/{StudyInstanceUID}/series/{SeriesInstanceUID}`<br>
 *Requires an Access Token with a sub claim of a user that has access to the specified series, or an Access Token with the user as the sub claim.*
 
     This resource can be used by a user that has access to a series to send the series to another user.
@@ -78,7 +78,7 @@ While these resources are very similar in appearance to STOR-RS resources, they 
     Alternatively, this resource can be used by a user to claim access to a series UID that is unknown to the authorization server. The user will then be able to get an Access Token that can be used to do an STOW-RS to the DICOMweb server.
 
 
-* [Remove a study from the Inbox](delete_users_studies.md)  : `DELETE /users/{user}/studies/{StudyInstanceIUD}` <br>
+* [[Remove a study from the Inbox|Delete study]]  : `DELETE /users/{user}/studies/{StudyInstanceIUD}` <br>
 *Requires an Access Token with the user as the sub claim.*
 
     Relinquishes access to all series in the specified study.
