@@ -78,12 +78,12 @@ While these resources are very similar in appearance to STOR-RS resources, they 
     Alternatively, this resource can be used by a user to claim access to a series UID that is unknown to the authorization server. The user will then be able to get an Access Token that can be used to do an STOW-RS to the DICOMweb server.
 
 
-* [Remove a study from the *Inbox*](delete_users_studies.md)  : `DELETE /users/{user}/studies/{StudyInstanceIUD}` <br>
+* [Remove a study from the Inbox](delete_users_studies.md)  : `DELETE /users/{user}/studies/{StudyInstanceIUD}` <br>
 *Requires an Access Token with the user as the sub claim.*
 
     Relinquishes access to all series in the specified study.
 
-* [Remove a specific series from the *Inbox*](delete_users_studies_series.md)  : `DELETE /users/{user}/studies/{StudyInstanceIUD}/series/{SeriesInstanceUID}` <br>
+* [[Remove a specific series from the Inbox|Delete Series]] : `DELETE /users/{user}/studies/{StudyInstanceIUD}/series/{SeriesInstanceUID}` <br>
 *Requires an Access Token with the user as the sub claim.*
 
     Relinquishes access to the specified series.
