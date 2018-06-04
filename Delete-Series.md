@@ -16,7 +16,7 @@ If the bearer token has user as the *sub*.
 
 **Error Response**
 
-If StudyInstanceUID and/or SeriesInstanceUID are not a valid UID:
+If *StudyInstanceUID* and/or *SeriesInstanceUID* are not a valid UID:
 
 * **Status** : `400 Bad Request`
 
