@@ -14,7 +14,7 @@ If the bearer token has user as the *sub*.
 
 **Error Response**
 
-If validation of the token fails:
+If *StudyInstanceUID* is not a valid UID
 
 * **Status** : `400 Bad Request`
 
@@ -25,3 +25,8 @@ If no authentication token is supplied: (Don't forget to return the WWW-authenti
 If the bearer token does not have the user as the *sub* claim.
 
 * **Status** : `403 Forbidden`
+
+If the user have no access to any study with the given *StudyInstanceUID*.
+
+* **Status** : `404 Not Found`
+
