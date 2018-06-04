@@ -28,6 +28,6 @@ If the bearer token does not have the user as the *sub* claim.
 
 * **Status** : `403 Forbidden`
 
-If the user have no access to any study/series with the given StudyInstanceUID/SeriesInstanceUID.
+If the user have no access to any study/series with the given *StudyInstanceUID*/*SeriesInstanceUID*.
 
 * **Status** : `404 Not Found`
