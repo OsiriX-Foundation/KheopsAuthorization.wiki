@@ -54,6 +54,24 @@ Example:
 
 And finally the HMAC signature. 
 
+**Superuser JWT Tokens**
+
+Tokens signed using the Superuser HMAC secret will have the following claims:
+
+- sub
+- email
+- issuer
+
+For example:
+
+```json
+{
+  "sub": "104391482349171837576",
+  "email": "spalte@naturalimage.ch",
+  "iss": "authorization.kheops.online",
+}
+```
+
 ***
 
 **URL** : `/token`
