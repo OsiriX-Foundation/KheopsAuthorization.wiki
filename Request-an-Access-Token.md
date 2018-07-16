@@ -40,13 +40,9 @@ Example:
 
 ```json
 {
-    "iss": "auth.kheops.io",
     "sub": "spalte@naturalimage.ch",
     "aud": "https://dicom.kheops.ch", 
     "exp": 1300819380,
-    "nbf": 1300819380,
-    "iat": 1300819380,
-    "jti": 4957823,
     "study_uid": "1.3.46.670589.11.1.5.0.7116.2012100313043060185",
     "series_uid": "2.16.840.1.113669.632.20.1211.10000098591"
 }
