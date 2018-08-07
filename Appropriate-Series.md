@@ -1,4 +1,4 @@
-This resource can be used by a user that has access to a series to send the series to another user.
+This resource can be used by a user to claim access to a series UID that is unknown to the authorization server. The user will then be able to get an Access Token that can be used to do an STOW-RS to the DICOMweb server.
 
 **URL** : `/studies/{StudyInstanceUID}/series/{SeriesInstanceUID}`
 
