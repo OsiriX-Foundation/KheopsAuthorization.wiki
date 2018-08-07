@@ -70,12 +70,14 @@ While these resources are very similar in appearance to STOR-RS resources, they 
 
     This resource can be used by a user that has access to at least one series of the specified study to share all accessible series with another user.
 
-* [[Give a user access to a specific series|Send Series]] : `PUT /users/{user}/studies/{StudyInstanceUID}/series/{SeriesInstanceUID}`<br>
+* [[Give a user access to a specific series|Send Series]] : `PUT /studies/{StudyInstanceUID}/series/{SeriesInstanceUID}/users/{user}`<br>
 *Requires an Access Token with a sub claim of a user that has access to the specified series, or an Access Token with the user as the sub claim.*
 
     This resource can be used by a user that has access to a series to send the series to another user.
 
-    Alternatively, this resource can be used by a user to claim access to a series UID that is unknown to the authorization server. The user will then be able to get an Access Token that can be used to do an STOW-RS to the DICOMweb server.
+* [[Give a user access to a specific series|Send Series]] : `PUT /studies/{StudyInstanceUID}/series/{SeriesInstanceUID}`<br>
+*Requires an Access Token with a sub claim of a user that has access to the specified series, or an Access Token with the user as the sub claim.*
+    This resource is used by a user to claim access to a series UID that is unknown to the authorization server. The user will then be able to get an Access Token that can be used to do an STOW-RS to the DICOMweb server.
 
 
 * [[Remove a study from the Inbox|Delete study]]  : `DELETE /studies/{StudyInstanceIUD}` <br>
