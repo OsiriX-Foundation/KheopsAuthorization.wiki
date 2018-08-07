@@ -4,7 +4,7 @@ Used to get a study metadata for a given user. This API should conform to WADO-R
 
 This 
 
-***URL*** : `/users/{user}/studies/{StudyInstanceUID}/metadata`
+***URL*** : `/studies/{StudyInstanceUID}/metadata`
 
 **Method** : `GET`
 
