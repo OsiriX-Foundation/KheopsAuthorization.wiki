@@ -3,7 +3,7 @@ Used to get a list of studies for a given user. This API should conform to QIDO-
 
 The original implementation will only support a very limited subset of parameters. Future versions may implement more options  
 
-***URL*** : `/users/{user}/studies`
+***URL*** : `/studies`
 
 **Method** : `GET`
 
@@ -32,6 +32,7 @@ Only accept the follwing QIDO-RS parameters
 
 * `limit={limit}`
 * `offset={offset}`
+* `fuzzymatching={true/false}` by default : false
 
 Custom Parameters
 *Not yet implemented*
