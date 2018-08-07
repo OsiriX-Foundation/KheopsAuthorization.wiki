@@ -49,14 +49,14 @@ Since the DICOMWeb server doesnot keep a stateful representation of which users 
 
 APIs used to request a list of studies are based on QIDO-RS. Only subset of the QIDO specification is implemented.
 
-* [[Get a list of studies|Study List]] : `GET /users/{user}/studies` <br>
+* [[Get a list of studies|Study List]] : `GET /studies` <br>
 *Requires an Access Token with the user as the sub claim.*
 
     Without specific non-QIDO parameters, this resource will return all studies the user has access to, including the user's *Inbox*, and all studies within *Albums* the user has access to.
     
 Study-level metadata WADO-RS queries follow the WADO-RS specification.
 
-* [[Get metadata for a study|Study Metadata]] : `GET /{user}/studies/{studyInstanceUID}/metadata` <br>
+* [[Get metadata for a study|Study Metadata]] : `GET /studies/{studyInstanceUID}/metadata` <br>
 *Requires an Access Token with the user as the sub claim.*
 
    Will return metadata for the series the user has access to.
