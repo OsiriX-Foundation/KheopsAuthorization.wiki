@@ -65,7 +65,7 @@ Study-level metadata WADO-RS queries follow the WADO-RS specification.
 
 While these resources are very similar in appearance to STOR-RS resources, they don't accept DICOM objects, and should be considered to be entirely different.
 
-* [[Give a user access to a study|Send Study]] : `PUT /users/{user}/studies/{StudyInstanceUID}`<br>
+* [[Give a user access to a study|Send Study]] : `PUT /studies/{StudyInstanceUID}/users/{user}`<br>
 *Requires an Access Token with a sub claim that specifies a user who has access to at least one series in the study.*
 
     This resource can be used by a user that has access to at least one series of the specified study to share all accessible series with another user.
