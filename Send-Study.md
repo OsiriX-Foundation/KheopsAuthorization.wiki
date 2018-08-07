@@ -1,7 +1,7 @@
 This resource can be used by a user that has access to at least one series of the specified study to share all accessible series with another user.
 
 
-**URL** : `/users/{user}/studies/{StudyInstanceUID}`
+**URL** : `/studies/{StudyInstanceUID}/users/{user}`
 
 **Method** : `PUT`
 
