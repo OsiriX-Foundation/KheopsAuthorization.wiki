@@ -65,17 +65,17 @@ Study-level metadata WADO-RS queries follow the WADO-RS specification.
 
 While these resources are very similar in appearance to STOR-RS resources, they don't accept DICOM objects, and should be considered to be entirely different.
 
-* [[Give a user access to a study|Send Study]] : `PUT /studies/{StudyInstanceUID}/users/{user}`<br>
+* [[Give a user access to a study (send)|Send Study]] : `PUT /studies/{StudyInstanceUID}/users/{user}`<br>
 *Requires an Access Token with a sub claim that specifies a user who has access to at least one series in the study.*
 
     This resource can be used by a user that has access to at least one series of the specified study to share all accessible series with another user.
 
-* [[Give a user access to a specific series|Send Series]] : `PUT /studies/{StudyInstanceUID}/series/{SeriesInstanceUID}/users/{user}`<br>
+* [[Give a user access to a specific series (send)|Send Series]] : `PUT /studies/{StudyInstanceUID}/series/{SeriesInstanceUID}/users/{user}`<br>
 *Requires an Access Token with a sub claim of a user that has access to the specified series, or an Access Token with the user as the sub claim.*
 
     This resource can be used by a user that has access to a series to send the series to another user.
 
-* [[Give a user access to a specific series|Appropriate Series]] : `PUT /studies/{StudyInstanceUID}/series/{SeriesInstanceUID}`<br>
+* [[Give a user access to a specific series (appropriate)|Appropriate Series]] : `PUT /studies/{StudyInstanceUID}/series/{SeriesInstanceUID}`<br>
 *Requires an Access Token with a sub claim of a user that has access to the specified series, or an Access Token with the user as the sub claim.*
 
     This resource can be used by a user to claim access to a series UID that is unknown to the authorization server. The user will then be able to get an Access Token that can be used to do an STOW-RS to the DICOMweb server.
