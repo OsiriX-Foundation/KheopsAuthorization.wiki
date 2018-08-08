@@ -121,6 +121,9 @@ The *Authentication Server* will need to implement webhooks in order to accompli
 
 Albums are groups of studies. 
 
+* [Get a list of albums]() : `GET /albums` <br>
+*Requires an Access Token with the user as the sub claim.*
+
 * [Create an album]() : `POST /albums` <br>
 *Requires an Access Token with a *user* specified as the sub claim.*
 
