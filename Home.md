@@ -131,7 +131,7 @@ Albums are groups of series.
 
     The user who creates the album is automatically set as admin.
 
-* [Delete an album]() : `DELETE /albums/{album}` <br>
+* [[Delete an album|Delete ]] : `DELETE /albums/{album}` <br>
 *Requires an Access Token with admin access to the album.*
 
 * [Add a study]() : `PUT/studies/{StudyInstanceIUD}/albums/{album}` <br>
