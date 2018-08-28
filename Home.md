@@ -134,7 +134,7 @@ Albums are groups of series.
 * [[Delete an album|Delete an Album]] : `DELETE /albums/{album}` <br>
 *Requires an Access Token with admin access to the album.*
 
-* [Add a study]() : `PUT/studies/{StudyInstanceIUD}/albums/{album}` <br>
+* [[Add a study]]() : `PUT/studies/{StudyInstanceIUD}/albums/{album}` <br>
 *Requires an Access Token with admin access to the album or with write permission.*
 
 * [Remove a study]() : `DELETE /studies/{StudyInstanceIUD}/albums/{album}` <br>
@@ -142,10 +142,10 @@ Albums are groups of series.
 
 * Retrieve studies using the study list resource.
 
-* [Add a user]() : `PUT /albums/{album}/users/{user}` <br>
+* [Add an user]() : `PUT /albums/{album}/users/{user}` <br>
 *Requires an Access Token with admin access to the album or with "addUser" permission.*
 
-* [Remove a user]() : `DELETE /albums/{album}/users/{user}` <br>
+* [Remove an user]() : `DELETE /albums/{album}/users/{user}` <br>
 *Requires an Access Token with admin access to the album, or an Access Token with the **user** as the sub claim.*
 
 * [Get a list of users]() : `GET /albums/{album}/users` <br>
@@ -166,5 +166,5 @@ Albums are groups of series.
 * [Post a comment]() : `POST /albums/{album}/comments` <br>
 *Requires an Access Token with admin access to the album or with "writeComment" permission.*
 
-* [Get comments]() : `GET /albums/{album}/comments` <br>
+* [Get a list of comments]() : `GET /albums/{album}/comments` <br>
 *Requires an Access Token with access to the album.*
