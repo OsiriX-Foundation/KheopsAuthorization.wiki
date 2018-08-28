@@ -1,0 +1,31 @@
+Used to downdrade an admin to user to an album. For downgrade an admin, the calling user must be an admin.
+If the calling user and the user are the same, it's an auto-downgrade.
+
+***URL*** : `/album/{album}/users{user}/admin`
+
+**Method** : `DELETE`
+
+**Auth Required** : Authorization with a JWT Bearer token with the user as the *sub* claim.
+The user must be an admin of the `{album}`.
+
+**Headers**
+
+* `Accept` : If present, require that this value be `application/json`
+
+**Success Response**
+
+* **Status** : `204 No Content`
+
+A JSON 
+ADD SAMPLE
+
+**Error Response**
+
+If the calling user is not an admin.
+
+* **Status** : `403 Forbidden`
+
+If the user is not found
+If the album is not found
+
+* **Status** : `404 Not Found`
