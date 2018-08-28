@@ -1,0 +1,25 @@
+Used to add a series. For adding a series, the user must be an admin or an user with "addSeries" permission.
+
+***URL*** : `/studies/{StudyInstanceIUD}/series/{SeriesInstanceIUD}/albums/{album}`
+
+**Method** : `PUT`
+
+**Auth Required** : Authorization with a JWT Bearer token with the user as the *sub* claim.
+The user must an admin or an user with "addSeries" permission.
+
+**Success Response**
+
+* **Status** : `201 Created`
+
+**Error Response**
+
+If the user is not an admin or an user with "addSeries" permission.
+
+* **Status** : `403 Forbidden`
+
+If the user is not found.<br>
+If the album pk does not exist.<br>
+If the user is not a memeber of the album.<br>
+If the series is not present.
+
+* **Status** : `404 Not Found`
