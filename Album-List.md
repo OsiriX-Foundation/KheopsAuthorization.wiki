@@ -43,7 +43,7 @@ If Queries Parameters are incorrect.
 
 * **Status** : `400 Bad Request`
 
-If the user was not found
+If the user is not found
 
 * **Status** : `404 Not Found`
 
