@@ -134,7 +134,7 @@ Albums are groups of series.
 * [[Delete an album|Delete an Album]] : `DELETE /albums/{album}` <br>
 *Requires an Access Token with admin access to the album.*
 
-* [[Add a study]]() : `PUT/studies/{StudyInstanceIUD}/albums/{album}` <br>
+* [Add a study]() : `PUT/studies/{StudyInstanceIUD}/albums/{album}` <br>
 *Requires an Access Token with admin access to the album or with write permission.*
 
 * [Remove a study]() : `DELETE /studies/{StudyInstanceIUD}/albums/{album}` <br>
