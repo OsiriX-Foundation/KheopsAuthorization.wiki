@@ -120,7 +120,7 @@ The *Authentication Server* will need to implement webhooks in order to accompli
 
 Albums are groups of series. 
 
-* [Get a list of albums]() : `GET /albums` <br>
+* [Get a list of albums|Album List] : `GET /albums` <br>
 *Requires an Access Token with the user as the sub claim.*
 
 * [Get metadata for an album]() : `GET /albums{album}` <br>
