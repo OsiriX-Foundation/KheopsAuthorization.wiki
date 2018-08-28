@@ -1,1 +1,32 @@
-k
+Used to add a study. For adding a study, the user must be an admin or an user with "addSeries" permission.
+
+***URL*** : `/studies/{StudyInstanceIUD}/albums/{album}`
+
+**Method** : `PUT`
+
+**Auth Required** : Authorization with a JWT Bearer token with the user as the *sub* claim.
+The user must an admin or an user with "removeSeries" permission.
+
+**URL Parameters**
+
+* `from_album_pk={album_pk}`
+* `from_inbox={true/false}`
+
+Use **only one** of these two parameters for specify the source of the study
+
+**Success Response**
+
+* **Status** : `201 Created`
+
+**Error Response**
+
+If the user is not an admin or an user with "addSeries" permission.
+
+* **Status** : `403 Forbidden`
+
+If the user is not found.<br>
+If the album pk does not exist.<br>
+If the user is not a memeber of the album.<br>
+If the study is not present in the source.
+
+* **Status** : `404 Not Found`
