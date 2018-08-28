@@ -142,16 +142,16 @@ Albums are groups of series.
 
 * Retrieve studies using the study list resource.
 
-* [[Add an User|Add an User]] : `PUT /albums/{album}/users/{user}` <br>
+* [[Add an user|Add an User]] : `PUT /albums/{album}/users/{user}` <br>
 *Requires an Access Token with admin access to the album or with "addUser" permission.*
 
-* [[Remove an User|Remove an User]] : `DELETE /albums/{album}/users/{user}` <br>
+* [[Remove an user|Remove an User]] : `DELETE /albums/{album}/users/{user}` <br>
 *Requires an Access Token with admin access to the album, or an Access Token with the **user** as the sub claim.*
 
-* [[Get the list of Users|Get the list of Users]] : `GET /albums/{album}/users` <br>
+* [[Get the list of users|Get the list of Users]] : `GET /albums/{album}/users` <br>
 *Requires an Access Token with access to the album.*
 
-* [[Upgrade an user to Admin|Upgrade an user to Admin]] : `PUT /albums/{album}/users/{user}/admin` <br>
+* [[Upgrade an user to admin|Upgrade an user to Admin]] : `PUT /albums/{album}/users/{user}/admin` <br>
 *Requires an Access Token with admin access to the album.*
 
 * [[Downgrade an admin to User|Downgrade an admin to User]] : `DELETE /albums/{album}/users/{user}/admin` <br>
