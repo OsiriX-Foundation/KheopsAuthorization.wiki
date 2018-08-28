@@ -1,6 +1,6 @@
 Used to get all comments (private and public) about an album. For getting comments, the user must be a memeber of the album.
 
-***URL*** : `/album/{album}/comments`
+***URL*** : `/album/{album}/event`
 
 **Method** : `GET`
 
