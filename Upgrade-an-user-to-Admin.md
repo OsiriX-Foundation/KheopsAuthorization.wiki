@@ -1,0 +1,30 @@
+Used to add an admin or upgrade an user to admin to an album. For adding an admin, the calling user must be an admin.
+
+***URL*** : `/album/{album}/users{user}/admin`
+
+**Method** : `PUT`
+
+**Auth Required** : Authorization with a JWT Bearer token with the user as the *sub* claim.
+The user must be an admin of the `{album}`.
+
+**Headers**
+
+* `Accept` : If present, require that this value be `application/json`
+
+**Success Response**
+
+* **Status** : `200 OK`
+
+A JSON 
+ADD SAMPLE
+
+**Error Response**
+
+If the calling user is not an admin.
+
+* **Status** : `403 Forbidden`
+
+If the user is not found
+If the album is not found
+
+* **Status** : `404 Not Found`
