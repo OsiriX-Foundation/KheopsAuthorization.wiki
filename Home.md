@@ -166,5 +166,5 @@ Albums are groups of series.
 * [[Post a comment|Post a comment]] : `POST /albums/{album}/comments` <br>
 *Requires an Access Token with admin access to the album or with "writeComment" permission.*
 
-* [[Get a list of comments|Get a list of comments]] : `GET /albums/{album}/comments` <br>
+* [[Get a list of events (comments and mutations)|Get a list of events (comments and mutations)]] : `GET /albums/{album}/events` <br>
 *Requires an Access Token with access to the album.*
