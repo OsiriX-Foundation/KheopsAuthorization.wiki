@@ -12,14 +12,14 @@ Used to create an new album. When a user create a new album, he is automatically
 
 **URL Parameters**
 
-* `name={name}`
-* `description={description}`
-* `addUser={true/false}` by default : false
-* `downloadSeries={true/false}` by default : true
-* `sendSeries={true/false}` by default : true
-* `deleteSeries={true/false}` by default : false
-* `addSeries={true/false}` by default : true
-* `writeComments={true/false}` by default : true
+* `name={name}` (Optional)
+* `description={description}` (Optional)
+* `addUser={true/false}` by default : false (Optional)
+* `downloadSeries={true/false}` by default : true (Optional)
+* `sendSeries={true/false}` by default : true (Optional)
+* `deleteSeries={true/false}` by default : false (Optional)
+* `addSeries={true/false}` by default : true (Optional)
+* `writeComments={true/false}` by default : true (Optional)
 
 **Success Response**
 
