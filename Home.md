@@ -140,6 +140,9 @@ Albums are groups of series.
 * [[Remove a study|Remove a study]] : `DELETE /studies/{StudyInstanceIUD}/albums/{album}` <br>
 *Requires an Access Token with admin access to the album or with write permission.*
 
+* [[Remove a series|Remove a series]] : `DELETE /studies/{StudyInstanceIUD}/series/{SeriesInstanceIUD}/albums/{album}` <br>
+*Requires an Access Token with admin access to the album or with write permission.*
+
 * Retrieve studies using the study list resource.
 
 * [[Add an user|Add an User]] : `PUT /albums/{album}/users/{user}` <br>
