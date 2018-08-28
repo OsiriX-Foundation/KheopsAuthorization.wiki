@@ -5,7 +5,7 @@ Used to add a study. For adding a study, the user must be an admin or an user wi
 **Method** : `PUT`
 
 **Auth Required** : Authorization with a JWT Bearer token with the user as the *sub* claim.
-The user must an admin or an user with "removeSeries" permission.
+The user must an admin or an user with "addSeries" permission.
 
 **URL Parameters**
 
