@@ -5,7 +5,7 @@ Used to get a specific album
 **Method** : `GET`
 
 **Auth Required** : Authorization with a JWT Bearer token with the user as the *sub* claim.
-The user must be an admin or an user of the album.
+The user must be an admin or an user of the `{album}`.
 
 **Headers**
 
