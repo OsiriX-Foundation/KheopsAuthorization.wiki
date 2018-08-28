@@ -126,7 +126,7 @@ Albums are groups of series.
 * [[Get metadata for an album|Get an Album]] : `GET /albums/{album}` <br>
 *Requires an Access Token with the user as the sub claim. The user must be an user or an admin.*
 
-* [Create an album]() : `POST /albums` <br>
+* [[Create an album|Create an album]] : `POST /albums` <br>
 *Requires an Access Token with a *user* specified as the sub claim.*
 
     The user who creates the album is automatically set as admin.
