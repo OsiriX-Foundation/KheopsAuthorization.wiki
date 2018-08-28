@@ -134,37 +134,37 @@ Albums are groups of series.
 * [[Delete an album|Delete an Album]] : `DELETE /albums/{album}` <br>
 *Requires an Access Token with admin access to the album.*
 
-* [Add a study]() : `PUT/studies/{StudyInstanceIUD}/albums/{album}` <br>
+* [[Add a study|Add a study]] : `PUT/studies/{StudyInstanceIUD}/albums/{album}` <br>
 *Requires an Access Token with admin access to the album or with write permission.*
 
-* [Remove a study]() : `DELETE /studies/{StudyInstanceIUD}/albums/{album}` <br>
+* [[Remove a study|Add a study]] : `DELETE /studies/{StudyInstanceIUD}/albums/{album}` <br>
 *Requires an Access Token with admin access to the album or with write permission.*
 
 * Retrieve studies using the study list resource.
 
-* [Add an user]() : `PUT /albums/{album}/users/{user}` <br>
+* [[Add an User|Add an User]] : `PUT /albums/{album}/users/{user}` <br>
 *Requires an Access Token with admin access to the album or with "addUser" permission.*
 
-* [Remove an user]() : `DELETE /albums/{album}/users/{user}` <br>
+* [[Remove an User|Remove an User]] : `DELETE /albums/{album}/users/{user}` <br>
 *Requires an Access Token with admin access to the album, or an Access Token with the **user** as the sub claim.*
 
-* [Get a list of users]() : `GET /albums/{album}/users` <br>
+* [[Get the list of Users|Get the list of Users]] : `GET /albums/{album}/users` <br>
 *Requires an Access Token with access to the album.*
 
-* [Upgrade an user to admin]() : `PUT /albums/{album}/users/{user}/admin` <br>
+* [[Upgrade an user to Admin|Upgrade an user to Admin]] : `PUT /albums/{album}/users/{user}/admin` <br>
 *Requires an Access Token with admin access to the album.*
 
-* [Downgrade an admin to user]() : `DELETE /albums/{album}/users/{user}/admin` <br>
+* [[Downgrade an admin to User|Downgrade an admin to User]] : `DELETE /albums/{album}/users/{user}/admin` <br>
 *Requires an Access Token with admin access to the album.*
 
-* [Add an album to favorites]() : `PUT/albums/{album}/favorites` <br>
+* [[Add an album to favorites|Add an album to favorites]] : `PUT/albums/{album}/favorites` <br>
 *Requires an Access Token with access to the album.*
 
-* [Remove an album from favorites]() : `DELETE /albums/{album}/favorites` <br>
+* [[Remove an album from favorites|Remove an album from favorites]] : `DELETE /albums/{album}/favorites` <br>
 *Requires an Access Token with access to the album.*
 
-* [Post a comment]() : `POST /albums/{album}/comments` <br>
+* [[Post a comment|Post a comment]] : `POST /albums/{album}/comments` <br>
 *Requires an Access Token with admin access to the album or with "writeComment" permission.*
 
-* [Get a list of comments]() : `GET /albums/{album}/comments` <br>
+* [[Get a list of comments|Get a list of comments]] : `GET /albums/{album}/comments` <br>
 *Requires an Access Token with access to the album.*
