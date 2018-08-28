@@ -2,8 +2,6 @@ Used to get a specific album
 
 ***URL*** : `/album/{album}`
 
-{album} = album_PK
-
 **Method** : `GET`
 
 **Auth Required** : Authorization with a JWT Bearer token with the user as the *sub* claim.
