@@ -117,12 +117,14 @@ The *Authentication Server* will need to implement webhooks in order to accompli
 
 ## Working with *Albums*
 
-*Not yet implemented*
 
-Albums are groups of studies. 
+Albums are groups of series. 
 
 * [Get a list of albums]() : `GET /albums` <br>
 *Requires an Access Token with the user as the sub claim.*
+
+* [Get metadata for an album]() : `GET /albums{album}` <br>
+*Requires an Access Token with the user as the sub claim. The user must be an user or an admin.*
 
 * [Create an album]() : `POST /albums` <br>
 *Requires an Access Token with a *user* specified as the sub claim.*
@@ -132,16 +134,16 @@ Albums are groups of studies.
 * [Delete an album]() : `DELETE /albums/{album}` <br>
 *Requires an Access Token with admin access to the album.*
 
-* [Add a study]() : `PUT /albums/{album}/studies/{StudyInstanceIUD}` <br>
-*Requires an Access Token with admin access to the album.*
+* [Add a study]() : `PUT/studies/{StudyInstanceIUD}/albums/{album}` <br>
+*Requires an Access Token with admin access to the album or with write permission.*
 
-* [Remove a study]() : `DELETE /albums/{album}/studies/{StudyInstanceIUD}` <br>
-*Requires an Access Token with admin access to the album.*
+* [Remove a study]() : `DELETE /studies/{StudyInstanceIUD}/albums/{album}` <br>
+*Requires an Access Token with admin access to the album or with write permission.*
 
 * Retrieve studies using the study list resource.
 
 * [Add a user]() : `PUT /albums/{album}/users/{user}` <br>
-*Requires an Access Token with admin access to the album.*
+*Requires an Access Token with admin access to the album or with "addUser" permission.*
 
 * [Remove a user]() : `DELETE /albums/{album}/users/{user}` <br>
 *Requires an Access Token with admin access to the album, or an Access Token with the **user** as the sub claim.*
@@ -149,5 +151,14 @@ Albums are groups of studies.
 * [Get a list of users]() : `GET /albums/{album}/users` <br>
 *Requires an Access Token with access to the album.*
 
-* [Upgrade a user to admin]() : `PUT /albums/{album}/users/{user}/admin` <br>
+* [Upgrade an user to admin]() : `PUT /albums/{album}/users/{user}/admin` <br>
 *Requires an Access Token with admin access to the album.*
+
+* [Downgrade an admin to user]() : `DELETE /albums/{album}/users/{user}/admin` <br>
+*Requires an Access Token with admin access to the album.*
+
+* [Add an album to favorites]() : `PUT/albums/{album}/favorites` <br>
+*Requires an Access Token with access to the album.*
+
+* [Remove an album from favorites]() : `DELETE /albums/{album}/favorites` <br>
+*Requires an Access Token with access to the album.*
