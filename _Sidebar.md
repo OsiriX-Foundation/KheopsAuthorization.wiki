@@ -14,6 +14,7 @@
  * [Webhooks][webhooks]
  * [Working with Albums][working-with-albums]
      * [[Album List|Album List]]
+     * [[Get an Album|Get an Album]]
 
 
 [home]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki
