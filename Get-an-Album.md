@@ -24,8 +24,9 @@ If Queries Parameters are incorrect.
 
 * **Status** : `400 Bad Request`
 
-If the user is not found
-If the album is not found
+If the user is not found.<br>
+If the album pk does not exist.<br>
+If the user is not a memeber of the album.
 
 * **Status** : `404 Not Found`
 
