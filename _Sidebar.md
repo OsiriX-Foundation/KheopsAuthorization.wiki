@@ -17,6 +17,17 @@
      * [[Get an Album|Get an Album]]
      * [[Create an album|Create an album]]
      * [[Delete an album|Delete an album]]
+     * [[Add a study|Add a study]]
+     * [[Remove a study|Add a study]]
+     * [[Add an User|Add an User]]
+     * [[Remove an User|Remove an User]]
+     * [[Get the list of Users|Get the list of Users]]
+     * [[Upgrade an user to Admin|Upgrade an user to Admin]]
+     * [[Downgrade an admin to User|Downgrade an admin to User]]
+     * [[Add an album to favorites|Add an album to favorites]]
+     * [[Remove an album from favorites|Remove an album from favorites]]
+     * [[Post a comment|Post a comment]]
+     * [[Get a list of comments|Get a list of comments]]
 
 
 [home]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki
