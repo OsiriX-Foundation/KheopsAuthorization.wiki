@@ -16,6 +16,7 @@
      * [[Album List|Album List]]
      * [[Get an Album|Get an Album]]
      * [[Create an album|Create an album]]
+     * [[Delete an album|Delete an album]]
 
 
 [home]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki
