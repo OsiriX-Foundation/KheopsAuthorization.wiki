@@ -137,7 +137,7 @@ Albums are groups of series.
 * [[Add a study|Add a study]] : `PUT/studies/{StudyInstanceIUD}/albums/{album}` <br>
 *Requires an Access Token with admin access to the album or with write permission.*
 
-* [[Remove a study|Add a study]] : `DELETE /studies/{StudyInstanceIUD}/albums/{album}` <br>
+* [[Remove a study|Remove a study]] : `DELETE /studies/{StudyInstanceIUD}/albums/{album}` <br>
 *Requires an Access Token with admin access to the album or with write permission.*
 
 * Retrieve studies using the study list resource.
