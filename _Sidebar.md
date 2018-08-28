@@ -13,6 +13,7 @@
  * [DICOMweb Capability Tokens][dicomweb-capability-tokens]
  * [Webhooks][webhooks]
  * [Working with Albums][working-with-albums]
+     * [[Album List|Album List]]
 
 
 [home]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki
