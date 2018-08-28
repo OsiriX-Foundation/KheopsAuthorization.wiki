@@ -27,7 +27,7 @@
      * [[Add an album to favorites|Add an album to favorites]]
      * [[Remove an album from favorites|Remove an album from favorites]]
      * [[Post a comment|Post a comment]]
-     * [[Get a list of comments|Get a list of comments]]
+     * [[Get a list of events (comments and mutations)¬Get a list of events (comments and mutations)]]
 
 
 [home]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki
