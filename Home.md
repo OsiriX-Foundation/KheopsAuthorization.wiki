@@ -162,3 +162,9 @@ Albums are groups of series.
 
 * [Remove an album from favorites]() : `DELETE /albums/{album}/favorites` <br>
 *Requires an Access Token with access to the album.*
+
+* [Post a comment]() : `POST /albums/{album}/comments` <br>
+*Requires an Access Token with admin access to the album or with "writeComment" permission.*
+
+* [Get comments]() : `GET /albums/{album}/comments` <br>
+*Requires an Access Token with access to the album.*
