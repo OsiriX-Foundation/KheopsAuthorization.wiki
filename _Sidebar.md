@@ -18,6 +18,7 @@
      * [[Create an album|Create an album]]
      * [[Delete an album|Delete an album]]
      * [[Add a study|Add a study]]
+     * [[Add a series|Add a series]]
      * [[Remove a study|Remove a study]]
      * [[Remove a series|Remove a series]]
      * [[Add an User|Add an User]]
