@@ -7,6 +7,13 @@ This resource can be used by a user that has access to at least one series of th
 
 **Auth Required** : Requires an Access Token with a *sub* claim that specifies a user that has access to at least on series in the study.
 
+**URL Parameters**
+
+* `from_album_pk={album_pk}`
+* `from_inbox={true/false}`
+
+Use **only one** of these two parameters for specify the source of the study
+
 
 **Success Response**
 
