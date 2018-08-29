@@ -18,6 +18,6 @@ ADD SAMPLE
 
 If the user is not found.<br>
 If the album pk does not exist.<br>
-If the user is not a memeber of the album.
+If the user is not a member of the album.
 
 * **Status** : `404 Not Found`
