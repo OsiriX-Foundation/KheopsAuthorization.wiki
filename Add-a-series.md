@@ -19,7 +19,7 @@ If the user is not an admin or an user with "addSeries" permission.
 
 If the user is not found.<br>
 If the album pk does not exist.<br>
-If the user is not a memeber of the album.<br>
+If the user is not a member of the album.<br>
 If the series is not present.
 
 * **Status** : `404 Not Found`
