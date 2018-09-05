@@ -9,8 +9,7 @@ This resource can be used by a user that has access to at least one series of th
 
 **URL Parameters**
 
-* `from_album_pk={album_pk}`
-* `from_inbox={true/false}`
+* `from_album_pk={album_pk}` if null = from inbox
 
 Use **only one** of these two parameters for specify the source of the study
 
