@@ -8,7 +8,7 @@ This
 
 **Method** : `GET`
 
-**Query Parameter**
+**URL Parameters**
 
 * `album={album_pk}` (Optional)
 * `inbox={boolean}` (Optional)
