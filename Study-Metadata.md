@@ -8,4 +8,10 @@ This
 
 **Method** : `GET`
 
+**Query Parameter**
+
+* `album={album_pk}` (Optional)
+* `inbox={boolean}` (Optional)
+If album and inbox are null, the send request send all studies from inbox and all albums.
+
 **Auth Required** : Authorization with a JWT Bearer token with the user as the *sub* claim.
