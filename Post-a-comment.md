@@ -14,8 +14,7 @@ The user must be am admin or an user with "comments" permission.
 **URL Parameters**
 
 * `comment={comment}`
-* `private={true/false}` by default : false (Optional)
-  * `user={user}` used only if private = true
+* `to_user={user}` if set : the comment is private else, it's a public comment
 
 **Success Response**
 
