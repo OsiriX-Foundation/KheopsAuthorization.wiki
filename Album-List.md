@@ -33,9 +33,28 @@ Used to get a list of albums for a given user.
 * **Status** : `200 OK`
 
 Header `X-Total-Count` contains the total number of albums to which the user has access 
-
-A JSON 
-ADD SAMPLE
+```json
+[
+    {
+        "pk": 2,
+        "name": "album name",
+        "description": "some description",
+        "created_time": "2018-08-12T08:22:31",
+        "last_event_time": "2018-09-21T09:38:42",
+        "number_of_users": 5,
+        "number_of_comments": 17,
+        "number_of_studies": 12,
+        "add_user": false,
+        "download_series": true,
+        "send_series": true,
+        "delete_series": false,
+        "add_series": true,
+        "write_comments": true,
+        "is_favorite": false
+    },
+    {...}
+]
+```
 
 **Error Response**
 
