@@ -9,10 +9,7 @@ The user must be a member of the album.
 
 **Success Response**
 
-* **Status** : `200 OK`
-
-A JSON 
-ADD SAMPLE
+* **Status** : `204 NO CONTENT`
 
 **Error Response**
 
