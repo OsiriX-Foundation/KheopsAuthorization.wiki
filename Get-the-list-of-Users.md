@@ -15,8 +15,15 @@ The user must be an admin or an user with "addUser" permission of the `{album}`.
 
 * **Status** : `200 OK`
 
-A JSON 
-ADD SAMPLE
+```json
+[
+    {
+        "user_name": "user@domain.com",
+        "is_admin": false
+   },
+   {...}
+]
+```
 
 **Error Response**
 
