@@ -40,7 +40,9 @@ Used to create an new album. When a user create a new album, he is automatically
     "delete_series": false,
     "add_series": true,
     "write_comments": true,
-    "is_favorite": false
+    "is_favorite": false,
+    "notification_new_series": true,
+    "notification_new_comment": true
 }
 ```
 **Error Response**
