@@ -16,8 +16,12 @@ The user must be an admin of the `{album}`.
 
 * **Status** : `204 No Content`
 
-A JSON 
-ADD SAMPLE
+```json
+{
+    "user_name": "user@domain.com",
+    "is_admin": false
+}
+```
 
 **Error Response**
 
