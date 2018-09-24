@@ -31,7 +31,9 @@ The user must be an admin or an user of the `{album}`.
     "delete_series": false,
     "add_series": true,
     "write_comments": true,
-    "is_favorite": false
+    "is_favorite": false,
+        "notification_new_series": true,
+        "notification_new_comment": true
 }
 ```
 
