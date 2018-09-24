@@ -13,14 +13,7 @@ The user must be an admin of the `{album}`.
 
 **Success Response**
 
-* **Status** : `200 OK`
-
-```json
-{
-    "user_name": "user@domain.com",
-    "is_admin": true
-}
-```
+* **Status** : `201 CREATED`
 
 **Error Response**
 
