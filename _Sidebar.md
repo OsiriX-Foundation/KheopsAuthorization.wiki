@@ -16,6 +16,7 @@
      * [[Album List|Album List]]
      * [[Get an Album|Get an Album]]
      * [[Create an album|Create an album]]
+     * [[Edit an album|Edit an album]]
      * [[Delete an album|Delete an album]]
      * [[Add a study|Add a study]]
      * [[Add a series|Add a series]]
