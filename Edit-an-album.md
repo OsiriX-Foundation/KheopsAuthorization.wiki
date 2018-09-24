@@ -40,7 +40,9 @@ Used to edit an album (only for an admin).
     "delete_series": false,
     "add_series": true,
     "write_comments": true,
-    "is_favorite": false
+    "is_favorite": false,
+    "notification_new_series": true,
+    "notification_new_comment": true
 }
 ```
 **Error Response**
