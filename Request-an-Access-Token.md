@@ -35,6 +35,7 @@ Private claims
 - study_uid (UID) `Optional: Gives access to the study on the DICOMweb server`
 - series_uid (UID) `Optional: Gives access to the series on the DICOMweb server`
 - capability (boolean) `Gives access to the capability resources`
+- 
 
 Example:
 
@@ -78,23 +79,30 @@ For example:
 
 Note that the `Content-Type` must be `application/x-www-form-urlencoded`
 
+Pass the seriesInstanceUID and StudyInstanceUID scopes if this token will be used to access image data via WADO on the DICOMweb Server.
+
 For SAML Assertions
 
 * `grant_type` : "urn:ietf:params:oauth:grant-type:saml2-bearer" *required*
 * `assertion` : SAML assertion *required*
 * `scope` : UIDs of the study and series *optional*<br>
-Pass the Study UID URN as the scope if this token will be used to access image data via WADO-RS or STOR-RS on the DICOMweb Server.
 
 For JWT tokens
 
 * `grant_type` : "urn:ietf:params:oauth:grant-type:jwt-bearer" *required*
 * `assertion` : JWT token *required*
 * `scope` : UIDs of the study and series *optional*<br>
-Pass the seriesInstanceUID scope if this token will be used to access image data via WADO-RS or STOR-RS on the DICOMweb Server.
 
 For *Capability Tokens*
 * `grant_type` : "urn:x-kheops:params:oauth:grant-type:capability" *required*
 * `assertion` : Capability Token *required*
+* `scope` : UIDs of the study and series *optional*<br>
+
+
+For *Unknown Bearer Tokens*
+When the caller doesn't know if the token is a capability token or a JWT
+* `grant_type` : "urn:x-kheops:params:oauth:grant-type:unknown-bearer" *required*
+* `assertion` : The Bearer Token *required*
 * `scope` : UIDs of the study and series *optional*<br>
 
 **Success Response**
