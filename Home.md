@@ -131,6 +131,9 @@ Albums are groups of series.
 
     The user who creates the album is automatically set as admin.
 
+* [[Edit an album|Edit an album]] : `PATCH/albums/{album}` <br>
+*Requires an Access Token with a *user* specified as the sub claim.*
+
 * [[Delete an album|Delete an Album]] : `DELETE /albums/{album}` <br>
 *Requires an Access Token with admin access to the album.*
 
