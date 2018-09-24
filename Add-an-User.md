@@ -15,13 +15,6 @@ The user must be an admin or an user with "addUser" permission of the `{album}`.
 
 * **Status** : `201 Created`
 
-```json
-{
-    "user_name": "user@domain.com",
-    "is_admin": false
-}
-```
-
 **Error Response**
 
 If the calling user is not an admin or if he have not "addUser" permission.
