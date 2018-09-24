@@ -15,8 +15,25 @@ The user must be an admin or an user of the `{album}`.
 
 * **Status** : `200 OK`
 
-A JSON 
-ADD SAMPLE
+```json
+{
+    "pk": 6,
+    "name": "album name",
+    "description": "some description",
+    "created_time": "2018-09-21T11:50:23",
+    "last_event_time": "2018-09-21T11:50:23",
+    "number_of_users": 1,
+    "number_of_comments": 0,
+    "number_of_studies": 0,
+    "add_user": false,
+    "download_series": true,
+    "send_series": true,
+    "delete_series": false,
+    "add_series": true,
+    "write_comments": true,
+    "is_favorite": false
+}
+```
 
 **Error Response**
 
