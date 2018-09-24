@@ -13,7 +13,7 @@ The user must be an admin of the `{album}`.
 
 **Success Response**
 
-* **Status** : `204 NO CONTENT`
+* **Status** : `204 No Content`
 
 **Error Response**
 
