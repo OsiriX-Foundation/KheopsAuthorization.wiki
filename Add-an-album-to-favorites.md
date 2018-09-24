@@ -9,7 +9,7 @@ The user must be a member of the album.
 
 **Success Response**
 
-* **Status** : `204 NO CONTENT`
+* **Status** : `204 No Content`
 
 **Error Response**
 
