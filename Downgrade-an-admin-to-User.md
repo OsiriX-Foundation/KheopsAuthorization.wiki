@@ -1,5 +1,5 @@
 Used to downdrade an admin to user to an album. For downgrade an admin, the calling user must be an admin.
-If the calling user and the user are the same, it's an auto-downgrade.
+If the calling user and the user are the same, it's an auto-downgrade. For removing an user from an album, use : [[Remove an User|Remove an User]]
 
 ***URL*** : `/album/{album}/users{user}/admin`
 
