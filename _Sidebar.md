@@ -7,7 +7,7 @@
  * [Working with the Inbox][working-with-the-inbox]
      * [Give a user access to a study (send)][Send-Study]
      * [Give a user access to a specific series (send)][Send-Series]
-     * [Give a user access to a specific series (appropriate)][Appropriate-Series]
+     * [Give a user access to a specific series (self appropriate)][Self-Appropriate-Series]
      * [Remove a study from the Inbox][Delete-Study]
      * [Remove a specific series from the Inbox][Delete-Series]
  * [DICOMweb Capability Tokens][dicomweb-capability-tokens]
@@ -42,7 +42,7 @@
 [working-with-the-inbox]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#working-with-the-inbox
 [Send-Study]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki/Send-Study
 [Send-Series]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki/Send-Series
-[Appropriate-Series]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki/Appropriate-Series
+[Self-Appropriate-Series]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki/Self-Appropriate-Series
 [Delete-Study]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki/Delete-Study
 [Delete-Series]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki/Delete-Series
 [dicomweb-capability-tokens]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#dicomweb-capability-tokens
