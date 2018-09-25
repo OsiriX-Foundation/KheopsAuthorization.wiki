@@ -75,7 +75,7 @@ While these resources are very similar in appearance to STOR-RS resources, they 
 
     This resource can be used by a user that has access to a series to send the series to another user.
 
-* [[Give a user access to a specific series (appropriate)|Appropriate Series]] : `PUT /studies/{StudyInstanceUID}/series/{SeriesInstanceUID}`<br>
+* [[Give a user access to a specific series (appropriate)|Self Appropriate Series]] : `PUT /studies/{StudyInstanceUID}/series/{SeriesInstanceUID}`<br>
 *Requires an Access Token with a sub claim of a user that has access to the specified series, or an Access Token with the user as the sub claim.*
 
     This resource can be used by a user to claim access to a series UID that is unknown to the authorization server. The user will then be able to get an Access Token that can be used to do an STOW-RS to the DICOMweb server.
