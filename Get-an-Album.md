@@ -17,7 +17,7 @@ The user must be an admin or an user of the `{album}`.
 
 ```json
 {
-    "pk": 6,
+    "album_id": "8",
     "name": "album name",
     "description": "some description",
     "created_time": "2018-09-21T11:50:23",
