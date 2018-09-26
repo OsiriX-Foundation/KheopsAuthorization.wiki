@@ -24,7 +24,7 @@ The user must be a member of the album.
 
 * **Status** : `200 OK`
 
-'''json
+```json
 [
     {
         "event_type": "Mutation",
@@ -56,7 +56,7 @@ The user must be a member of the album.
     },
     {...}
 ]
-'''
+```
 
 **Error Response**
 
