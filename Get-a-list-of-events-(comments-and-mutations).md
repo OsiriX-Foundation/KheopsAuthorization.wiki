@@ -100,7 +100,7 @@ IMPORT_SERIES, REMOVE_SERIES
     "origin_name": "user1@domain.com",
     "post_date": "2018-09-25T07:35:41",
     "mutation_type": "IMPORT_STUDY",
-    "study": "2.16.840.1.113669.632.20.1211.10000314223"
+    "study": "2.16.840.1.113669.632.20.1211.10000314223",
     "series": "3.14.840.5.751489.471.55.1218.14752314753"
 }
 ```
