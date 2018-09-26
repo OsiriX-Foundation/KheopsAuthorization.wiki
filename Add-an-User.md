@@ -23,7 +23,7 @@ if the user tries to add himself to the album.
 * **Status** : `403 Forbidden`
 
 If the user is not found.<br>
-If the album pk does not exist.<br>
+If the album id does not exist.<br>
 If the user is not a member of the album.
 
 * **Status** : `404 Not Found`
