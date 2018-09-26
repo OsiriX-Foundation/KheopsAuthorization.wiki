@@ -24,8 +24,39 @@ The user must be a member of the album.
 
 * **Status** : `200 OK`
 
-A JSON 
-ADD SAMPLE
+'''json
+[
+    {
+        "event_type": "Mutation",
+        "origin_name": "user1@domain.com",
+        "post_date": "2018-09-25T06:58:28",
+        "mutation_type": "CREATE_ALBUM"
+    },
+    {
+        "event_type": "Comment",
+        "origin_name": "user1@domain.com",
+        "comment": "first comment",
+        "post_date": "2018-09-25T06:59:02",
+        "is_private": false
+    },
+    {
+        "event_type": "Mutation",
+        "origin_name": "user1@domain.com",
+        "post_date": "2018-09-25T06:59:42",
+        "target_name": "user2@domain.com",
+        "mutation_type": "ADD_USER"
+    },
+    {
+        "event_type": "Comment",
+        "origin_name": "user1@domain.com",
+        "comment": "secondcomment",
+        "post_date": "2018-09-25T06:59:01",
+        "is_private": true,
+        "target_name": "user2@domain.com"
+    },
+    {...}
+]
+'''
 
 **Error Response**
 
