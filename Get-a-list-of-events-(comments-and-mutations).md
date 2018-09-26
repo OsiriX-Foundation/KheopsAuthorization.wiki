@@ -59,7 +59,7 @@ Events are sorted by descending date.
     {...}
 ]
 ```
-The response is an JSON array of events.<br>
+The response is a JSON array of events.<br>
 Comments events can be private or public.<br>
 Public comment : 
 ```json
