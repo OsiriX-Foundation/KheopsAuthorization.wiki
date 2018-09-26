@@ -60,7 +60,7 @@ Events are sorted by descending date.
 ]
 ```
 The response is a JSON array of events.<br>
-Comments events can be private or public.<br>
+Comments events can be : private or public.<br>
 Public comment : 
 ```json
 {
@@ -82,7 +82,7 @@ Private comment :
     "target_name": "user2@domain.com"
 }
 ```
-
+Mutations events can be : ADD_USER, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN, CREATE_ALBUM, LEAVE_ALBUM, IMPORT_STUDY, IMPORT_SERIES, REMOVE_STUDY, REMOVE_SERIES or EDIT_ALBUM
 
 **Error Response**
 
