@@ -59,6 +59,30 @@ Events are sorted by descending date.
     {...}
 ]
 ```
+The response is an JSON array of events.<br>
+Comments events can be private or public.<br>
+Public comment : 
+```json
+{
+    "event_type": "Comment",
+    "origin_name": "user1@domain.com",
+    "comment": "first comment",
+    "post_date": "2018-09-21T06:59:02",
+    "is_private": false
+}
+```
+Private comment :
+```json
+{
+    "event_type": "Comment",
+    "origin_name": "user1@domain.com",
+    "comment": "secondcomment",
+    "post_date": "2018-09-23T06:59:01",
+    "is_private": true,
+    "target_name": "user2@domain.com"
+}
+```
+
 
 **Error Response**
 
