@@ -82,7 +82,27 @@ Private comment :
     "target_name": "user2@domain.com"
 }
 ```
-Mutations events can be : ADD_USER, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN, CREATE_ALBUM, LEAVE_ALBUM, IMPORT_STUDY, IMPORT_SERIES, REMOVE_STUDY, REMOVE_SERIES or EDIT_ALBUM
+Mutations events can be : ADD_USER, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN, CREATE_ALBUM, LEAVE_ALBUM, IMPORT_STUDY, IMPORT_SERIES, REMOVE_STUDY, REMOVE_SERIES or EDIT_ALBUM<br>
+IMPORT_STUDY, REMOVE_STUDY :
+```json
+{
+    "event_type": "Mutation",
+    "origin_name": "user1@domain.com",
+    "post_date": "2018-09-25T07:35:41",
+    "mutation_type": "IMPORT_STUDY",
+    "study": "2.16.840.1.113669.632.20.1211.10000314223"
+}
+```
+ADD_USER, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN :
+```json
+{
+    "event_type": "Mutation",
+    "origin_name": "user1@domain.com",
+    "post_date": "2018-09-22T06:59:42",
+    "target_name": "user2@domain.com",
+    "mutation_type": "ADD_USER"
+}
+```
 
 **Error Response**
 
