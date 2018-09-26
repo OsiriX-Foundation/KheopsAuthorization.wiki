@@ -17,7 +17,7 @@ The user must be an admin or an user with "addUser" permission of the `{album}`.
 
 **Error Response**
 
-If the calling user is not an admin or if he have not "addUser" permission.
+If the calling user is not an admin or if he have not "addUser" permission.<br>
 if the user tries to add himself to the album.
 
 * **Status** : `403 Forbidden`
