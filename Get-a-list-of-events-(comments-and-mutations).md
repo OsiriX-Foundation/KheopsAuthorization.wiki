@@ -93,6 +93,17 @@ IMPORT_STUDY, REMOVE_STUDY :
     "study": "2.16.840.1.113669.632.20.1211.10000314223"
 }
 ```
+IMPORT_SERIES, REMOVE_SERIES
+```json
+{
+    "event_type": "Mutation",
+    "origin_name": "user1@domain.com",
+    "post_date": "2018-09-25T07:35:41",
+    "mutation_type": "IMPORT_STUDY",
+    "study": "2.16.840.1.113669.632.20.1211.10000314223"
+    "series": "3.14.840.5.751489.471.55.1218.14752314753"
+}
+```
 ADD_USER, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN :
 ```json
 {
@@ -101,6 +112,15 @@ ADD_USER, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN :
     "post_date": "2018-09-22T06:59:42",
     "target_name": "user2@domain.com",
     "mutation_type": "ADD_USER"
+}
+```
+CREATE_ALBUM :
+```json
+{
+    "event_type": "Mutation",
+    "origin_name": "user1@domain.com",
+    "post_date": "2018-09-20T06:58:28",
+    "mutation_type": "CREATE_ALBUM"
 }
 ```
 
