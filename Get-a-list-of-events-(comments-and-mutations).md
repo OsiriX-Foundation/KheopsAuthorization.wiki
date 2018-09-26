@@ -114,6 +114,15 @@ ADD_USER, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN :
     "mutation_type": "ADD_USER"
 }
 ```
+LEAVE_ALBUM :
+```json
+{
+    "event_type": "Mutation",
+    "origin_name": "titi@gmail.com",
+    "post_date": "2018-09-25T07:02:31",
+    "mutation_type": "LEAVE_ALBUM"
+}
+```
 CREATE_ALBUM :
 ```json
 {
@@ -121,6 +130,16 @@ CREATE_ALBUM :
     "origin_name": "user1@domain.com",
     "post_date": "2018-09-20T06:58:28",
     "mutation_type": "CREATE_ALBUM"
+}
+```
+EDIT_ALBUM:
+```json
+{
+    "event_type": "Mutation",
+    "origin_name": "user1@domain.com",
+    "post_date": "2018-09-20T06:58:28",
+    "mutation_type": "EDIT_ALBUM",
+    "..." : ...
 }
 ```
 
