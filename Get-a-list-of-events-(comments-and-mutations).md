@@ -16,7 +16,7 @@ The user must be a member of the album.
 
 * `types={comments,mutations}` (Optional)
   * "comments" return all publics comments and all pivates comments with the calling user order by date.
-  * "mutations" return all events about the album like : AddUser, RemoveUser, PromoteAdmin, DemoteAdmin, CreateAlbum, LeaveAlbum, ImportStudy, ImportSeries, RemoveStudy, RemoveSeries
+  * "mutations" return all events about the album like : AddUser, AddAdmin, RemoveUser, PromoteAdmin, DemoteAdmin, CreateAlbum, LeaveAlbum, ImportStudy, ImportSeries, RemoveStudy, RemoveSeries, EditAlbum
 * `limit={limit}` (Optional)
 * `offset={offset}` (Optional)
 
@@ -82,7 +82,7 @@ Private comment :
     "target_name": "user2@domain.com"
 }
 ```
-Mutations events can be : ADD_USER, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN, CREATE_ALBUM, LEAVE_ALBUM, IMPORT_STUDY, IMPORT_SERIES, REMOVE_STUDY, REMOVE_SERIES or EDIT_ALBUM<br>
+Mutations events can be : ADD_USER, ADD_ADMIN, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN, CREATE_ALBUM, LEAVE_ALBUM, IMPORT_STUDY, IMPORT_SERIES, REMOVE_STUDY, REMOVE_SERIES or EDIT_ALBUM<br>
 IMPORT_STUDY, REMOVE_STUDY :
 ```json
 {
@@ -104,7 +104,7 @@ IMPORT_SERIES, REMOVE_SERIES
     "series": "3.14.840.5.751489.471.55.1218.14752314753"
 }
 ```
-ADD_USER, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN :
+ADD_USER, ADD_ADMIN, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN :
 ```json
 {
     "event_type": "Mutation",
