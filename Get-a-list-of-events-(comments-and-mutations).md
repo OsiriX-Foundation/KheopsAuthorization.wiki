@@ -31,7 +31,7 @@ Events are sorted by descending date.
     {
         "event_type": "Comment",
         "origin_name": "user1@domain.com",
-        "comment": "secondcomment",
+        "comment": "second comment",
         "post_date": "2018-09-23T06:59:01",
         "is_private": true,
         "target_name": "user2@domain.com"
@@ -76,7 +76,7 @@ Private comment :
 {
     "event_type": "Comment",
     "origin_name": "user1@domain.com",
-    "comment": "secondcomment",
+    "comment": "second comment",
     "post_date": "2018-09-23T06:59:01",
     "is_private": true,
     "target_name": "user2@domain.com"
