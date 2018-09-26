@@ -14,9 +14,9 @@ The user must be a member of the album.
 **URL Parameters**
 
 
-* `types={comments,mutation}` (Optional)
+* `types={comments,mutations}` (Optional)
   * "comments" return all publics comments and all pivates comments with the calling user order by date.
-  * "mutation" return all events about the album like : AddUser, RemoveUser, PromoteAdmin, DemoteAdmin, CreateAlbum, LeaveAlbum, ImportStudy, ImportSeries, RemoveStudy, RemoveSeries
+  * "mutations" return all events about the album like : AddUser, RemoveUser, PromoteAdmin, DemoteAdmin, CreateAlbum, LeaveAlbum, ImportStudy, ImportSeries, RemoveStudy, RemoveSeries
 * `limit={limit}` (Optional)
 * `offset={offset}` (Optional)
 
@@ -30,7 +30,7 @@ ADD SAMPLE
 **Error Response**
 
 If the user is not found.<br>
-If the album pk does not exist.<br>
+If the album id does not exist.<br>
 If the user is not a member of the album.
 
 * **Status** : `404 Not Found`
