@@ -17,12 +17,13 @@ The user must be an admin of the `{album}`.
 
 **Error Response**
 
-If the calling user is not an admin.
+If the calling user is not an admin.<br>
+If the user tries to upgrade himself to admin.
 
 * **Status** : `403 Forbidden`
 
 If the user is not found.<br>
-If the album pk does not exist.<br>
+If the album id does not exist.<br>
 If the user is not a member of the album.
 
 * **Status** : `404 Not Found`
