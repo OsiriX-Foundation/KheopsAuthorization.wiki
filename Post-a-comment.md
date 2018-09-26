@@ -18,10 +18,7 @@ The user must be am admin or an user with "comments" permission.
 
 **Success Response**
 
-* **Status** : `200 OK`
-
-A JSON 
-ADD SAMPLE
+* **Status** : `204 No Content`
 
 **Error Response**
 
@@ -30,7 +27,7 @@ If the calling user is not an admin or if he have not "comment" permission.
 * **Status** : `403 Forbidden`
 
 If the user is not found.<br>
-If the album pk does not exist.<br>
+If the album id does not exist.<br>
 If the user is not a member of the album.
 
 * **Status** : `404 Not Found`
