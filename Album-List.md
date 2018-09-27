@@ -28,6 +28,10 @@ Used to get a list of albums for a given user.
 * `offset={offset}`
 * `fuzzymatching={true/false}` by default : false
 
+* `orderBy`
+   *`name`
+   *`...`
+
 **Success Response**
 
 * **Status** : `200 OK`
