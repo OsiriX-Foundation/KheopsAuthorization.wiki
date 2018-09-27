@@ -29,8 +29,9 @@ Used to get a list of albums for a given user.
 * `fuzzymatching={true/false}` by default : false
 
 * `orderBy`
-   *`name`
-   *`...`
+   * `name`
+   * `...`
+   * `orderBy={param}` for descending
 
 **Success Response**
 
