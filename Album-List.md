@@ -29,8 +29,14 @@ Used to get a list of albums for a given user.
 * `fuzzymatching={true/false}` by default : false
 
 * `sort`
-   * `name`
-   * `...`
+   * sort param :
+      * `name`
+      * `number_of_studies`
+      * `created_time`
+      * `last_event_time`
+      * `number_of_users`
+      * `created_time`
+
    * `sort={param}` for ascending
    * `sort=-{param}` for descending
 
