@@ -31,7 +31,8 @@ Used to get a list of albums for a given user.
 * `orderBy`
    * `name`
    * `...`
-   * `orderBy={param}` for descending
+   * `orderBy={param}` for ascending
+   * `orderBy=-{param}` for descending
 
 **Success Response**
 
