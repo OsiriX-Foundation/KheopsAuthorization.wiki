@@ -32,7 +32,7 @@ Used to get a list of albums for a given user.
    * `name`
    * `...`
    * `orderBy={param}` for ascending
-   * `orderBy=**-**{param}` for descending
+   * `orderBy=-{param}` for descending
 
 **Success Response**
 
