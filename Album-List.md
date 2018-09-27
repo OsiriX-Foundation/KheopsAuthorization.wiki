@@ -28,14 +28,13 @@ Used to get a list of albums for a given user.
 * `offset={offset}`
 * `fuzzymatching={true/false}` by default : false
 
-* `sort`
-   * sort param :
-      * `name`
-      * `number_of_studies`
-      * `created_time`
-      * `last_event_time`
-      * `number_of_users`
-      * `created_time`
+* `sort={sortBy}` by default : sort by creation date descending
+   * `name`
+   * `created_time`
+   * `last_event_time`
+   * `number_of_studies`
+   * `number_of_users`
+   * `number_of_comments`
 
    * `sort={param}` for ascending
    * `sort=-{param}` for descending
