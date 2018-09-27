@@ -16,7 +16,7 @@ Used to get a list of albums for a given user.
    * \*{name} : end with
    * {name}\* : start with
    * \*{name}\* : contain
-* `isFavorite={true/false}` by default : false
+* `favorite={true/false}` by default : false
 * `created_time={date}` 
 * `last_event_time={date}` 
    * -{date} : before the date (include date)
