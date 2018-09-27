@@ -28,11 +28,11 @@ Used to get a list of albums for a given user.
 * `offset={offset}`
 * `fuzzymatching={true/false}` by default : false
 
-* `orderBy`
+* `sort`
    * `name`
    * `...`
-   * `orderBy={param}` for ascending
-   * `orderBy=-{param}` for descending
+   * `sort={param}` for ascending
+   * `sort=-{param}` for descending
 
 **Success Response**
 
