@@ -9,7 +9,7 @@ The user must an admin or an user with "addSeries" permission.
 
 **URL Parameters**
 
-* `album={album_pk}` (Optional)
+* `album={album_id}` (Optional)
 * `inbox={boolean}` (Optional)
 
 If album and inbox are null, the send request send all studies from inbox and all albums.<br>
