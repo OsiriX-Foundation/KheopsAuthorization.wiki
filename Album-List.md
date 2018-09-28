@@ -63,7 +63,8 @@ Header `X-Total-Count` contains the total number of albums to which the user has
         "write_comments": true,
         "is_favorite": false,
         "notification_new_series": true,
-        "notification_new_comment": true
+        "notification_new_comment": true,
+        "is_admin": true
     },
     {...}
 ]
