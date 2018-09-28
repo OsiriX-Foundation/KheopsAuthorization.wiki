@@ -43,7 +43,8 @@ Used to edit an album (only for an admin).
     "write_comments": true,
     "is_favorite": false,
     "notification_new_series": true,
-    "notification_new_comment": true
+    "notification_new_comment": true,
+    "is_admin": true
 }
 ```
 **Error Response**
