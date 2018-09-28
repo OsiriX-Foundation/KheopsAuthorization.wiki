@@ -9,6 +9,7 @@ Used to edit an album (only for an admin).
 **Headers**
 
 * `Accept` : If present, require that this value be `application/json`
+* `Content-Type` : Must be `application/x-www-form-urlencoded`
 
 **URL Parameters**
 
