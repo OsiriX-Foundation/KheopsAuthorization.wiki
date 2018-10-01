@@ -1,6 +1,6 @@
 Used to add a series. For adding a series, the user must be an admin or an user with "addSeries" permission. The series can be send from an inbox, from another album or from an external upload.
 
-***URL*** : `/studies/{StudyInstanceIUD}/series/{SeriesInstanceIUD}/albums/{album}`
+***URL*** : `/studies/{StudyInstanceIUD}/series/{SeriesInstanceIUD}/albums/{album_id}`
 
 **Method** : `PUT`
 
