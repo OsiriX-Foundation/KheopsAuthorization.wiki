@@ -1,11 +1,11 @@
 Used to delete completely an album (only for an admin).
 
-***URL*** : `/album/{album}`
+***URL*** : `/album/{album_id}`
 
 **Method** : `DELETE`
 
 **Auth Required** : Authorization with a JWT Bearer token with the user as the *sub* claim.
-The user must be an admin of the `{album}`.
+The user must be an admin of the `{album_id}`.
 
 **Success Response**
 
