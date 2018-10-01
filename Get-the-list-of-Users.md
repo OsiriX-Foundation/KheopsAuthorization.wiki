@@ -1,6 +1,6 @@
 Used to get the list of all users to an album. The calling user must be an admin or an user with "addUser" permission.
 
-***URL*** : `/album/{album}/users`
+***URL*** : `/album/{album_id}/users`
 
 **Method** : `GET`
 
@@ -32,7 +32,7 @@ If the calling user is not an admin or if he have not "addUser" permission.
 * **Status** : `403 Forbidden`
 
 If the user is not found.<br>
-If the album pk does not exist.<br>
+If the album id does not exist.<br>
 If the user is not a member of the album.
 
 * **Status** : `404 Not Found`
