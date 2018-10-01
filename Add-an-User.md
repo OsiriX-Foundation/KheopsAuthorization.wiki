@@ -1,11 +1,11 @@
 Used to add an user to an album. For adding an user, the calling user must be an admin or an user with "addUser" permission.
 
-***URL*** : `/album/{album}/users{user}`
+***URL*** : `/album/{album_id}/users{user}`
 
 **Method** : `PUT`
 
 **Auth Required** : Authorization with a JWT Bearer token with the user as the *sub* claim.
-The user must be an admin or an user with "addUser" permission of the `{album}`.
+The user must be an admin or an user with "addUser" permission of the `{album_id}`.
 
 **Headers**
 
