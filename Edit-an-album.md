@@ -50,7 +50,7 @@ Used to edit an album (only for an admin).
 **Error Response**
 
 If the user is not found.<br>
-If the album pk does not exist.<br>
+If the album id does not exist.<br>
 If the user is not a member of the album.
 
 * **Status** : `404 Not Found`
