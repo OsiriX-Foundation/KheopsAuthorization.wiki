@@ -123,7 +123,7 @@ Albums are groups of series.
 * [[Get a list of albums|Album List]] : `GET /album` <br>
 *Requires an Access Token with the user as the sub claim.*
 
-* [[Get metadata for an album|Get an Album]] : `GET /album/{album}` <br>
+* [[Get metadata for an album|Get an Album]] : `GET /album/{album_id}` <br>
 *Requires an Access Token with the user as the sub claim. The user must be an user or an admin.*
 
 * [[Create an album|Create an album]] : `POST /album` <br>
@@ -131,49 +131,49 @@ Albums are groups of series.
 
     The user who creates the album is automatically set as admin.
 
-* [[Edit an album|Edit an album]] : `PATCH/album/{album}` <br>
+* [[Edit an album|Edit an album]] : `PATCH/album/{album_id}` <br>
 *Requires an Access Token with a *user* specified as the sub claim.*
 
-* [[Delete an album|Delete an Album]] : `DELETE /album/{album}` <br>
+* [[Delete an album|Delete an Album]] : `DELETE /album/{album_id}` <br>
 *Requires an Access Token with admin access to the album.*
 
-* [[Add a study|Add a study]] : `PUT/studies/{StudyInstanceIUD}/albums/{album}` <br>
+* [[Add a study|Add a study]] : `PUT/studies/{StudyInstanceIUD}/albums/{album_id}` <br>
 *Requires an Access Token with admin access to the album or with write permission.*
 
-* [[Add a series|Add a series]] : `PUT/studies/{StudyInstanceIUD}/series/{SeriesInstanceIUD}/albums/{album}` <br>
+* [[Add a series|Add a series]] : `PUT/studies/{StudyInstanceIUD}/series/{SeriesInstanceIUD}/albums/{album_id}` <br>
 *Requires an Access Token with admin access to the album or with write permission.*
 
-* [[Remove a study|Remove a study]] : `DELETE /studies/{StudyInstanceIUD}/albums/{album}` <br>
+* [[Remove a study|Remove a study]] : `DELETE /studies/{StudyInstanceIUD}/albums/{album_id}` <br>
 *Requires an Access Token with admin access to the album or with write permission.*
 
-* [[Remove a series|Remove a series]] : `DELETE /studies/{StudyInstanceIUD}/series/{SeriesInstanceIUD}/albums/{album}` <br>
+* [[Remove a series|Remove a series]] : `DELETE /studies/{StudyInstanceIUD}/series/{SeriesInstanceIUD}/albums/{album_id}` <br>
 *Requires an Access Token with admin access to the album or with write permission.*
 
 * Retrieve studies using the study list resource. [here](https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#study-list)
 
-* [[Add an user|Add an User]] : `PUT /album/{album}/users/{user}` <br>
+* [[Add an user|Add an User]] : `PUT /album/{album_id}/users/{user}` <br>
 *Requires an Access Token with admin access to the album or with "addUser" permission.*
 
-* [[Remove an user|Remove an User]] : `DELETE /album/{album}/users/{user}` <br>
+* [[Remove an user|Remove an User]] : `DELETE /album/{album_id}/users/{user}` <br>
 *Requires an Access Token with admin access to the album, or an Access Token with the **user** as the sub claim.*
 
-* [[Get the list of users|Get the list of Users]] : `GET /album/{album}/users` <br>
+* [[Get the list of users|Get the list of Users]] : `GET /album/{album_id}/users` <br>
 *Requires an Access Token with access to the album.*
 
-* [[Upgrade an user to admin|Upgrade an user to Admin]] : `PUT /album/{album}/users/{user}/admin` <br>
+* [[Upgrade an user to admin|Upgrade an user to Admin]] : `PUT /album/{album_id}/users/{user}/admin` <br>
 *Requires an Access Token with admin access to the album.*
 
-* [[Downgrade an admin to User|Downgrade an admin to User]] : `DELETE /album/{album}/users/{user}/admin` <br>
+* [[Downgrade an admin to User|Downgrade an admin to User]] : `DELETE /album/{album_id}/users/{user}/admin` <br>
 *Requires an Access Token with admin access to the album.*
 
-* [[Add an album to favorites|Add an album to favorites]] : `PUT/album/{album}/favorites` <br>
+* [[Add an album to favorites|Add an album to favorites]] : `PUT/album/{album_id}/favorites` <br>
 *Requires an Access Token with access to the album.*
 
-* [[Remove an album from favorites|Remove an album from favorites]] : `DELETE /album/{album}/favorites` <br>
+* [[Remove an album from favorites|Remove an album from favorites]] : `DELETE /album/{album_id}/favorites` <br>
 *Requires an Access Token with access to the album.*
 
-* [[Post a comment|Post a comment]] : `POST /album/{album}/comments` <br>
+* [[Post a comment|Post a comment]] : `POST /album/{album_id}/comments` <br>
 *Requires an Access Token with admin access to the album or with "writeComment" permission.*
 
-* [[Get a list of events (comments and/or mutations)|Get a list of events (comments and mutations)]] : `GET /album/{album}/events` <br>
+* [[Get a list of events (comments and/or mutations)|Get a list of events (comments and mutations)]] : `GET /album/{album_id}/events` <br>
 *Requires an Access Token with access to the album.*
