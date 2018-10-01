@@ -1,6 +1,6 @@
 Used to add an admin or upgrade an user to admin to an album. For adding an admin, the calling user must be an admin.
 
-***URL*** : `/album/{album}/users{user}/admin`
+***URL*** : `/album/{album_id}/users{user}/admin`
 
 **Method** : `PUT`
 
