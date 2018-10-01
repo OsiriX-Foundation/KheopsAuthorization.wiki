@@ -1,6 +1,6 @@
 Used to remove an user to an album. For removing an user, the calling user must be an admin. This end point can be used for exit an album. In this case, the calling user and the user are same.
 
-***URL*** : `/album/{album}/users{user}`
+***URL*** : `/album/{album_id}/users{user}`
 
 **Method** : `DELETE`
 
@@ -18,7 +18,7 @@ If the calling user is not an admin or the calling user and the user are the sam
 * **Status** : `403 Forbidden`
 
 If the user is not found.<br>
-If the album pk does not exist.<br>
+If the album id does not exist.<br>
 If the user is not a member of the album.
 
 * **Status** : `404 Not Found`
