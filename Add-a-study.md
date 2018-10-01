@@ -1,6 +1,6 @@
 Used to add a study. For adding a study, the user must be an admin or an user with "addSeries" permission.
 
-***URL*** : `/studies/{StudyInstanceIUD}/albums/{album}`
+***URL*** : `/studies/{StudyInstanceIUD}/albums/{album_id}`
 
 **Method** : `PUT`
 
