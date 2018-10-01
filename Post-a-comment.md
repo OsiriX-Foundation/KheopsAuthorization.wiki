@@ -1,6 +1,6 @@
 Used to post a comment (private or public) about an album. For posting a comment, the user must be an admin or an user with "comments" permission.
 
-***URL*** : `/album/{album}/comments`
+***URL*** : `/album/{album_id}/comments`
 
 **Method** : `POST`
 
