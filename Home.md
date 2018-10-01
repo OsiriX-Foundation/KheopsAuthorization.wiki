@@ -91,7 +91,7 @@ While these resources are very similar in appearance to STOR-RS resources, they 
 
     Relinquishes access to the specified series.
 
-[[Get comments about a study|Get comments about a study]] : `GET /studies/{StudyInstanceUID}/comments` <br>
+* [[Get comments about a study|Get comments about a study]] : `GET /studies/{StudyInstanceUID}/comments` <br>
 *Requires an Access Token with the user as the sub claim.*
 
 * [[Post a comment about a study|Post a comment about a study]] : `POST /studies/{StudyInstanceUID}/comments` <br>
