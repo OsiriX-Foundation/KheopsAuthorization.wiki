@@ -111,7 +111,7 @@ A DICOMweb proxy will provide access to a specific user's content using a servic
 
     Returns a list of the the user's *Capability Tokens*.
 
-* [Revoke a Capability Token]() : `POST /capabilities/{secret}/revoke` <br>
+* [Revoke a Capability Token]() : `POST /capabilities/{capability_id}/revoke` <br>
 *Requires an Access Token with the *user* specified as the sub claim.*
 
 
