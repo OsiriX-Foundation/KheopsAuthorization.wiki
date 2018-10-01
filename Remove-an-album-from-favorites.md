@@ -1,6 +1,6 @@
 Used to remove an album to favorites. For removing an album, the calling user must be a member of the album.
 
-***URL*** : `/album/{album}/favorites`
+***URL*** : `/album/{album_id}/favorites`
 
 **Method** : `DELETE`
 
@@ -14,7 +14,7 @@ The user must be a member of the album.
 **Error Response**
 
 If the user is not found.<br>
-If the album pk does not exist.<br>
+If the album id does not exist.<br>
 If the user is not a member of the album.
 
 * **Status** : `404 Not Found`
