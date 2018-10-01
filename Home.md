@@ -91,6 +91,12 @@ While these resources are very similar in appearance to STOR-RS resources, they 
 
     Relinquishes access to the specified series.
 
+[[Get comments about a study|Get comments about a study]] : `GET /studies/{StudyInstanceUID}/comments` <br>
+*Requires an Access Token with the user as the sub claim.*
+
+* [[Post a comment about a study|Post a comment about a study]] : `POST /studies/{StudyInstanceUID}/comments` <br>
+*Requires an Access Token with the user as the sub claim.*
+
 ## DICOMweb Capability Tokens
 
 A DICOMweb proxy will provide access to a specific user's content using a service URL that will identify a specific user. For the time being this proxy will be built into the *Authenitication Server*, but in time it may be moved to it's own server. These resources give the user the ability to manage *Capability Tokens*.
