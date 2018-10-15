@@ -69,7 +69,8 @@ Use `albums={album_id}` or `inbox` not both. If you dont use `album` or `inbox` 
 
 **Response**
 
-Header `X-Total-Count` contains the total number of series to which the user has access 
+Header `X-Total-Count` contains the total number of series to which the user has access.
+
 The response should be as described in the QIDO-RS specification.
 
 * `Instance Availability (0008,0056)` should be `ONLINE`.
