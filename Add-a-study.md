@@ -1,6 +1,6 @@
 Used to add a study. For adding a study, the user must be an admin or an user with "addSeries" permission.
 
-***URL*** : `/studies/{StudyInstanceIUD}/albums/{album_id}`
+***URL*** : `/studies/{StudyInstanceIUD}/albums/{to_album_id}`
 
 **Method** : `PUT`
 
@@ -9,7 +9,7 @@ The user must an admin or an user with "addSeries" permission.
 
 **URL Parameters**
 
-* `album={album_id}` (Optional)
+* `album={from_album_id}` (Optional)
 * `inbox={boolean}` (Optional)
 
 If album and inbox are null, the send request send all studies from inbox and all albums.<br>
