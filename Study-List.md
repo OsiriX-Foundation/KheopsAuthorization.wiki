@@ -44,6 +44,9 @@ Only accept the follwing QIDO-RS parameters
 * `limit={limit}`
 * `offset={offset}`
 * `fuzzymatching={true/false}` by default : false
+
+Custom Parameters
+
 * `sort={sortBy}` by default : sort by study date descending
 
    * `sort={sortBy}` for ascending
@@ -57,9 +60,6 @@ Only accept the follwing QIDO-RS parameters
    - `StudyInstanceUID` or `00080020`
    - `PatientID` or `00100020`
    - `StudyID` or `00200010`
-
-
-Custom Parameters
 
 * `albums={album_id}` : Filter the returned studies to only include series that are in the specified album.
 * `inbox` : Filter returned studies to only include series in the inbox.
