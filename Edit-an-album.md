@@ -11,7 +11,7 @@ Used to edit an album (only for an admin).
 * `Accept` : If present, require that this value be `application/json`
 * `Content-Type` : Must be `application/x-www-form-urlencoded`
 
-**URL Parameters**
+**Parameters**
 
 * `name={name}` (Optional)
 * `description={description}` (Optional)
