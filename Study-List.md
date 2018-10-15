@@ -33,7 +33,7 @@ Only accept the follwing QIDO-RS parameters
 * `limit={limit}`
 * `offset={offset}`
 * `fuzzymatching={true/false}` by default : false
-* `sort={sortBy}` by default : sort by creation date descending
+* `sort={sortBy}` by default : sort by study date descending
 
    * `sort={sortBy}` for ascending
    * `sort=-{sortBy}` for descending
