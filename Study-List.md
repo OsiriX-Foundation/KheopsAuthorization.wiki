@@ -34,6 +34,7 @@ Only accept the follwing QIDO-RS parameters
          * \*{value}\* : contain
     - `StudyDate` or `00080020`
     - `StudyTime` or `00080030`
+         * {date/time} : the exact date/time
          * -{date/time} : before the date/time (include date/time)
          * {date/time}- : after the date (include date/time)
          * {date_1/time_1}-{date_2/time_2} : from date_1/time_1 to date_2/time_2 (include date/time)
