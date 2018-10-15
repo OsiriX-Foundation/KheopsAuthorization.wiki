@@ -35,14 +35,14 @@ Only accept the follwing QIDO-RS parameters
 * `fuzzymatching={true/false}` by default : false
 * `sort={sortBy}` by default : sort by creation date descending
    
-   - `StudyInstanceUID` or `00080020`
-   - `PatientID` or `00100020`
-   - `PatientName` or `00100010`
-   - `PatientSex` or `00100040`
-   - `PatientBirthDate` or `00100030`
    - `StudyDate` or `00080020`
    - `StudyTime` or `00080030`
    - `AccessionNumber` or `00080050`
+   - `ReferringPhysicianName` or `00080090`
+   - `PatientName` or `00100010`
+   - `StudyInstanceUID` or `00080020`
+   - `PatientID` or `00100020`
+   - `StudyID` or `00200010`
 
    * `sort={sortBy}` for ascending
    * `sort=-{sortBy}` for descending
