@@ -49,17 +49,17 @@ Custom Parameters
 
 * `sort={sortBy}` by default : sort by study date descending
 
-   - `sort={sortBy}` for ascending
-   - `sort=-{sortBy}` for descending
+   * `sort={sortBy}` for ascending
+   * `sort=-{sortBy}` for descending
 
-   - `StudyDate` or `00080020`
-   - `StudyTime` or `00080030`
-   - `AccessionNumber` or `00080050`
-   - `ReferringPhysicianName` or `00080090`
-   - `PatientName` or `00100010`
-   - `StudyInstanceUID` or `00080020`
-   - `PatientID` or `00100020`
-   - `StudyID` or `00200010`
+   * `StudyDate` or `00080020`
+   * `StudyTime` or `00080030`
+   * `AccessionNumber` or `00080050`
+   * `ReferringPhysicianName` or `00080090`
+   * `PatientName` or `00100010`
+   * `StudyInstanceUID` or `00080020`
+   * `PatientID` or `00100020`
+   * `StudyID` or `00200010`
 
 * `albums={album_id}` : Filter the returned studies to only include series that are in the specified album.
 * `inbox` : Filter returned studies to only include series in the inbox.
