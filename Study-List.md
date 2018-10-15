@@ -40,7 +40,7 @@ Only accept the follwing QIDO-RS parameters
          * date format : YYYYMMDD   min: 00010101 max: 99991231
          * time format : hhmmss.frac(6) min: 000000.000000 max: 235959.999999
     - `ModalitiesInStudy` or `00080061`
-         * taccept only one modality like : CT or MR or SC ...
+         * Accept only one modality like : CT or MR or SC ...
 
 * `limit={limit}`
 * `offset={offset}`
