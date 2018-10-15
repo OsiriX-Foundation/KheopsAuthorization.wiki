@@ -64,7 +64,12 @@ Custom Parameters
 * `albums={album_id}` : Filter the returned studies to only include series that are in the specified album.
 * `inbox` : Filter returned studies to only include series in the inbox.
 
+Note : 
+
+Use `albums={album_id}` or `inbox` not both. If you dont use `album` or `inbox` the QIDO will return all series from the inbox and all albums that are accessible by the user.
+
 **Response**
+
 Header `X-Total-Count` contains the total number of series to which the user has access 
 The response should be as described in the QIDO-RS specification.
 
