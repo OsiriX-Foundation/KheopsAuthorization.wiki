@@ -44,6 +44,7 @@ Only accept the follwing QIDO-RS parameters
    - `PatientID` or `00100020`
    - `StudyID` or `00200010`
 
+
    * `sort={sortBy}` for ascending
    * `sort=-{sortBy}` for descending
 
