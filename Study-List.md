@@ -37,8 +37,8 @@ Only accept the follwing QIDO-RS parameters
          * -{date/time} : before the date/time (include date/time)
          * {date/time}- : after the date (include date/time)
          * {date_1/time_1}-{date_2/time_2} : from date_1/time_1 to date_2/time_2 (include date/time)
-         * date format : YYYYMMDD   minimum : 00010101 maximum : 99991231
-         * time format : hhmmss.frac(6) minimum : 000000.000000 maximum : 235959.999999
+         * date format : YYYYMMDD   min: 00010101 max: 99991231
+         * time format : hhmmss.frac(6) min: 000000.000000 max: 235959.999999
 
 
 * `limit={limit}`
