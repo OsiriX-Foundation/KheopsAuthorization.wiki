@@ -45,6 +45,7 @@ Only accept the follwing QIDO-RS parameters
 * `limit={limit}`
 * `offset={offset}`
 * `fuzzymatching={true/false}` by default : false
+    * Use SOUNDEX algorithm
 
 Custom Parameters
 
@@ -64,9 +65,9 @@ Custom Parameters
 * `albums={album_id}` : Filter the returned studies to only include series that are in the specified album.
 * `inbox` : Filter returned studies to only include series in the inbox.
 
-Note : 
+      Note : 
 
-Use `albums={album_id}` or `inbox` not both. If you dont use `album` or `inbox` the QIDO will return all series from the inbox and all albums that are accessible by the user.
+      Use `albums={album_id}` or `inbox` not both. If you dont use `album` or `inbox` the QIDO will return all series from the inbox and all albums that are accessible by the user.
 
 **Response**
 
