@@ -33,6 +33,16 @@ Only accept the follwing QIDO-RS parameters
 * `limit={limit}`
 * `offset={offset}`
 * `fuzzymatching={true/false}` by default : false
+* `sort={sortBy}` by default : sort by creation date descending
+   * `name`
+   * `created_time`
+   * `last_event_time`
+   * `number_of_studies`
+   * `number_of_users`
+   * `number_of_comments`
+
+   * `sort={param}` for ascending
+   * `sort=-{param}` for descending
 
 Custom Parameters
 *Not yet implemented*
