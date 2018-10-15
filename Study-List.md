@@ -49,9 +49,9 @@ Custom Parameters
 
 * `sort={sortBy}` by default : sort by study date descending
 
-   * `sort={sortBy}` for ascending
-   * `sort=-{sortBy}` for descending
-   
+   - `sort={sortBy}` for ascending
+   - `sort=-{sortBy}` for descending
+
    - `StudyDate` or `00080020`
    - `StudyTime` or `00080030`
    - `AccessionNumber` or `00080050`
