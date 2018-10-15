@@ -26,9 +26,15 @@ Only accept the follwing QIDO-RS parameters
     - `PatientName` or `00100010`
     - `PatientSex` or `00100040`
     - `PatientBirthDate` or `00100030`
+    - `AccessionNumber` or `00080050`
+    - `ReferringPhysicianName` or `00080090`
+    - `StudyID` or `00200010`
+         * \*{value} : end with
+         * {value}\* : start with
+         * \*{value}\* : contain
     - `StudyDate` or `00080020`
     - `StudyTime` or `00080030`
-    - `AccessionNumber` or `00080050`
+
 
 * `limit={limit}`
 * `offset={offset}`
