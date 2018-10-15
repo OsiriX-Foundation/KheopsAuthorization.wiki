@@ -49,7 +49,6 @@ Only accept the follwing QIDO-RS parameters
 
 
 Custom Parameters
-*Not yet implemented*
 
 * `albums={album_id}` : Filter the returned studies to only include series that are in the specified album.
 * `inbox` : Filter returned studies to only include series in the inbox.
