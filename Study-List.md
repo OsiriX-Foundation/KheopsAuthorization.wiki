@@ -39,7 +39,8 @@ Only accept the follwing QIDO-RS parameters
          * {date_1/time_1}-{date_2/time_2} : from date_1/time_1 to date_2/time_2 (include date/time)
          * date format : YYYYMMDD   min: 00010101 max: 99991231
          * time format : hhmmss.frac(6) min: 000000.000000 max: 235959.999999
-
+    - `ModalitiesInStudy` or `00080061`
+         * taccept only one modality like : CT or MR or SC ...
 
 * `limit={limit}`
 * `offset={offset}`
