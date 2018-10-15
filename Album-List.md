@@ -35,7 +35,6 @@ Used to get a list of albums for a given user.
    * `number_of_studies`
    * `number_of_users`
    * `number_of_comments`
-
    * `sort={param}` for ascending
    * `sort=-{param}` for descending
 
