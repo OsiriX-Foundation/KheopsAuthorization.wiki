@@ -65,7 +65,7 @@ Custom Parameters
 * `inbox` : Filter returned studies to only include series in the inbox.
 
 **Response**
-
+Header `X-Total-Count` contains the total number of series to which the user has access 
 The response should be as described in the QIDO-RS specification.
 
 * `Instance Availability (0008,0056)` should be `ONLINE`.
