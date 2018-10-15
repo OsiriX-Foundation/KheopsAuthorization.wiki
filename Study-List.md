@@ -34,6 +34,9 @@ Only accept the follwing QIDO-RS parameters
 * `offset={offset}`
 * `fuzzymatching={true/false}` by default : false
 * `sort={sortBy}` by default : sort by creation date descending
+
+   * `sort={sortBy}` for ascending
+   * `sort=-{sortBy}` for descending
    
    - `StudyDate` or `00080020`
    - `StudyTime` or `00080030`
@@ -43,9 +46,7 @@ Only accept the follwing QIDO-RS parameters
    - `StudyInstanceUID` or `00080020`
    - `PatientID` or `00100020`
    - `StudyID` or `00200010`
-<br>
-   * `sort={sortBy}` for ascending
-   * `sort=-{sortBy}` for descending
+
 
 Custom Parameters
 *Not yet implemented*
