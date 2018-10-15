@@ -29,19 +29,25 @@ Only accept the follwing QIDO-RS parameters
     - `AccessionNumber` or `00080050`
     - `ReferringPhysicianName` or `00080090`
     - `StudyID` or `00200010`
-         * \*{value} : end with
-         * {value}\* : start with
-         * \*{value}\* : contain
     - `StudyDate` or `00080020`
-    - `StudyTime` or `00080030`
-         * {date/time} : the exact date/time
-         * -{date/time} : before the date/time (include date/time)
-         * {date/time}- : after the date (include date/time)
-         * {date_1/time_1}-{date_2/time_2} : from date_1/time_1 to date_2/time_2 (include date/time)
+         * {date} : the exact date
+         * -{date} : before the date (include date)
+         * {date}- : after the date (include date)
+         * {date_1}-{date_2} : from date_1 to date_2 (include date)
          * date format : YYYYMMDD   min: 00010101 max: 99991231
+    - `StudyTime` or `00080030`
+         * {time} : the exact time
+         * -{time} : before the time (include time)
+         * {time}- : after the time (include time)
+         * {time_1}-{time_2} : from time_1 to time_2 (include time)
          * time format : hhmmss.frac(6) min: 000000.000000 max: 235959.999999
     - `ModalitiesInStudy` or `00080061`
          * Accept only one modality like : CT or MR or SC ...
+
+   For non date parameters the following format can be used : 
+    * \*{value} : end with
+    * {value}\* : start with
+    * \*{value}\* : contain
 
 * `limit={limit}`
 * `offset={offset}`
