@@ -43,8 +43,7 @@ Only accept the follwing QIDO-RS parameters
    - `StudyInstanceUID` or `00080020`
    - `PatientID` or `00100020`
    - `StudyID` or `00200010`
-
-
+<br>
    * `sort={sortBy}` for ascending
    * `sort=-{sortBy}` for descending
 
