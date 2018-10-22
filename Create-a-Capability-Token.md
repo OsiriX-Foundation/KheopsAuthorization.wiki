@@ -39,23 +39,26 @@ If the study was shared successfully.
     "write_permission": false,
     "download_permission": true,
     "appropriate_permission": false,
-...
+```
+```json
     "scope_type": "album",
     "scope_album": 2
+```
 or
+```json
     "scope_type": "user"
 }
 ```
 **Error Response**
 
-If validation of the token fails:
+If a parameter is unvalid
 
 * **Status** : `400 Bad Request`
 
-If no authentication token is supplied: (Don't forget to return the WWW-authenticate header)
+If the user is not an admin of the album
 
 * **Status** : `401 Unauthorized`
 
-If the user specified in the sub claim does not have access to any series of the specified study.
+If the album are unknow
 
-* **Status** : `403 Forbidden`
+* **Status** : `404 Not Found`
