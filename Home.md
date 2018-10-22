@@ -104,12 +104,8 @@ A DICOMweb proxy will provide access to a specific user's content using a servic
 * [[Create a Capability Token|Create a Capability Token]] : `POST /capabilities` <br>
 *Requires an Access Token with the *user* specified as the sub claim.*
 
-    Creates a new *Capability Token*.
-
-* [[Capabilities Tokens List|Capabilities Tokens List]] : `GET /capabilities` <br>
+* [[Get a list of capabilities token|Capabilities Tokens List]] : `GET /capabilities` <br>
 *Requires an Access Token with the *user* specified as the sub claim.*
-
-    Returns a list of the the user's *Capability Tokens*.
 
 * [[Revoke a Capability Token|Revoke a Capability Token]] : `POST /capabilities/{capability_id}/revoke` <br>
 *Requires an Access Token with the *user* specified as the sub claim.*
