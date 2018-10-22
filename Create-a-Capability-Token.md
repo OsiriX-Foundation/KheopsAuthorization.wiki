@@ -14,23 +14,18 @@ This resource can be used by a user that want to create a capability token.
     *  if scope_type=album `album={album_id}`
 * `expiration_time={time}`
 * `not_before_time={time}`
-* `read_permission={boolean}`
-
-
-@NotNull @FormParam("read_permission") boolean readPermission,
-@NotNull @FormParam("appropriate_permission") boolean appropriatePermission,
-@NotNull @FormParam("download_permission") boolean downloadPermission,
-@NotNull @FormParam("write_permission") boolean writePermission,
-If album and inbox are null, the send request send all studies from inbox and all albums.
-
-Use **only one** of these two parameters for specify the source of the study
+* `read_permission={boolean}` (Optionnal) default value : false
+    * Only if read_permission=true
+    * `appropriate_permission={boolean}` (Optionnal) default value : false
+    * `download_permission={boolean}`(Optionnal) default value : false
+* `write_permission={boolean}` (Optionnal) default value : false
 
 
 **Success Response**
 
 If the study was shared successfully.
 
-* **Status** : `204 No Content`
+* **Status** : `201 Created`
 
 **Error Response**
 
