@@ -7,6 +7,11 @@ This resource can be used by a user that want to create a capability token.
 
 **Auth Required** : Authorization with a JWT Bearer token with the user as the sub claim.
 
+**Headers**
+
+* `Accept` : If present, require that this value be `application/json`
+* `Content-Type` : If present, require that this value be `application/x-www-form-urlencoded`
+
 **URL Parameters**
 
 * `title={title}` title of the token
