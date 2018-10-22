@@ -1,6 +1,6 @@
 Used to remove a series. For removing a series, the user must be an admin or an user with "removeSeries" permission.
 
-***URL*** : `/studies/{StudyInstanceIUD}/series/{SeriesInstanceIUD}/albums/{album}`
+***URL*** : `/studies/{StudyInstanceIUD}/series/{SeriesInstanceIUD}/albums/{album_id}`
 
 **Method** : `DELETE`
 
