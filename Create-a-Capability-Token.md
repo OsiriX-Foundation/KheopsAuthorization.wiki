@@ -23,7 +23,7 @@ This resource can be used by a user that want to create a capability token.
 
 **Success Response**
 
-If the study was shared successfully.
+If the token was created successfully.
 
 * **Status** : `201 Created`
 ```json
