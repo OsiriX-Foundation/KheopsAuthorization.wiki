@@ -101,17 +101,17 @@ While these resources are very similar in appearance to STOR-RS resources, they 
 
 A DICOMweb proxy will provide access to a specific user's content using a service URL that will identify a specific user. For the time being this proxy will be built into the *Authenitication Server*, but in time it may be moved to it's own server. These resources give the user the ability to manage *Capability Tokens*.
 
-* [Create a Capability Token]() : `POST /capabilities` <br>
+* [[Create a Capability Token|Create a Capability Token]] : `POST /capabilities` <br>
 *Requires an Access Token with the *user* specified as the sub claim.*
 
     Creates a new *Capability Token*.
 
-* [Get Capability Tokens]() : `GET /capabilities` <br>
+* [[Capabilities Tokens List|Capabilities Tokens List]] : `GET /capabilities` <br>
 *Requires an Access Token with the *user* specified as the sub claim.*
 
     Returns a list of the the user's *Capability Tokens*.
 
-* [Revoke a Capability Token]() : `POST /capabilities/{capability_id}/revoke` <br>
+* [[Revoke a Capability Token|Revoke a Capability Token]] : `POST /capabilities/{capability_id}/revoke` <br>
 *Requires an Access Token with the *user* specified as the sub claim.*
 
 
