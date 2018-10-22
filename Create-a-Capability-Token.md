@@ -26,7 +26,26 @@ This resource can be used by a user that want to create a capability token.
 If the study was shared successfully.
 
 * **Status** : `201 Created`
-
+```json
+{
+    "id": 2,
+    "secret": "yCq8BB4f5OESEknoLUbL0Z",
+    "title": "Twitter token",
+    "issued_at_time": "2018-10-22T14:20:59.790Z",
+    "not_before_time": "2018-10-22T14:20:59.734Z",
+    "expiration_time": "2019-01-22T14:20:59.734Z",
+    "revoked": false,
+    "read_permission": true,
+    "write_permission": false,
+    "download_permission": true,
+    "appropriate_permission": false,
+...
+    "scope_type": "album",
+    "scope_album": 2
+or
+    "scope_type": "user"
+}
+```
 **Error Response**
 
 If validation of the token fails:
