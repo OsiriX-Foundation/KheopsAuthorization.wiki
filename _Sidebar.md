@@ -12,6 +12,8 @@
      * [Remove a specific series from the Inbox][Delete-Series]
  * [DICOMweb Capability Tokens][dicomweb-capability-tokens]
      * [[Create a Capability Token|Create a Capability Token]]
+     * [[Capabilities Token List|Capabilities Token List]]
+     * [[Revoke a Capability Token|Revoke a Capability Token]]
  * [Webhooks][webhooks]
  * [Working with Albums][working-with-albums]
      * [[Album List|Album List]]
