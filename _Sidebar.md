@@ -14,6 +14,7 @@
      * [[Create a capability token|Create a Capability Token]]
      * [[Capabilities tokens list|Capabilities Tokens List]]
      * [[Revoke a capability token|Revoke a Capability Token]]
+     * [[Get info about a capability token|Capability Token Info]]
  * [Webhooks][webhooks]
  * [Working with Albums][working-with-albums]
      * [[Album List|Album List]]
