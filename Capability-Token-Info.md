@@ -13,7 +13,7 @@ This resource can be used just with a capability token (no more authorization ne
 
 **Success Response**
 
-If the token was created successfully.
+If the token was found.
 
 * **Status** : `200 Ok`
 ```json
