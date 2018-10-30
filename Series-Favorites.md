@@ -1,4 +1,4 @@
-Used to add a seriesto favorites. For adding a series, the calling user must have access to the series.
+Used to add a series to favorites. For adding a series, the calling user must have access to the series.
 
 ***URL*** : `/studies/{StudyInstanceUID}/series/{SeriesInstanceUID}/favorites`
 
