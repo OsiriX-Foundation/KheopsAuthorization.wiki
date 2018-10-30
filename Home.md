@@ -61,6 +61,13 @@ Study-level metadata WADO-RS queries follow the WADO-RS specification.
 
    Will return metadata for the series the user has access to.
 
+## Studies/Series Favorites
+
+* [[Mark a study as favorite|Study Favorites]] : `PUT /studies/{StudyInstanceUID}/favorites`<br>
+* [[Mark a series as favorite|Study Favorites]] : `PUT /studies/{StudyInstanceUID}/series/{SeriesInstanceUID}/favorites`<br>
+* [[Unmark a study as favorite|Study Favorites]] : `DELETE /studies/{StudyInstanceUID}/favorites`<br>
+* [[Unmark a series as favorite|Study Favorites]] : `DELETE /studies/{StudyInstanceUID}/series/{SeriesInstanceUID}/favorites`<br>
+
 ## Working with the *Inbox*
 
 While these resources are very similar in appearance to STOR-RS resources, they don't accept DICOM objects, and should be considered to be entirely different.
