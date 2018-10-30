@@ -64,9 +64,13 @@ Study-level metadata WADO-RS queries follow the WADO-RS specification.
 ## Studies/Series Favorites
 
 * [[Mark a study as favorite|Study Favorites]] : `PUT /studies/{StudyInstanceUID}/favorites`<br>
+
 * [[Mark a series as favorite|Series Favorites]] : `PUT /studies/{StudyInstanceUID}/series/{SeriesInstanceUID}/favorites`<br>
+
 * [[Remove a study of favorite|Study Remove Favorites]] : `DELETE /studies/{StudyInstanceUID}/favorites`<br>
+
 * [[Remove a series of favorite|Series Remove Favorites]] : `DELETE /studies/{StudyInstanceUID}/series/{SeriesInstanceUID}/favorites`<br>
+
 
 ## Working with the *Inbox*
 
