@@ -4,6 +4,11 @@
  * [Study List][study-list]
      * [Get a list of studies][Study-List]
      * [Get metadata for a study][Study-Metadata]
+ * [Studies/Series Favorites][Studies-Series-Favorites]
+     * [Mark a study as favorite][Study Favorites]
+     * [Mark a seriesas favorite][Series Favorites]
+     * [Remove a study of favorite][Study Remove Favorites]
+     * [Remove a series of favorite][Series Remove Favorites]
  * [Working with the Inbox][working-with-the-inbox]
      * [Give a user access to a study (send)][Send-Study]
      * [Give a user access to a specific series (send)][Send-Series]
@@ -38,6 +43,7 @@
 
 
 [home]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki
+[Studies-Series-Favorites]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#studiesseries-favorites
 [authentication-api]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#authentication-api
 [Request-an-Access-Token]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki/Request-an-Access-Token
 [study-list]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#study-list
