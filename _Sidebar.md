@@ -15,6 +15,8 @@
      * [Give a user access to a specific series (self appropriate)][Self-Appropriate-Series]
      * [Remove a study from the Inbox][Delete-Study]
      * [Remove a specific series from the Inbox][Delete-Series]
+     * [[Post study comment|Get comments about a study]]
+     * [[Get study comments|Post a comment about a study]]
  * [DICOMweb Capability Tokens][dicomweb-capability-tokens]
      * [[Create a capability token|Create a Capability Token]]
      * [[Capabilities tokens list|Capabilities Tokens List]]
