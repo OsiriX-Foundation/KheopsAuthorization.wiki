@@ -1,6 +1,6 @@
 Used to add an user to an album. For adding an user, the calling user must be an admin or an user with "addUser" permission.
 
-***URL*** : `/album/{album_id}/users{user}`
+***URL*** : `/album/{album_id}/users/{user}`
 
 **Method** : `PUT`
 
