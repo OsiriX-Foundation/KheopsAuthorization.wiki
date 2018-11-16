@@ -194,3 +194,6 @@ Albums are groups of series.
 *Requires an Access Token with access to the album.*
 
 ## Others
+
+* [[User info|user info]] : `GET /users` <br>
+*Requires an Access Token with user access.*
