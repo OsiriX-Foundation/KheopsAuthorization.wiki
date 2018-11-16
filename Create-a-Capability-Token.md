@@ -17,13 +17,13 @@ This resource can be used by a user that want to create a capability token.
 * `title={title}` title of the token
 * `scope_type=user` or `album`
     *  if scope_type=album `album={album_id}`
+    * `read_permission={boolean}` (Optionnal) default value : false
+        * Only if read_permission=true
+        * `appropriate_permission={boolean}` (Optionnal) default value : false
+        * `download_permission={boolean}`(Optionnal) default value : false
+    * `write_permission={boolean}` (Optionnal) default value : false
 * `expiration_time={time}`
 * `not_before_time={time}`
-* `read_permission={boolean}` (Optionnal) default value : false
-    * Only if read_permission=true
-    * `appropriate_permission={boolean}` (Optionnal) default value : false
-    * `download_permission={boolean}`(Optionnal) default value : false
-* `write_permission={boolean}` (Optionnal) default value : false
 
 
 **Success Response**
