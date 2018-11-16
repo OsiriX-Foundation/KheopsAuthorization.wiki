@@ -192,3 +192,5 @@ Albums are groups of series.
 
 * [[Get a list of events (comments and/or mutations)|Get a list of events (comments and mutations)]] : `GET /album/{album_id}/events` <br>
 *Requires an Access Token with access to the album.*
+
+## Others
