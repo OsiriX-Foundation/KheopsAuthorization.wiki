@@ -42,6 +42,8 @@
      * [[Remove an album from favorites|Remove an album from favorites]]
      * [[Post a comment|Post a comment]]
      * [[Get a list of events (comments and mutations)|Get a list of events (comments and mutations)]]
+* [Others][others]
+     * [[User info|user info]]
 
 
 [home]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki
@@ -60,3 +62,4 @@
 [dicomweb-capability-tokens]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#dicomweb-capability-tokens
 [webhooks]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#webhooks
 [working-with-albums]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#working-with-albums
+[others]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#others
