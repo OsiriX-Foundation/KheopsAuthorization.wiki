@@ -69,12 +69,12 @@ Custom Parameters
    * `PatientID` or `00100020`
    * `StudyID` or `00200010`
 
-* `albums={album_id}` : Filter the returned studies to only include series that are in the specified album.
+* `album={album_id}` : Filter the returned studies to only include series that are in the specified album.
 * `inbox` : Filter returned studies to only include series in the inbox.
 
    Note : 
 
-   Use `albums={album_id}` or `inbox` not both. If you dont use `album` or `inbox` the QIDO will return all series from the inbox and all albums that are accessible by the user.
+   Use `album={album_id}` or `inbox` not both. If you dont use `album` or `inbox` the QIDO will return all series from the inbox and all albums that are accessible by the user.
 
 **Response**
 
