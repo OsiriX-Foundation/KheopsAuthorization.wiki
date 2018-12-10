@@ -21,6 +21,8 @@ Used to edit an album (only for an admin).
 * `deleteSeries={true/false}` (Optional)
 * `addSeries={true/false}` (Optional)
 * `writeComments={true/false}` (Optional)
+* `notificationNewSeries={true/false}` (Optional)
+* `notificationNewComment={true/false}` (Optional)
 
 **Success Response**
 
