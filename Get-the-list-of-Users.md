@@ -21,7 +21,7 @@ The user must be an admin or an user with "addUser" permission of the `{album}`.
         "user_name": "user@domain.com",
         "is_admin": false
    },
-   {...}
+   {"..."}
 ]
 ```
 
