@@ -9,9 +9,9 @@ Used to create an new album. When a user create a new album, he is automatically
 **Headers**
 
 * `Accept` : If present, require that this value be `application/json`
-* `Content-Type` : `application/x-www-form-urlencoded`
+* `Content-Type` : Must be : `application/x-www-form-urlencoded`
 
-**Body x-www-form-urlencoded**
+**Parameters**
 
 * `name={name}` (Optional)
 * `description={description}` (Optional)
