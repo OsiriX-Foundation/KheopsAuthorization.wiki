@@ -10,7 +10,7 @@ This resource can be used by a user that want to create a capability token.
 **Headers**
 
 * `Accept` : If present, require that this value be `application/json`
-* `Content-Type` : If present, require that this value be `application/x-www-form-urlencoded`
+* `Content-Type` : Must be `application/x-www-form-urlencoded`
 
 **Parameters**
 
