@@ -12,7 +12,7 @@ This resource can be used by a user that want to create a capability token.
 * `Accept` : If present, require that this value be `application/json`
 * `Content-Type` : If present, require that this value be `application/x-www-form-urlencoded`
 
-**URL Parameters**
+**Parameters**
 
 * `title={title}` title of the token
 * `scope_type=user` or `album`
