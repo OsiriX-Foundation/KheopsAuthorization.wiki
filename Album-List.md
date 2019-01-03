@@ -46,7 +46,7 @@ Header `X-Total-Count` contains the total number of albums to which the user has
 ```json
 [
     {
-        "album_id": "6",
+        "album_id": "37bs6GW5cR",
         "name": "album name",
         "description": "some description",
         "created_time": "2018-08-12T08:22:31",
