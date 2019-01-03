@@ -27,7 +27,7 @@ Used to create an new album. When a user create a new album, he is automatically
 * **Status** : `201 Created`
 ```json
 {
-    "album_id": 6,
+    "album_id": "37bs6GW5cR",
     "name": "album name",
     "description": "some description",
     "created_time": "2018-09-21T11:50:23",
