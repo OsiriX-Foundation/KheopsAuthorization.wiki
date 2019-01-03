@@ -29,7 +29,7 @@ Used to edit an album (only for an admin).
 * **Status** : `200 OK`
 ```json
 {
-    "album_id": "6",
+    "album_id": "37bs6GW5cR",
     "name": "album name",
     "description": "some description",
     "created_time": "2018-09-21T11:50:23",
