@@ -139,7 +139,7 @@ EDIT_ALBUM:
     "origin_name": "user1@domain.com",
     "post_date": "2018-09-20T06:58:28",
     "mutation_type": "EDIT_ALBUM",
-    "..." : ...
+    "..." : ...coming soon
 }
 ```
 
