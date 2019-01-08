@@ -9,8 +9,9 @@ The user must be am admin or an user with "comments" permission.
 **Headers**
 
 * `Accept` : If present, require that this value be `application/json`
+* `Content-Type` : Must be : `application/x-www-form-urlencoded`
 
-**URL Parameters**
+**Parameters**
 
 * `comment={comment}`
 * `to_user={user}` if set : the comment is private else, it's a public comment
