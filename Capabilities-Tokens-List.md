@@ -19,7 +19,7 @@ The results are sort by `issued_at_time` descending
 ```json
 [
     {
-        "id": 2,
+        "id": "KbSVRVsa0r",
         "secret": "yCq8BB4f5OESEknoLUbL0Z",
         "title": "Twitter token",
         "issued_at_time": "2018-10-22T14:20:59.790Z",
