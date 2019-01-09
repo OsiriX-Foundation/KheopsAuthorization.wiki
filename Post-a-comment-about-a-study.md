@@ -25,3 +25,7 @@ The user must be am admin or an user with "comments" permission.
 If the user is not found.<br>
 
 * **Status** : `404 Not Found`
+
+If the parameter comment is empty.<br>
+
+* **Status** : `400 Bad Request`
