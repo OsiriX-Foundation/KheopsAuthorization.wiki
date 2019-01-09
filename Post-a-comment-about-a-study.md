@@ -1,4 +1,5 @@
 Used to post a comment (private or public) about a study. For posting a comment, the user must have access minimum one series of the study.
+
 ***URL*** : `/studies/{StudyInstanceUID}/comments`
 
 **Method** : `POST`
