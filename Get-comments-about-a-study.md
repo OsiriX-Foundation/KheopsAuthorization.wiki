@@ -74,3 +74,7 @@ If the user is not found.<br>
 If the study is not found.
 
 * **Status** : `404 Not Found`
+
+If parameters are bad (limit=-4).
+
+* **Status** : `400 Bad Request`
