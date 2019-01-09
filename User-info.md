@@ -14,7 +14,7 @@ Used to know if an user name or user email is valid.
 **Query Parameters**
 
 * `reference={reference}` 
-   * `{reference}` can be **email** or **pseudo** or **sub**
+   * `{reference}` can be **email** or **pseudo(not yet implemented)** or **sub**
 
 **Success Response**
 
