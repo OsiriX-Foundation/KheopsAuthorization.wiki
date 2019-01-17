@@ -23,7 +23,7 @@ Used to know if an user name or user email is valid.
 ```json
 {
     "email": "user@domain.com",
-    "sub": 2785608376508
+    "sub": "3685d976-f1d6-443c-95d4-95ee4b749878"
 }
 
 ```
