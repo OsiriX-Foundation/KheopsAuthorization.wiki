@@ -11,6 +11,10 @@ The user must be an admin or an user of the `{album_id}`.
 
 * `Accept` : If present, require that this value be `application/json`
 
+**URL Parameters**
+
+* `includeUsers={true/false}` by default : false
+
 **Success Response**
 
 * **Status** : `200 OK`
