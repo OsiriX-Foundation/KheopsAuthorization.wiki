@@ -28,6 +28,7 @@ The user must be an admin or an user of the `{album_id}`.
     "last_event_time": "2018-09-21T11:50:23",
     "number_of_users": 1,
 ```
+Only if `includeUsers={true}`
 ```json
     "users": [
         {
