@@ -27,6 +27,22 @@ The user must be an admin or an user of the `{album_id}`.
     "created_time": "2018-09-21T11:50:23",
     "last_event_time": "2018-09-21T11:50:23",
     "number_of_users": 1,
+```
+```json
+    "users": [
+        {
+            "user_name": "user1@domaine.com",
+            "user_id": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+            "is_admin": true
+        },
+        {
+            "user_name": "user2@domaine.com",
+            "user_id": "baa88921-db53-4a59-80d3-7853da25e7f0",
+            "is_admin": false
+        }
+    ],
+```
+```json
     "number_of_comments": 0,
     "number_of_studies": 0,
     "add_user": false,
