@@ -91,3 +91,7 @@ If the user is not a member of the album.
 
 * **Status** : `404 Not Found`
 
+If `includeUsers={true}` and the user can't see the users list
+
+* **Status** : `403 Forbidden`
+
