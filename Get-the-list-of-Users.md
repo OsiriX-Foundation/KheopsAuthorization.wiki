@@ -19,8 +19,8 @@ The user must be an admin or an user with "addUser" permission of the `{album}`.
 [
     {
         "user_name": "user@domain.com",
-        "is_admin": false,
-        "user_id": "3685d976-f1d6-443c-95d4-95ee4b749878"
+        "user_id": "3685d976-f1d6-443c-95d4-95ee4b749878",
+        "is_admin": false
    },
    {"..."}
 ]
