@@ -53,6 +53,12 @@ Only accept the follwing QIDO-RS parameters
 * `offset={offset}`
 * `fuzzymatching={true/false}` by default : false
     * Use SOUNDEX algorithm
+* `favorite={true}` 
+    *  Return only favorites study.
+* `includefield={00012345}` or `includefield={favorite}`
+    *  Return the sum of favorites series in the study
+* `includefield={00012346}` or `includefield={comments}`
+    *  Return the number of comments
 
 Custom Parameters
 
