@@ -68,15 +68,14 @@ Custom Parameters
    * `StudyInstanceUID` or `00080020`
    * `PatientID` or `00100020`
    * `StudyID` or `00200010`
-
-* `album={album_id}` : Filter the returned studies to only include series that are in the specified album.
-* `inbox` : Filter returned studies to only include series in the inbox.
 * `favorite={true}` 
     *  Return only favorites study.
 * `includefield={00012345}` or `includefield={favorite}`
     *  Return the sum of favorites series in the study
 * `includefield={00012346}` or `includefield={comments}`
     *  Return the number of comments
+* `album={album_id}` : Filter the returned studies to only include series that are in the specified album.
+* `inbox` : Filter returned studies to only include series in the inbox.
 
    Note : 
 
