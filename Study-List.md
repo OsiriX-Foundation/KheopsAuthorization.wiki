@@ -53,12 +53,6 @@ Only accept the follwing QIDO-RS parameters
 * `offset={offset}`
 * `fuzzymatching={true/false}` by default : false
     * Use SOUNDEX algorithm
-* `favorite={true}` 
-    *  Return only favorites study.
-* `includefield={00012345}` or `includefield={favorite}`
-    *  Return the sum of favorites series in the study
-* `includefield={00012346}` or `includefield={comments}`
-    *  Return the number of comments
 
 Custom Parameters
 
@@ -77,6 +71,12 @@ Custom Parameters
 
 * `album={album_id}` : Filter the returned studies to only include series that are in the specified album.
 * `inbox` : Filter returned studies to only include series in the inbox.
+* `favorite={true}` 
+    *  Return only favorites study.
+* `includefield={00012345}` or `includefield={favorite}`
+    *  Return the sum of favorites series in the study
+* `includefield={00012346}` or `includefield={comments}`
+    *  Return the number of comments
 
    Note : 
 
