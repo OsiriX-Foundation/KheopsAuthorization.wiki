@@ -21,14 +21,14 @@ If the token was found.
     "not_before_time": "2018-10-22T14:20:59.734Z",
     "expiration_time": "2019-01-22T14:20:59.734Z",
     "revoked": false,
-    "read_permission": true,
-    "write_permission": false,
-    "download_permission": true,
-    "appropriate_permission": false,
 ```
 ```json
     "scope_type": "album",
     "scope_album": "qs78F5Cd2X"
+    "read_permission": true,
+    "write_permission": false,
+    "download_permission": true,
+    "appropriate_permission": false,
 ```
 or
 ```json
