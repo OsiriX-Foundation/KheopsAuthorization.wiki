@@ -22,8 +22,8 @@ This resource can be used by a user that want to create a capability token.
         * `appropriate_permission={boolean}` (Optionnal) default value : false
         * `download_permission={boolean}`(Optionnal) default value : false
     * `write_permission={boolean}` (Optionnal) default value : false
-* `expiration_time={time}`
-* `not_before_time={time}`
+* `expiration_time={time}` (Optionnal) default value : 3 days
+* `not_before_time={time}` (Optionnal) default value : Now
 
 
 **Success Response**
