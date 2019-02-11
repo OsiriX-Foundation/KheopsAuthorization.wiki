@@ -20,17 +20,27 @@ The results are sort by `issued_at_time` descending
 [
     {
         "id": "KbSVRVsa0r",
-        "secret": "yCq8BB4f5OESEknoLUbL0Z",
         "title": "Twitter token",
         "issued_at_time": "2018-10-22T14:20:59.790Z",
         "not_before_time": "2018-10-22T14:20:59.734Z",
         "expiration_time": "2019-01-22T14:20:59.734Z",
         "revoked": false,
+        "scope_type": "user"
+    },
+    {
+        "id": "TCh6D5l9Jn",
+        "title": "Facebook token",
+        "issued_at_time": "2018-10-22T14:20:59.790Z",
+        "not_before_time": "2018-10-22T14:20:59.734Z",
+        "expiration_time": "2019-01-22T14:20:59.734Z",
+        "revoke_time": "2019-01-22T14:20:59.734Z",
+        "revoked": true,
         "read_permission": true,
         "write_permission": false,
         "download_permission": true,
         "appropriate_permission": false,
-        "scope_type": "user"
+        "scope_type": "album",
+        "scope_album": "vc2AP8VGdW5"
     },
     {...}
 ]
