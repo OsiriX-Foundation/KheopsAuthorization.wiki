@@ -38,7 +38,7 @@ If the token was created successfully.
     "title": "Twitter token",
     "issued_at_time": "2018-10-22T14:20:59.790Z",
     "not_before_time": "2018-10-22T14:20:59.734Z",
-    "expiration_time": "2019-01-22T14:20:59.734Z",
+    "expiration_time": "2018-10-13T14:20:59.734Z",
     "revoked": false,
 ```
 ```json
