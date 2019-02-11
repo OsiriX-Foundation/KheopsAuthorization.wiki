@@ -121,7 +121,7 @@ A DICOMweb proxy will provide access to a specific user's content using a servic
 * [[Revoke a capability token|Revoke a Capability Token]] : `POST /capabilities/{capability_id}/revoke` <br>
 *Requires an Access Token with the *user* specified as the sub claim.*
 
-* [[Get info about a capability token|Capability Token Info]] : `GET/capabilities/{capability_token}` <br>
+* [[Get info about a capability token|Capability Token Info]] : `GET/capabilities/{capability_id}` <br>
 
 
 ## Webhooks
