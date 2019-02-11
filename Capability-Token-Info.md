@@ -1,11 +1,11 @@
 This resource can be used just with a capability token (no more authorization needed)
 
 
-**URL** : `/capabilities/{capability_token}`
+**URL** : `/capabilities/{capability_id}`
 
 **Method** : `GET`
 
-**Auth Required** : -
+**Auth Required** : Authorization with a JWT Bearer token with the user as the sub claim.
 
 **Headers**
 
@@ -18,6 +18,7 @@ If the token was found.
 * **Status** : `200 Ok`
 ```json
 {
+    "issued_at_time": "2019-02-11T16:19:16.687Z",
     "not_before_time": "2018-10-22T14:20:59.734Z",
     "expiration_time": "2019-01-22T14:20:59.734Z",
     "revoked": false,
