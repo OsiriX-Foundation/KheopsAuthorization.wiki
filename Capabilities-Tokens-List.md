@@ -43,7 +43,7 @@ The results are sort by `issued_at_time` descending
         "album": {
             "id": "hx7S6Q2nv0",
             "name": "The album name"
-    }
+        }
     },
     {...}
 ]
