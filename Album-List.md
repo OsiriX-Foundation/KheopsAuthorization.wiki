@@ -38,6 +38,12 @@ Used to get a list of albums for a given user.
    * `sort={param}` for ascending
    * `sort=-{param}` for descending
 
+* `canCreateCapabilityToken={true/false}` by default : false
+
+Return a list of albums where the user can create a Capability Token
+* `canAddSeries={true/false}` by default : false
+
+Return a list of albums where the user can upload series 
 **Success Response**
 
 * **Status** : `200 OK`
