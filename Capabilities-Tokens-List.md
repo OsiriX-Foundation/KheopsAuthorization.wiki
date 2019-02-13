@@ -40,7 +40,10 @@ The results are sort by `issued_at_time` descending
         "download_permission": true,
         "appropriate_permission": false,
         "scope_type": "album",
-        "scope_album": "vc2AP8VGdW5"
+        "album": {
+            "id": "hx7S6Q2nv0",
+            "name": "The album name"
+    }
     },
     {...}
 ]
