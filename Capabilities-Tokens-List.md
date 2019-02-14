@@ -32,6 +32,7 @@ The results are sort by `issued_at_time` descending
         "title": "Facebook token",
         "issued_at_time": "2018-10-22T14:20:59.790Z",
         "not_before_time": "2018-10-22T14:20:59.734Z",
+        "last_use": "2018-11-12T13:23:46.156Z",
         "expiration_time": "2019-01-22T14:20:59.734Z",
         "revoke_time": "2019-01-22T14:20:59.734Z",
         "revoked": true,
