@@ -1,6 +1,6 @@
 Used to get all comments (private and public) and all mutations about an album. For getting events, the user must be a memeber of the album.
 
-***URL*** : `/album/{album_id}/events`
+***URL*** : `/albums/{album_id}/events`
 
 **Method** : `GET`
 
