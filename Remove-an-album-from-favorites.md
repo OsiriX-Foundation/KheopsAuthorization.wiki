@@ -1,6 +1,6 @@
 Used to remove an album to favorites. For removing an album, the calling user must be a member of the album.
 
-***URL*** : `/album/{album_id}/favorites`
+***URL*** : `/albums/{album_id}/favorites`
 
 **Method** : `DELETE`
 
