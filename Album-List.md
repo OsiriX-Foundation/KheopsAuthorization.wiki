@@ -1,6 +1,6 @@
 Used to get a list of albums for a given user.
 
-***URL*** : `/album`
+***URL*** : `/albums`
 
 **Method** : `GET`
 
