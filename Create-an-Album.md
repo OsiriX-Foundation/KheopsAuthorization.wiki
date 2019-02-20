@@ -1,6 +1,6 @@
 Used to create an new album. When a user create a new album, he is automatically an admin.
 
-***URL*** : `/album`
+***URL*** : `/albums`
 
 **Method** : `POST`
 
