@@ -1,6 +1,6 @@
 Used to delete completely an album (only for an admin).
 
-***URL*** : `/album/{album_id}`
+***URL*** : `/albums/{album_id}`
 
 **Method** : `DELETE`
 
