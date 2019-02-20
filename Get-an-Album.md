@@ -1,6 +1,6 @@
 Used to get a specific album 
 
-***URL*** : `/album/{album_id}`
+***URL*** : `/albums/{album_id}`
 
 **Method** : `GET`
 
