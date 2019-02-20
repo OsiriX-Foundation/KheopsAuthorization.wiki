@@ -1,6 +1,6 @@
 Used to get the list of all users to an album. The calling user must be an admin or an user with "addUser" permission.
 
-***URL*** : `/album/{album_id}/users`
+***URL*** : `/albums/{album_id}/users`
 
 **Method** : `GET`
 
