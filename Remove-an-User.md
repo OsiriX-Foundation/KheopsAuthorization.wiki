@@ -1,6 +1,6 @@
 Used to remove an user to an album. For removing an user, the calling user must be an admin. This end point can be used for exit an album. In this case, the calling user and the user are same.
 
-***URL*** : `/album/{album_id}/users{user}`
+***URL*** : `/albums/{album_id}/users{user}`
 
 **Method** : `DELETE`
 
