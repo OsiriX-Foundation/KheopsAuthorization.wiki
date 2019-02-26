@@ -5,7 +5,7 @@ Used to remove an user to an album. For removing an user, the calling user must 
 **Method** : `DELETE`
 
 **Auth Required** : Authorization with a JWT Bearer token with the user as the *sub* claim.
-The user must be an admin or the calling user and the user must be same`.
+The calling user must be an admin or the calling user and the user must be same`.
 
 **Success Response**
 
