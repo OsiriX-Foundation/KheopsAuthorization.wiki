@@ -10,9 +10,8 @@ The user must an admin or an user with "addSeries" permission.
 **URL Parameters**
 
 * `album={from_album_id}` (Optional)
-* `inbox={boolean}` (Optional)
+* `inbox=true` (Optional)
 
-If album and inbox are null, the send request send all studies from inbox and all albums.<br>
 Use **only one** of these two parameters for specify the source of the study.
 
 
