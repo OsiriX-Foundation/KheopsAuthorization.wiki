@@ -8,7 +8,8 @@ Used to get a list of capabilities token for a given user.
 
 **URL Parameters**
 
-* `show_revoked={boolean}` (Optionnal) default value : false
+* `valid={boolean}` (Optionnal) default value : false
+* `album={albumID}` (Optionnal) Show all the capabilities token for an album
 
 **Success Response**
 
