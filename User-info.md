@@ -14,7 +14,9 @@ Used to know if an user name or user email is valid.
 **Query Parameters**
 
 * `reference={reference}` 
-   * `{reference}` can be **email** or **pseudo(not yet implemented)** or **sub**
+   * `{reference}` can be **email** or **sub**
+* `album={albumId}` (optional)
+* `studyInstanceUID={studyInstanceUID}` (optional)
 
 **Success Response**
 
@@ -25,7 +27,22 @@ Used to know if an user name or user email is valid.
     "email": "user@domain.com",
     "sub": "3685d976-f1d6-443c-95d4-95ee4b749878"
 }
-
+```
+or
+```json
+{
+    "email": "user@domain.com",
+    "sub": "3685d976-f1d6-443c-95d4-95ee4b749878",
+    "album_access": true
+}
+```
+or
+```json
+{
+    "email": "user@domain.com",
+    "sub": "3685d976-f1d6-443c-95d4-95ee4b749878",
+    "study_access": true
+}
 ```
 
 **Error Response**
