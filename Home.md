@@ -220,6 +220,6 @@ Albums are groups of series.
 * [[Edit a report provider|Edit a report provider]] : `PATCH /albums/{album_id}/reportproviders/{client_id}` <br>
 *Requires an Access Token with admin access to the album.*
 
-* [[Test a report provider uri|Test a report provider uri]] : `XXX /reportproviders/test` <br>
+* [[Test a report provider uri|Test a report provider uri]] : `POST /reportproviders/testuri` <br>
 
 
