@@ -65,4 +65,4 @@
 [webhooks]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#webhooks
 [working-with-albums]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#working-with-albums
 [others]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#others
-[others]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#report-providers
+[report-providers]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#report-providers
