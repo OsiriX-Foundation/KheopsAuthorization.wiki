@@ -44,6 +44,8 @@
      * [[Get a list of events (comments and mutations)|Get a list of events (comments and mutations)]]
 * [Others][others]
      * [[User info|user info]]
+* [Report Providers][report-providers]
+     * [[New Report Provider|New Report Provider]]
 
 
 [home]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki
@@ -63,3 +65,4 @@
 [webhooks]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#webhooks
 [working-with-albums]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#working-with-albums
 [others]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#others
+[others]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#report-providers
