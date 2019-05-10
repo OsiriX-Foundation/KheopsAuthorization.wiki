@@ -46,6 +46,13 @@
      * [[User info|user info]]
 * [Report Providers][report-providers]
      * [[New Report Provider|New Report Provider]]
+     * [[Generate a report|Generate a report]]
+     * [[Get a report provider configuration|Generate a report]]
+     * [[Get a list of report providers|Get a list of report providers]]
+     * [[Get a report provider|Get a report provider]]
+     * [[Delete a report provider|Delete a report provider]]
+     * [[Edit a report provider|Edit a report provider]]
+     * [[Test a report provider uri|Test a report provider uri]]
 
 
 [home]: https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki
