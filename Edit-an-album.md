@@ -1,6 +1,6 @@
 Used to edit an album (only for an admin).
 
-***URL*** : `/albums/{album}`
+***URL*** : `/albums/{album_id}`
 
 **Method** : `PATCH`
 
