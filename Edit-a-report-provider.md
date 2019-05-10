@@ -41,6 +41,7 @@ If the user is not an admin <br>
 
 * **Status** : `404 Not Found`
 
-If the url is not valid
+If the url is not valid <br>
+If the client id is not found
 
 * **Status** : `400 Bad Request`
