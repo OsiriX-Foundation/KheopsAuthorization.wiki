@@ -135,21 +135,21 @@ The *Authentication Server* will need to implement webhooks in order to accompli
 
 Albums are groups of series. 
 
-* [[Get a list of albums|Album List]] : `GET /album` <br>
+* [[Get a list of albums|Album List]] : `GET /albums` <br>
 *Requires an Access Token with the user as the sub claim.*
 
-* [[Get metadata for an album|Get an Album]] : `GET /album/{album_id}` <br>
+* [[Get metadata for an album|Get an Album]] : `GET /albums/{album_id}` <br>
 *Requires an Access Token with the user as the sub claim. The user must be an user or an admin.*
 
-* [[Create an album|Create an album]] : `POST /album` <br>
+* [[Create an album|Create an album]] : `POST /albums` <br>
 *Requires an Access Token with a *user* specified as the sub claim.*
 
     The user who creates the album is automatically set as admin.
 
-* [[Edit an album|Edit an album]] : `PATCH/album/{album_id}` <br>
+* [[Edit an album|Edit an album]] : `PATCH/albums/{album_id}` <br>
 *Requires an Access Token with a *user* specified as the sub claim.*
 
-* [[Delete an album|Delete an Album]] : `DELETE /album/{album_id}` <br>
+* [[Delete an album|Delete an Album]] : `DELETE /albums/{album_id}` <br>
 *Requires an Access Token with admin access to the album.*
 
 * [[Add a study|Add a study]] : `PUT/studies/{StudyInstanceIUD}/albums/{album_id}` <br>
@@ -166,31 +166,31 @@ Albums are groups of series.
 
 * Retrieve studies using the study list resource. [here](https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#study-list)
 
-* [[Add an user|Add an User]] : `PUT /album/{album_id}/users/{user}` <br>
+* [[Add an user|Add an User]] : `PUT /albums/{album_id}/users/{user}` <br>
 *Requires an Access Token with admin access to the album or with "addUser" permission.*
 
-* [[Remove an user|Remove an User]] : `DELETE /album/{album_id}/users/{user}` <br>
+* [[Remove an user|Remove an User]] : `DELETE /albums/{album_id}/users/{user}` <br>
 *Requires an Access Token with admin access to the album, or an Access Token with the **user** as the sub claim.*
 
-* [[Get the list of users|Get the list of Users]] : `GET /album/{album_id}/users` <br>
+* [[Get the list of users|Get the list of Users]] : `GET /albums/{album_id}/users` <br>
 *Requires an Access Token with access to the album.*
 
-* [[Upgrade an user to admin|Upgrade an user to Admin]] : `PUT /album/{album_id}/users/{user}/admin` <br>
+* [[Upgrade an user to admin|Upgrade an user to Admin]] : `PUT /albums/{album_id}/users/{user}/admin` <br>
 *Requires an Access Token with admin access to the album.*
 
-* [[Downgrade an admin to User|Downgrade an admin to User]] : `DELETE /album/{album_id}/users/{user}/admin` <br>
+* [[Downgrade an admin to User|Downgrade an admin to User]] : `DELETE /albums/{album_id}/users/{user}/admin` <br>
 *Requires an Access Token with admin access to the album.*
 
-* [[Add an album to favorites|Add an album to favorites]] : `PUT/album/{album_id}/favorites` <br>
+* [[Add an album to favorites|Add an album to favorites]] : `PUT/albums/{album_id}/favorites` <br>
 *Requires an Access Token with access to the album.*
 
-* [[Remove an album from favorites|Remove an album from favorites]] : `DELETE /album/{album_id}/favorites` <br>
+* [[Remove an album from favorites|Remove an album from favorites]] : `DELETE /albums/{album_id}/favorites` <br>
 *Requires an Access Token with access to the album.*
 
-* [[Post a comment|Post a comment]] : `POST /album/{album_id}/comments` <br>
+* [[Post a comment|Post a comment]] : `POST /albums/{album_id}/comments` <br>
 *Requires an Access Token with admin access to the album or with "writeComment" permission.*
 
-* [[Get a list of events (comments and/or mutations)|Get a list of events (comments and mutations)]] : `GET /album/{album_id}/events` <br>
+* [[Get a list of events (comments and/or mutations)|Get a list of events (comments and mutations)]] : `GET /albums/{album_id}/events` <br>
 *Requires an Access Token with access to the album.*
 
 ## Others
