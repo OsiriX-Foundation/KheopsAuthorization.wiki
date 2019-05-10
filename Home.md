@@ -197,3 +197,29 @@ Albums are groups of series.
 
 * [[User info|user info]] : `GET /users` <br>
 *Requires an Access Token with user access.*
+
+## Report Providers
+
+* [[New Report Provider|New Report Provider]] : `POST /albums/{album_id}/reportproviders` <br>
+*Requires an Access Token with admin access to the album.*
+
+* [[Generate a report|Generate a report]] : `POST /report` <br>
+*Requires an Access Token with access to the album.*
+
+* [[Get a report provider configuration|Generate a report]] : `GET /reportproviders{client_id}/configuration` <br>
+
+* [[Get all report providers|Get all report providers]] : `GET /albums/{album_id}/reportproviders` <br>
+*Requires an Access Token with access to the album.*
+
+* [[Get a report provider|Get a report provider]] : `GET /albums/{album_id}/reportproviders/{client_id}` <br>
+*Requires an Access Token with access to the album.*
+
+* [[Delete a report provider|Delete a report provider]] : `DELETE /albums/{album_id}/reportproviders/{client_id}` <br>
+*Requires an Access Token with admin access to the album.*
+
+* [[Edit a report provider|Edit a report provider]] : `PATCH /albums/{album_id}/reportproviders/{client_id}` <br>
+*Requires an Access Token with admin access to the album.*
+
+* [[Test a report provider uri|Test a report provider uri]] : `XXX /reportproviders/test` <br>
+
+
