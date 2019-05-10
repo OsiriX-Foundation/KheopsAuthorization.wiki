@@ -206,7 +206,7 @@ Albums are groups of series.
 * [[Generate a report|Generate a report]] : `POST /report` <br>
 *Requires an Access Token with access to the album.*
 
-* [[Get a report provider configuration|Generate a report]] : `GET /reportproviders{client_id}/configuration` <br>
+* [[Get a report provider configuration|Generate a report]] : `GET /reportproviders/{client_id}/configuration` <br>
 
 * [[Get a list of report providers|Get a list of report providers]] : `GET /albums/{album_id}/reportproviders` <br>
 *Requires an Access Token with access to the album.*
