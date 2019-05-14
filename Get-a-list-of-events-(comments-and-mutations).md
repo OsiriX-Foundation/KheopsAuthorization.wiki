@@ -160,7 +160,7 @@ CREATE_REPORT_PROVIDER, EDIT_REPORT_PROVIDER, DELETE_REPORT_PROVIDER:
     "mutation_type": "CREATE_REPORT_PROVIDER",
     "report_provider": {
         "name": "name",
-        "is_removed": false
+        "is_removed": false,
         "id": "dhiuGD29Hhbniu"
     }
 }
