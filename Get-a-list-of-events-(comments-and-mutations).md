@@ -16,7 +16,7 @@ The user must be a member of the album.
 
 * `types={comments,mutations}` (Optional)
   * "comments" return all publics comments and all pivates comments with the calling user order by date.
-  * "mutations" return all events about the album like : AddUser, AddAdmin, RemoveUser, PromoteAdmin, DemoteAdmin, CreateAlbum, LeaveAlbum, ImportStudy, ImportSeries, RemoveStudy, RemoveSeries, EditAlbum, CreateReportProvider, EditReportProvider, DeleteReportProvider
+  * "mutations" return all events about the album like : AddUser, AddAdmin, RemoveUser, PromoteAdmin, DemoteAdmin, CreateAlbum, LeaveAlbum, ImportStudy, ImportSeries, RemoveStudy, RemoveSeries, EditAlbum, CreateReportProvider, EditReportProvider, DeleteReportProvider, NewReport
 * `limit={limit}` (Optional)
 * `offset={offset}` (Optional)
 
@@ -175,6 +175,48 @@ CREATE_REPORT_PROVIDER, EDIT_REPORT_PROVIDER, DELETE_REPORT_PROVIDER:
         "name": "name",
         "is_removed": true
     }
+}
+```
+NEW_REPORT:
+```json
+{
+    "event_type": "Mutation",
+    "origin_name": "user1@domain.com",
+    "post_date": "2018-09-20T06:58:28",
+    "mutation_type": "NEW_REPORT",
+    "report_provider": {
+        "name": "name",
+        "is_removed": false,
+        "id": "dhiuGD29Hhbniu"
+    }
+    "study": {
+       "UID": "2.16.840.1.113669.632.20.1211.10000314223",
+       "description": "PET^PETCT_WB_apc (Adult)"
+    },
+    "series": {
+       "UID": "3.14.840.5.751489.471.55.1218.14752314753",
+       "description": "report description"
+    } 
+}
+```
+```json
+{
+    "event_type": "Mutation",
+    "origin_name": "user1@domain.com",
+    "post_date": "2018-09-20T06:58:28",
+    "mutation_type": "NEW_REPORT",
+    "report_provider": {
+        "name": "name",
+        "is_removed": true
+    }
+    "study": {
+       "UID": "2.16.840.1.113669.632.20.1211.10000314223",
+       "description": "PET^PETCT_WB_apc (Adult)"
+    },
+    "series": {
+       "UID": "3.14.840.5.751489.471.55.1218.14752314753",
+       "description": "report description"
+    } 
 }
 ```
 
