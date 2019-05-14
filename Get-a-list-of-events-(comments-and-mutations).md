@@ -188,7 +188,7 @@ NEW_REPORT:
         "name": "name",
         "is_removed": false,
         "id": "dhiuGD29Hhbniu"
-    }
+    },
     "study": {
        "UID": "2.16.840.1.113669.632.20.1211.10000314223",
        "description": "PET^PETCT_WB_apc (Adult)"
@@ -208,7 +208,7 @@ NEW_REPORT:
     "report_provider": {
         "name": "name",
         "is_removed": true
-    }
+    },
     "study": {
        "UID": "2.16.840.1.113669.632.20.1211.10000314223",
        "description": "PET^PETCT_WB_apc (Adult)"
