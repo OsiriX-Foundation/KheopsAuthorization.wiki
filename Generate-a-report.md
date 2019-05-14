@@ -14,14 +14,16 @@ Used by the report provider for getting the configuration
 
 ```json
 {
-    "album_id": "MccuyuRanT",
-    "client_id": "q9ZTMv3fW7ta0Npg1caGMF",
-    "issuer": "https://kheops",
-    "return_uri": "https://kheops/albums/MccuyuRanT",
-    "dicomweb_uri": "https://kheops/api",
-    "wado_uri": "https://kheops/api",
-    "token_uri": "https://kheops/api/token",
-    "introspect_uri": "https://kheops/api/token/introspect"
+    "album_id": "bSoeD2cxuv",
+    "client_id": "BdwHkGxafhtG3mZ03T1HV7",
+    "issuer": "http://129.194.108.221:7575",
+    "return_uri": "http://129.194.108.221:7575/albums/bSoeD2cxuv",
+    "dicomweb_endpoint": "http://129.194.108.221:7575/api",
+    "wado_endpoint": "http://129.194.108.221:7575/api",
+    "token_endpoint": "http://129.194.108.221:7575/api/token",
+    "introspect_uri": "http://129.194.108.221:7575/api/token/introspect",
+    "userinfo_endpoint": "http://129.194.108.221:7575/api/userinfo",
+    "jwks_uri": "http://129.194.108.221:7575/api/certs"
 }
 ```
 
