@@ -16,7 +16,7 @@ The user must be a member of the album.
 
 * `types={comments,mutations}` (Optional)
   * "comments" return all publics comments and all pivates comments with the calling user order by date.
-  * "mutations" return all events about the album like : AddUser, AddAdmin, RemoveUser, PromoteAdmin, DemoteAdmin, CreateAlbum, LeaveAlbum, ImportStudy, ImportSeries, RemoveStudy, RemoveSeries, EditAlbum
+  * "mutations" return all events about the album like : AddUser, AddAdmin, RemoveUser, PromoteAdmin, DemoteAdmin, CreateAlbum, LeaveAlbum, ImportStudy, ImportSeries, RemoveStudy, RemoveSeries, EditAlbum, CreateReportProvider, EditReportProvider, DeleteReportProvider
 * `limit={limit}` (Optional)
 * `offset={offset}` (Optional)
 
@@ -149,6 +149,32 @@ EDIT_ALBUM:
     "post_date": "2018-09-20T06:58:28",
     "mutation_type": "EDIT_ALBUM",
     "..." : ...coming soon
+}
+```
+CREATE_REPORT_PROVIDER, EDIT_REPORT_PROVIDER, DELETE_REPORT_PROVIDER:
+```json
+{
+    "event_type": "Mutation",
+    "origin_name": "user1@domain.com",
+    "post_date": "2018-09-20T06:58:28",
+    "mutation_type": "CREATE_REPORT_PROVIDER",
+    "report_provider": {
+        "name": "name",
+        "is_removed": false
+        "id": "dhiuGD29Hhbniu"
+    }
+}
+```
+```json
+{
+    "event_type": "Mutation",
+    "origin_name": "user1@domain.com",
+    "post_date": "2018-09-20T06:58:28",
+    "mutation_type": "DELETE_REPORT_PROVIDER",
+    "report_provider": {
+        "name": "name",
+        "is_removed": true
+    }
 }
 ```
 
