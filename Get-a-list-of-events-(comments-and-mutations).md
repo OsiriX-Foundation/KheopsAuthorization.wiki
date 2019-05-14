@@ -165,6 +165,7 @@ CREATE_REPORT_PROVIDER, EDIT_REPORT_PROVIDER, DELETE_REPORT_PROVIDER:
     }
 }
 ```
+If the report provider has been removed :
 ```json
 {
     "event_type": "Mutation",
@@ -199,6 +200,7 @@ NEW_REPORT:
     } 
 }
 ```
+If the report provider has been removed :
 ```json
 {
     "event_type": "Mutation",
