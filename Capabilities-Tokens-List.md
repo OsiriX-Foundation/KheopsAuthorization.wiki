@@ -10,8 +10,12 @@ Used to get a list of capabilities token for a given user.
 
 * `valid={boolean}` (Optionnal) default value : false
 * `album={albumID}` (Optionnal) Show all the capabilities token for an album
+* `limit={limit}` (Optionnal)
+* `offset={offset}` (Optionnal)
 
 **Success Response**
+
+Header `X-Total-Count` contains the total number of capabilities token
 
 * **Status** : `200 OK`
 
