@@ -11,7 +11,14 @@ The user must be an admin or an user with "addUser" permission of the `{album}`.
 
 * `Accept` : If present, require that this value be `application/json`
 
+**Query Param**
+
+* `limit={limit}`
+* `offset={offset}`
+
 **Success Response**
+
+Header X-Total-Count contains the total number of users
 
 * **Status** : `200 OK`
 
