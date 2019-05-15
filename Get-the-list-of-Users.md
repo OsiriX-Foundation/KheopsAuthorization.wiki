@@ -18,7 +18,7 @@ The user must be an admin or an user with "addUser" permission of the `{album}`.
 
 **Success Response**
 
-Header X-Total-Count contains the total number of users
+Header `X-Total-Count` contains the total number of users
 
 * **Status** : `200 OK`
 
