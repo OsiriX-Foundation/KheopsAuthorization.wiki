@@ -10,9 +10,14 @@ Used to get a list of report providers for a given album
 
 * `Accept` : If present, require that this value be `application/json`
 
+**URL Parameters**
+
+* `limit={limit}` (Optionnal)
+* `offset={offset}` (Optionnal)
+
 **Success Response**
 
-* **Status** : `200 OK`
+Header `X-Total-Count` contains the total number of report providers
 
 ```json
 [
