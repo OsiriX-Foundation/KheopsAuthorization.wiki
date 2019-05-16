@@ -1,6 +1,6 @@
 Used for calling the report provider from the application
 
-***URL*** : `/report/`
+***URL*** : `/report`
 
 **Method** : `POST`
 
