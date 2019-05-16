@@ -47,7 +47,7 @@
 * [Report Providers][report-providers]
      * [[New Report Provider|New Report Provider]]
      * [[Generate a report|Generate a report]]
-     * [[Get a report provider configuration|Generate a report]]
+     * [[Get a report provider configuration|Get a report provider configuration]]
      * [[Get a list of report providers|Get a list of report providers]]
      * [[Get a report provider|Get a report provider]]
      * [[Delete a report provider|Delete a report provider]]
