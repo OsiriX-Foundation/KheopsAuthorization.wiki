@@ -82,8 +82,9 @@ Private comment :
     "target_name": "user2@domain.com"
 }
 ```
-Mutations events can be : ADD_USER, ADD_ADMIN, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN, CREATE_ALBUM, LEAVE_ALBUM, IMPORT_STUDY, IMPORT_SERIES, REMOVE_STUDY, REMOVE_SERIES or EDIT_ALBUM<br>
-IMPORT_STUDY, REMOVE_STUDY :
+Mutations events can be : ADD_USER, ADD_ADMIN, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN, CREATE_ALBUM, LEAVE_ALBUM, IMPORT_STUDY, IMPORT_SERIES, REMOVE_STUDY, REMOVE_SERIES, EDIT_ALBUM, CREATE_REPORT_PROVIDER, EDIT_REPORT_PROVIDER, DELETE_REPORT_PROVIDER or NEW_REPORT<br><br>
+IMPORT_STUDY, REMOVE_STUDY :<br>
+by a user :
 ```json
 {
     "event_type": "Mutation",
@@ -96,11 +97,48 @@ IMPORT_STUDY, REMOVE_STUDY :
     } 
 }
 ```
-IMPORT_SERIES, REMOVE_SERIES
+with a capability token
+```json
+{
+    "event_type": "Mutation",
+    "capability": {
+       "id": "hIU3IUjdh9",
+       "title": "the title"
+    },
+    "post_date": "2018-09-25T07:35:41",
+    "mutation_type": "IMPORT_STUDY",
+    "study": {
+       "UID": "2.16.840.1.113669.632.20.1211.10000314223",
+       "description": "PET^PETCT_WB_apc (Adult)"
+    } 
+}
+```
+IMPORT_SERIES, REMOVE_SERIES :<br>
+by a user : 
 ```json
 {
     "event_type": "Mutation",
     "origin_name": "user1@domain.com",
+    "post_date": "2018-09-25T07:35:41",
+    "mutation_type": "IMPORT_SERIES",
+    "study": {
+       "UID": "2.16.840.1.113669.632.20.1211.10000314223",
+       "description": "PET^PETCT_WB_apc (Adult)"
+    },
+    "series": {
+       "UID": "3.14.840.5.751489.471.55.1218.14752314753",
+       "description": "CT WB_Native_2mm"
+    } 
+}
+```
+with a capability token :
+```json
+{
+    "event_type": "Mutation",
+    "capability": {
+       "id": "hIU3IUjdh9",
+       "title": "the title"
+    },
     "post_date": "2018-09-25T07:35:41",
     "mutation_type": "IMPORT_SERIES",
     "study": {
