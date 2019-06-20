@@ -84,7 +84,7 @@ https://reportprovider.kheops.online/report.html?code=ey...DUszcU
 &studyUID=1.3.6.1.4.1.5962.1.2.0.1175775772.5729.0
 ```
 
-## Obtaining an Access Token with the Authorization Code Flow
+## Obtaining an Access Token with the Authorization Code flow
 
 To obtain an Access Token from an Authorization Code, the Report Provider needs to call the `token_endpoint` with proper authorization. Currently the only authorization method supported for Report Providers is the `private_key_jwt` method.
 
