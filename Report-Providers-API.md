@@ -94,7 +94,7 @@ The following parameters must be sent to the `token_endpoint` using the applicat
 `code`: The Authorization Code obtained as a query parameter.  
 `client_id`: The client ID obtained as a query parameter.  
 `client_assertion_type`: Must be set to `urn:ietf:params:oauth:client-assertion-type:jwt-bearer`.  
-`client_assertion`: The `private_key_jwt` signed using the, the private key that corresponds to the public key made available through the `jwks_uri` parameter returned by the Configuration URL.  
+`client_assertion`: The `private_key_jwt` signed using the private key that corresponds to the public key made available through the `jwks_uri` parameter returned by the Configuration URL.  
 `redirect_uri`: Must be identical to the `redirect_uri` parameter returned by the Configuration URL.
 
 ### Example
