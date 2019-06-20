@@ -66,7 +66,7 @@ https://reportprovider.kheops.online/report.html#access_token=ey...DUszcU
 
 ## Authorization Code (code) flow
 
-When the user activates the Report Provider, the user will be redirected to the `redirect_uri` with the following additional fragment parameters.
+When the user activates the Report Provider, the user will be redirected to the `redirect_uri` with the following additional query parameters.
 
 `code`: The Authorization Code.  
 `conf_uri`: URL string that points to the configuration of the Report Provider on the Kheops instance.  
