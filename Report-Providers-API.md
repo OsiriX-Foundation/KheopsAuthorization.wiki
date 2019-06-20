@@ -88,7 +88,7 @@ https://reportprovider.kheops.online/report.html?code=ey...DUszcU
 
 To obtain an Access Token from an Authorization Code, the Report Provider needs to call the `token_endpoint` with proper authorization. Currently the only authorization method supported for Report Providers is the `private_key_jwt` method.
 
-The following parameters must be sent to the `token_endpoint` using the application/x-www-form-urlencoded encoding.
+The following parameters must be sent to the `token_endpoint` using the application/x-www-form-urlencoded content-type.
 
 `grant_type`: Must be `authorization_code`.  
 `code`: The Authorization Code obtained as a query parameter.  
