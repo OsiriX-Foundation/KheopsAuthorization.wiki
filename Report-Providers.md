@@ -6,7 +6,7 @@ A Report Provider can receive an Access Token via two different flows, the Impli
 
 The Configuration URL is an http or https endpoint on standard ports (80, 443) that returns a JSON object with the following parameters:
 
-`redirect_uri`: **REQUIRED** Where the user will be redirected to when he selects a report provider.  
+`redirect_uri`: **REQUIRED** Where the user will be redirected when the report provider is selected.  
 `response_type`: **REQUIRED** Can be set to `'token'` or `'code'` in order to determine which flow to use, Iplicit or Authorization Code.
 
 `client_name`: **OPTIONAL** Human-readable string name of the Report Provider to be presented to the end-user.  
