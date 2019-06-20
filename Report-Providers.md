@@ -57,10 +57,11 @@ When the user activates the Report Provider, the user will be redirected to the 
 Extra line breaks for display purposes only.
 
 ```url
-https://reportprovider.kheops.online/report.html#access_token=ey...DUszcU&token_type=Bearer&expires_in=3600
-&scope=read%20write
+https://reportprovider.kheops.online/report.html#access_token=ey...DUszcU
+&token_type=Bearer&expires_in=3600&scope=read%20write
 &conf_uri=https%3A%2F%2Fdemo.kheops.online%2Fapi%2Freportproviders%2FYa7IHXuubSsv9PJy9GXifx%2Fconfiguration
-&client_id=Ya7IHXuubSsv9PJy9GXifx&studyUID=1.3.6.1.4.1.5962.1.2.0.1175775772.5729.0
+&client_id=Ya7IHXuubSsv9PJy9GXifx
+&studyUID=1.3.6.1.4.1.5962.1.2.0.1175775772.5729.0
 ```
 
 ## Authorization Code (code) flow
@@ -74,8 +75,12 @@ When the user activates the Report Provider, the user will be redirected to the 
 
 ### Example
 
+Extra line breaks for display purposes only.
+
 ```url
-https://reportprovider.kheops.online/report.html?code=ey...DUszcU&conf_uri=https%3A%2F%2Fdemo.kheops.online%2Fapi%2Freportproviders%2FYa7IHXuubSsv9PJy9GXifx%2Fconfiguration&client_id=Ya7IHXuubSsv9PJy9GXifx&studyUID=1.3.6.1.4.1.5962.1.2.0.1175775772.5729.0
+https://reportprovider.kheops.online/report.html?code=ey...DUszcU&conf_uri=https%3A%2F%2Fdemo.kheops.online%2Fapi%2Freportproviders%2FYa7IHXuubSsv9PJy9GXifx%2Fconfiguration
+&client_id=Ya7IHXuubSsv9PJy9GXifx
+&studyUID=1.3.6.1.4.1.5962.1.2.0.1175775772.5729.0
 ```
 
 ## Obtaining an Access Token with the Authorization Code Flow
