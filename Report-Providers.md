@@ -59,7 +59,8 @@ https://reportprovider.kheops.online/report.html#access_token=ey...DUszcU&token_
 &scope=read%20write
 &conf_uri=https%3A%2F%2Fdemo.kheops.online%2Fapi%2Freportproviders%2FYa7IHXuubSsv9PJy9GXifx%2Fconfiguration
 &client_id=Ya7IHXuubSsv9PJy9GXifx&studyUID=1.3.6.1.4.1.5962.1.2.0.1175775772.5729.0
-```<sub>Extra line breaks for display purposes only.</sub>
+```
+<sup>Extra line breaks for display purposes only.</sup>
 
 ## Authorization Code (code) flow
 
