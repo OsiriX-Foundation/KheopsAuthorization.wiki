@@ -127,7 +127,7 @@ The `private_key_jwt` is a JWT signed using a private key that corresponds to a 
 
 `iss`: **REQUIRED**. Issuer. This must contain the client ID of the Report Provider.  
 `sub`: **REQUIRED**. Subject. This must contain the client ID of the Report Provider.  
-`aud`: **REQUIRED**. Audience. Value that identifies the specific Kheops instance as the intended audience. This value must be the scheme and host of the conf_uri passed as a query parameter to the `redirect_uri`. For security reasons, not use the 'issuer' parameter in the JSON pointed to by the conf_uri even if the two are usually identical.     
+`aud`: **REQUIRED**. Audience. Value that identifies the specific Kheops instance as the intended audience. This value must be the scheme and host of the conf_uri passed as a query parameter to the `redirect_uri`. For security reasons, do not use the 'issuer' parameter in the JSON pointed to by the conf_uri even if the two are usually identical.     
 `jti`: **REQUIRED**. JWT ID. A unique identifier for the token, which can be used to prevent reuse of the token.  
 `exp`: **REQUIRED**. Expiration time on or after which the ID Token will not be accepted for processing. The Expiration time can not be more than 10 minutes in the future.  
 `iat`: **OPTIONAL**. Time at which the JWT was issued.
