@@ -1,6 +1,6 @@
 ## Report Providers
 
-A Report Provider can receive an Access Token via two different flows, the Implicit flow and the Authorization Code flow. With the Implicit flow, the Access Token will be provided as a fragment parameter directly to the `redirect_uri`, with the Authorization Code flow, an Authorization Code will be delivered to the `redirect_uri` via a query parameter. The Report Provider will then exchange the Authorization Code for an Access Token by calling and authenticating with the `token_endpoint`.
+A Report Provider can receive an Access Token via two different flows, the Implicit flow and the Authorization Code flow. With the Implicit flow, the Access Token will be provided as a fragment parameter directly to the `redirect_uri`. With the Authorization Code flow, an Authorization Code will be delivered to the `redirect_uri` via a query parameter. The Report Provider will then exchange the Authorization Code for an Access Token by calling and authenticating with the `token_endpoint`.
 
 ## Configuration URL
 
