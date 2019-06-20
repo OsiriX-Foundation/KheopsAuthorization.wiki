@@ -162,7 +162,7 @@ The conf_uri is a URL string provided either as a query parameter (Authorization
 `dicomweb_endpoint`: URL string for DICOMweb WADO-RS, QIDO-RS and STOW-RS.  
 `dicomweb_uri_endpoint`: URL string for DICOMweb WADO-URI.  
 `token_endpoint`: URL string for the token endpoint.  
-`introspection_endpoint": URL string for the introspection endpoint.  
+`introspection_endpoint`: URL string for the introspection endpoint.  
 `userinfo_endpoint`: URL string for the userinfo endpoint.  
 `grant_types_supported`: Array of available grant types.  
 `token_endpoint_auth_methods_supported`: Authentication methods supported at the token endpoint.  
