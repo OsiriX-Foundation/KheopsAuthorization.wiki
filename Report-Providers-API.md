@@ -121,6 +121,36 @@ grant_type=authorization_code&code=ey...DUszcU&client_id=Ya7IHXuubSsv9PJy9GXifx
 }
 ```
 
+## Signing a `private_key_jwt`
+
+The `private_key_jwt` is a JWT signed using the private key that corresponds to the public key made available through the `jwks_uri` parameter returned by the Configuration URL. The JWT must have the following claims.
+
+`iss`: **REQUIRED**. Issuer. This must contain the client ID of the Report Provider.  
+`sub`: **REQUIRED**. Subject. This must contain the client ID of the Report Provider.  
+`aud`: **REQUIRED**. Audience. Value that identifies the specific Kheops instance as the intended audience. This value must be the scheme and host of the conf_uri passed as a query parameter to the `redirect_uri`. For security reasons, not use the 'issuer' parameter in the JSON pointed to by the conf_uri even if the two are usually identical.     
+`jti`: **REQUIRED**. JWT ID. A unique identifier for the token, which can be used to prevent reuse of the token.  
+`exp`: **REQUIRED**. Expiration time on or after which the ID Token will not be accepted for processing.
+`iat`: **OPTIONAL**. Time at which the JWT was issued.
+
+### Example
+
+Decoded JWT
+
+```
+{
+    "typ": "JWT",
+    "alg": "RS256"
+}
+{
+    "iss": "Ya7IHXuubSsv9PJy9GXifx",
+    "sub": "Ya7IHXuubSsv9PJy9GXifx",
+    "aud": "https://demo.kheops.online",
+    "jti": 1001,
+    "exp": 1560964511,
+    "iat": 1560960911
+}
+```
+
 ## conf_uri
 
 The conf_uri URL string provided as either as a query parameter or a fragment parameter when redirecting to the `redirect_uri` will point to a JSON object with the following parameters.
