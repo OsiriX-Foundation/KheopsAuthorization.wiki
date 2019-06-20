@@ -99,7 +99,7 @@ The following parameters must be sent to the `token_endpoint` using the applicat
 
 ### Example
 
-For example the following call to the `token_endpoint` with result might return this JSON.
+Sample call to the `token_endpoint`.
 
 Extra line breaks for display purposes only.  
 ```
@@ -112,6 +112,8 @@ grant_type=authorization_code&code=ey...DUszcU&client_id=Ya7IHXuubSsv9PJy9GXifx
 &client_assertion_type=urn%3Aietf%3Aparams%3Aoauth%3Aclient-assertion-type%3Ajwt-bearer
 &client_assertion=ey...fjGFT
 ```
+
+Sample response.
 
 ```json
 {
