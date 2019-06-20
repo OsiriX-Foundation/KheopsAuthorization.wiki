@@ -45,7 +45,7 @@
 * [Others][others]
      * [[User info|user info]]
 * [Report Providers][report-providers]
-     * [[Report Providers|Report Providers]]
+     * [[Report Providers API|Report Providers API]]
      * [[New Report Provider|New Report Provider]]
      * [[Generate a report|Generate a report]]
      * [[Get a report provider configuration|Get a report provider configuration]]
