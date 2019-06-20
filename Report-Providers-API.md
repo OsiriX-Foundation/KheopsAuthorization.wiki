@@ -153,7 +153,7 @@ Decoded JWT
 
 ## conf_uri
 
-The conf_uri is a URL string provided as either as a query parameter or a fragment parameter when redirecting to the `redirect_uri`. It will point to a JSON object with the following parameters.
+The conf_uri is a URL string provided either as a query parameter (Authorization Code flow), or as a fragment parameter (Implicit flow) when redirecting to the `redirect_uri`. It will point to a JSON object with the following parameters.
 
 `album_id`: The album ID of the album the Report Provider is attached too.  
 `client_id`: The client ID of the Report Provider.  
