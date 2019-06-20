@@ -200,6 +200,9 @@ Albums are groups of series.
 
 ## Report Providers
 
+* [[Report Providers API|Report Providers API]]  
+*Description of the API Report Providers must implement.*
+
 * [[New Report Provider|New Report Provider]] : `POST /albums/{album_id}/reportproviders` <br>
 *Requires an Access Token with admin access to the album.*
 
