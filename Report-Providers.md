@@ -73,6 +73,46 @@ When the user activates the Report Provider, the user will be redirected to the 
 https://reportprovider.kheops.online/report.html?code=ey...DUszcU&conf_uri=https%3A%2F%2Fdemo.kheops.online%2Fapi%2Freportproviders%2FYa7IHXuubSsv9PJy9GXifx%2Fconfiguration&client_id=Ya7IHXuubSsv9PJy9GXifx&studyUID=1.3.6.1.4.1.5962.1.2.0.1175775772.5729.0
 ```
 
+## Obtaining an Access Token with the Authorization Code Flow
+
+To obtain an Access Token from an Authorization Code, the Report Provider needs to call the `token_endpoint` with proper authorization. Currently the only authorization method supported for Report Providers is the `private_key_jwt` method.
+
+To exchange
+
+
+The following parameters must be sent to the `token_endpoint` using the application/x-www-form-urlencoded encoding.
+
+`grant_type`: Must be `authorization_code`.  
+`code`: The Authorization Code obtained as a query parameter.  
+`client_id`: The client ID obtained as a query parameter.  
+`client_assertion_type`: Must be set to `urn:ietf:params:oauth:client-assertion-type:jwt-bearer`.  
+`client_assertion: The `private_key_jwt` signed using the, the private key that corresponds to the public key made available through the `jwks_uri` parameter returned by the Configuration URL.  
+`redirect_uri`: Must be identical to the `redirect_uri` parameter returned by the Configuration URL.
+
+### Example
+
+For example the following call to the `token_endpoint` with result might return this JSON.
+
+Extra line breaks for display purposes only.  
+```
+POST /api/token HTTP/1.1
+Host: demo.kheops.online
+Content-Type: application/x-www-form-urlencoded
+
+grant_type=authorization_code&code=ey...DUszcU&client_id=Ya7IHXuubSsv9PJy9GXifx
+&redirect_uri=https%3A%2F%2Freportprovider.kheops.online%2Freport.html
+&client_assertion_type=urn%3Aietf%3Aparams%3Aoauth%3Aclient-assertion-type%3Ajwt-bearer
+&client_assertion=ey...fjGFT
+```
+
+```json
+{
+    "access_token": "eyJ0e...r90EZTAU",
+    "token_type": "Bearer",
+    "expires_in": 3600
+}
+```
+
 ## conf_uri
 
 The conf_uri points to a JSON object with the following parameters.
