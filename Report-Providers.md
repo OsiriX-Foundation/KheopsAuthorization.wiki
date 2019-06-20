@@ -73,13 +73,13 @@ When the user activates the Report Provider, the user will be redirected to the 
 https://reportprovider.kheops.online/report.html?code=ey...DUszcU&conf_uri=https%3A%2F%2Fdemo.kheops.online%2Fapi%2Freportproviders%2FYa7IHXuubSsv9PJy9GXifx%2Fconfiguration&client_id=Ya7IHXuubSsv9PJy9GXifx&studyUID=1.3.6.1.4.1.5962.1.2.0.1175775772.5729.0
 ```
 
-## conf_url
+## conf_uri
 
-The conf_url points to a JSON object with the following parameters.
+The conf_uri points to a JSON object with the following parameters.
 
 `album_id`: The album ID of the album the Report Provider is attached too.  
 `client_id`: The client ID of the Report Provider.  
-`issuer`: The value set as the `'iss` claim of JWTs signed by the Kheops instance. For security reasons, do not use this value as the `aud` claim when signing a `private_key_jwt`. Instead use the scheme and host the conf_url even though in most cases the two should be identical.  
+`issuer`: The value set as the `iss` claim of JWTs signed by the Kheops instance. For security reasons, do not use this value as the `aud` claim when signing a `private_key_jwt` token. Instead use the scheme and host the conf_uri even though in most cases the two should be identical.  
 `return_uri`: URL to which to send the user when returning the user's user agent to Kheops.  
 `dicomweb_endpoint`: URL string for DICOMweb WADO-RS, QIDO-RS and STOW-RS.  
 `dicomweb_uri_endpoint`: URL string for DICOMweb WADO-URI.  
