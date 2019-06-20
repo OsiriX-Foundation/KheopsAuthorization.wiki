@@ -8,7 +8,7 @@ Used for calling the report provider from the application
 
 * `Content-Type` : Must be : `application/x-www-form-urlencoded`
 
-**Query Parameters**
+**Form Parameters**
 
 * `access_token={access_token}`
 * `clientId={client_id}`
@@ -16,7 +16,7 @@ Used for calling the report provider from the application
 
 **Success Response**
 
-* **Status** : `302 FOUND`
+* **Status** : `303 SEE OTHER`
 
 **Error Response**
 
