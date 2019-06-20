@@ -77,16 +77,13 @@ https://reportprovider.kheops.online/report.html?code=ey...DUszcU&conf_uri=https
 
 To obtain an Access Token from an Authorization Code, the Report Provider needs to call the `token_endpoint` with proper authorization. Currently the only authorization method supported for Report Providers is the `private_key_jwt` method.
 
-To exchange
-
-
 The following parameters must be sent to the `token_endpoint` using the application/x-www-form-urlencoded encoding.
 
 `grant_type`: Must be `authorization_code`.  
 `code`: The Authorization Code obtained as a query parameter.  
 `client_id`: The client ID obtained as a query parameter.  
 `client_assertion_type`: Must be set to `urn:ietf:params:oauth:client-assertion-type:jwt-bearer`.  
-`client_assertion: The `private_key_jwt` signed using the, the private key that corresponds to the public key made available through the `jwks_uri` parameter returned by the Configuration URL.  
+`client_assertion`: The `private_key_jwt` signed using the, the private key that corresponds to the public key made available through the `jwks_uri` parameter returned by the Configuration URL.  
 `redirect_uri`: Must be identical to the `redirect_uri` parameter returned by the Configuration URL.
 
 ### Example
@@ -115,7 +112,7 @@ grant_type=authorization_code&code=ey...DUszcU&client_id=Ya7IHXuubSsv9PJy9GXifx
 
 ## conf_uri
 
-The conf_uri points to a JSON object with the following parameters.
+The conf_uri URL string provided as either as a query parameter or a fragment parameter when redirecting to the `redirect_uri` will point to a JSON object with the following parameters.
 
 `album_id`: The album ID of the album the Report Provider is attached too.  
 `client_id`: The client ID of the Report Provider.  
