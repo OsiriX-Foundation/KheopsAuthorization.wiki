@@ -1,6 +1,6 @@
 ## Report Providers
 
-A Report Provider can receive an Access Token vie two different flows, an Implicit flow and an Authorization Code flow. With the Implicit flow the Access Token will be provided as a fragment parameter directly to the `redirect_uri`, in the Authorization Code flow, an Authorization Code will be delivered to the `redirect_uri` via a query parameter. The Report Provider will then exchange the Authorization Code for an Access Token by calling and authenticating with the `token_endpoint`.
+A Report Provider can receive an Access Token via two different flows, an Implicit flow and an Authorization Code flow. With the Implicit flow the Access Token will be provided as a fragment parameter directly to the `redirect_uri`, in the Authorization Code flow, an Authorization Code will be delivered to the `redirect_uri` via a query parameter. The Report Provider will then exchange the Authorization Code for an Access Token by calling and authenticating with the `token_endpoint`.
 
 ## Configuration URL
 
@@ -16,13 +16,12 @@ The Configuration URL is an http or https endpoint on standard ports (80, 443) t
 `policy_uri`: **OPTIONAL** URL string that points to a human-readable privacy policy document that describes how the deployment organization collects, uses, retains, and discloses personal data.  
 `software_version`: A version identifier string for the Report Provider software.  
 
-***
 
-If the `response_type` is set to `'code'` the following additional parameters are required.
+#### If the `response_type` is set to `'code'` the following additional parameters are required.
 
 `token_endpoint_auth_method`: **REQUIRED** Must be set to `'private_key_jwt'` since this is the only auth method currently supported.  
 `token_endpoint_auth_signing_alg`: **REQUIRED** Must be set to `'RS256'`.  
-`jwks_uri`: **REQUIRED** Link to the JWKS formatted public key for this report provider. For the JWKS URI, the `kty` parameter must be `'RSA'` and the `alg` parameter must be `'RS256'` (the second key in the array at https://tools.ietf.org/html/rfc7517#appendix-A.1 is a good example) 
+`jwks_uri`: **REQUIRED** URL string the points to the JWKS formatted public key for this report provider. For the JWKS URI, the `kty` parameter must be `'RSA'` and the `alg` parameter must be `'RS256'` (the second key in the array at https://tools.ietf.org/html/rfc7517#appendix-A.1 is a good example) 
 
 The Configuration URL, the `redirect_uri`, and the `jwks_uri` must all share the same scheme and host.
 
@@ -41,7 +40,78 @@ The configuration returned by https://reportprovider.kheops.online is:
 }
 ```
 
+## Implicit (token) flow
 
-***
+When the user activates the Report Provider, the user will be redirected to the `redirect_uri` with the following additional query parameters.
 
-When the user activates the report provider, the user will be redirected to the "redirect_uri" with the following additional query parameters.
+`access_token`: The Access Token.  
+`token_type`: Will always be `Bearer`.  
+`expires_in`: Time in seconds that the Access Token will be valid.  
+`scope`: Scope of the Access Token. For example `'read'` or `'read write`'.  
+`conf_uri`: URL string that points to the configuration of the Report Provider on the Kheops instance.  
+`client_id`: The client ID of the Report Provider on the Kheops instance.  
+`studyUID`: The Study Instance UID of the study for which a report was generated.
+
+### Example
+
+```url
+https://reportprovider.kheops.online/report.html#access_token=ey...DUszcU& token_type=Bearer&expires_in=3600&conf_uri=https%3A%2F%2Fdemo.kheops.online%2Fapi%2Freportproviders%2FYa7IHXuubSsv9PJy9GXifx%2Fconfiguration&client_id=Ya7IHXuubSsv9PJy9GXifx&studyUID=1.3.6.1.4.1.5962.1.2.0.1175775772.5729.0
+```
+
+## Authorization Code (code) flow
+
+When the user activates the Report Provider, the user will be redirected to the `redirect_uri` with the following additional fragment parameters.
+
+`code`: The Authorization Code.  
+`conf_uri`: URL string that points to the configuration of the Report Provider on the Kheops instance.  
+`client_id`: The client ID of the Report Provider on the Kheops instance.  
+`studyUID`: The Study Instance UID of the study for which a report was generated.
+
+### Example
+
+```url
+https://reportprovider.kheops.online/report.html?code=ey...DUszcU&conf_uri=https%3A%2F%2Fdemo.kheops.online%2Fapi%2Freportproviders%2FYa7IHXuubSsv9PJy9GXifx%2Fconfiguration&client_id=Ya7IHXuubSsv9PJy9GXifx&studyUID=1.3.6.1.4.1.5962.1.2.0.1175775772.5729.0
+```
+
+## conf_url
+
+The conf_url points to a JSON object with the following parameters.
+
+`album_id`: The album ID of the album the Report Provider is attached too.  
+`client_id`: The client ID of the Report Provider.  
+`issuer`: The value set as the `'iss` claim of JWTs signed by the Kheops instance. For security reasons, do not use this value as the `aud` claim when signing a `private_key_jwt`. Instead use the scheme and host the conf_url even though in most cases the two should be identical.  
+`return_uri`: URL to which to send the user when returning the user's user agent to Kheops.  
+`dicomweb_endpoint`: URL string for DICOMweb WADO-RS, QIDO-RS and STOW-RS.  
+`dicomweb_uri_endpoint`: URL string for DICOMweb WADO-URI.  
+`token_endpoint`: URL string for the token endpoint.  
+`introspection_endpoint": URL string for the introspection endpoint.  
+`userinfo_endpoint`: URL string for the userinfo endpoint.  
+`grant_types_supported`: Array of available grant types.  
+`token_endpoint_auth_methods_supported`: Authentication methods supported at the token endpoint.  
+`token_endpoint_auth_signing_alg_values_supported`: Cryptographic algorithms supported for authentication at the token endpoint.   
+`introspection_endpoint_auth_methods_supported`: Authentication methods supported at the introspection endpoint.  
+`introspection_endpoint_auth_signing_alg_values_supported`: Cryptographic algorithms supported for authentication at the introspection endpoint.  
+`response_types_supported`: Supported response types.
+`response_modes_supported": Supported response modes.
+
+### Example
+
+```json
+{
+    "album_id":"M1qJb98LJe",
+    "client_id":"Ya7IHXuubSsv9PJy9GXifx",
+    "issuer":"https://demo.kheops.online",
+    "return_uri":"https://demo.kheops.online/albums/M1qJb98LJe",
+    "dicomweb_endpoint":"https://demo.kheops.online/api",
+    "dicomweb_uri_endpoint":"https://demo.kheops.online/api/wado",
+    "token_endpoint":"https://demo.kheops.online/api/token",
+    "introspection_endpoint":"https://demo.kheops.online/api/token/introspect",
+    "userinfo_endpoint":"https://demo.kheops.online/api/userinfo","grant_types_supported":["authorization_code"],
+    "token_endpoint_auth_methods_supported":["private_key_jwt"],
+    "token_endpoint_auth_signing_alg_values_supported":["RS256"],
+    "introspection_endpoint_auth_methods_supported":["private_key_jwt"],
+    "introspection_endpoint_auth_signing_alg_values_supported":["RS256"],
+    "response_types_supported":["code", "token"],
+    "response_modes_supported":["query", "fragment"]
+}
+```
