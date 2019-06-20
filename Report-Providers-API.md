@@ -176,20 +176,21 @@ The conf_uri is a URL string provided either as a query parameter (Authorization
 
 ```json
 {
-    "album_id":"M1qJb98LJe",
-    "client_id":"Ya7IHXuubSsv9PJy9GXifx",
-    "issuer":"https://demo.kheops.online",
-    "return_uri":"https://demo.kheops.online/albums/M1qJb98LJe",
-    "dicomweb_endpoint":"https://demo.kheops.online/api",
-    "dicomweb_uri_endpoint":"https://demo.kheops.online/api/wado",
-    "token_endpoint":"https://demo.kheops.online/api/token",
-    "introspection_endpoint":"https://demo.kheops.online/api/token/introspect",
-    "userinfo_endpoint":"https://demo.kheops.online/api/userinfo","grant_types_supported":["authorization_code"],
-    "token_endpoint_auth_methods_supported":["private_key_jwt"],
-    "token_endpoint_auth_signing_alg_values_supported":["RS256"],
-    "introspection_endpoint_auth_methods_supported":["private_key_jwt"],
-    "introspection_endpoint_auth_signing_alg_values_supported":["RS256"],
-    "response_types_supported":["code", "token"],
-    "response_modes_supported":["query", "fragment"]
+    "album_id": "M1qJb98LJe",
+    "client_id": "Ya7IHXuubSsv9PJy9GXifx",
+    "issuer": "https://demo.kheops.online",
+    "return_uri": "https://demo.kheops.online/albums/M1qJb98LJe",
+    "dicomweb_endpoint": "https://demo.kheops.online/api",
+    "dicomweb_uri_endpoint": "https://demo.kheops.online/api/wado",
+    "token_endpoint": "https://demo.kheops.online/api/token",
+    "introspection_endpoint": "https://demo.kheops.online/api/token/introspect",
+    "userinfo_endpoint": "https://demo.kheops.online/api/userinfo",
+    "grant_types_supported": ["authorization_code"],
+    "token_endpoint_auth_methods_supported": ["private_key_jwt"],
+    "token_endpoint_auth_signing_alg_values_supported": ["RS256"],
+    "introspection_endpoint_auth_methods_supported": ["private_key_jwt"],
+    "introspection_endpoint_auth_signing_alg_values_supported": ["RS256"],
+    "response_types_supported": ["code", "token"],
+    "response_modes_supported": ["query", "fragment"]
 }
 ```
