@@ -268,5 +268,37 @@ Content-Type: application/json
 
 ## UserInfo
 
-The `userinfo_endpoint` can be used to get identifying information about the user who activated the Report Provider.
+The `userinfo_endpoint` can be used to get identifying information about the user who activated the Report Provider. It is an OAuth2.0 Protected Resource that returns the following parameters.
 
+`sub`: Subject. Identifies the user who initiated the transaction with the Report Provider.  
+`name `: The name of the user.  
+`given_name `: The given name of the user.  
+`family_name `: The family name of the user.  
+`email `: The email address of the user.  
+`preferred_username `: The username of the user.  
+
+### Example
+
+Sample call to the `userinfo_endpoint`.
+
+```
+GET api/userinfo HTTP/1.1
+Host: demo.kheops.onlin
+Authorization: Bearer ey...DUszcU
+```
+
+Sample response.
+
+```json
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+    "sub": "9a1d2d5d-30af-4d06-851f-54d705ade65a",
+    "name": "test test",
+    "given_name": "test",
+    "family_name": "test",
+    "email": "test@test.com",
+    "preferred_username": "test"
+}
+```
