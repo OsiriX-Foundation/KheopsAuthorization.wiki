@@ -165,7 +165,7 @@ The conf_uri is a URL string provided either as a query parameter (Authorization
 
 `album_id`: The album ID of the album the Report Provider is attached too.  
 `client_id`: The client ID of the Report Provider.  
-`issuer`: The value set as the `iss` claim of JWTs signed by the Kheops instance. For security reasons, do not use this value as the `aud` claim when signing a `private_key_jwt` token. Instead use the scheme and host the conf_uri even though in most cases the two should be identical.  
+`issuer`: The value set as the `iss` claim of JWTs signed by the Kheops instance.  
 `dicomweb_endpoint`: URL string for DICOMweb WADO-RS, QIDO-RS and STOW-RS.  
 `dicomweb_uri_endpoint`: URL string for DICOMweb WADO-URI.  
 `token_endpoint`: URL string for the token endpoint.  
