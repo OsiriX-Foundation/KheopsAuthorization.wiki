@@ -305,6 +305,14 @@ Content-Type: application/json
 
 ## Security Considerations
 
+While it is currently possible to register a Report Provider with Kheops that uses non-secure http connections this is unacceptable for systems that transmit data that is not already publicly available and is only currently enabled to ease the development of Report Providers. 
+
 Given that the Report Provider API is largely based on OAuth 2.0, developers should become be familiar with the [OAuth 2.0 Security Considerations](https://tools.ietf.org/html/rfc6749#section-10), the [OAuth 2.0 Threat Model and Security Considerations](https://tools.ietf.org/html/rfc6819), and the draft [OAuth 2.0 Security Best Current Practice](https://datatracker.ietf.org/doc/draft-ietf-oauth-security-topics/).
+
+The Following items are also of interest:
+- [OpenID Connect Security Considerations](https://www.nds.ruhr-uni-bochum.de/media/ei/veroeffentlichungen/2017/01/13/OIDCSecurity_1.pdf)
+- [Mozilla wiki Security/Guidelines/OpenID connect](https://wiki.mozilla.org/Security/Guidelines/OpenID_connect)
+- [OWASP Threats and Vulnerabilities in Federation Protocols and Products](https://www.owasp.org/images/9/99/Helsinki_meeting_30_-_Threats_and_Vulnerabilities_in_Federation_Protocols_and_Products.pdf)
+
 
 A major difference between the OpenID Connect/OAuth 2.0 and the Report Provider API is that is the former it is the Client (Report Provider) that initiates the connection, whereas in the later is the Authorization Server (Kheops instance) that initiates the connection. This has several implications, amongst the most important of which is that the OAuth 2.0 strategy of including a `state` parameter when initiating a authorization request is not possible. For this reason Report Providers must take particular care to secure their `redirect_uri` against CSRF attacks.
