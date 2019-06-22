@@ -236,7 +236,6 @@ The `introspection_endpoint` will return a JSON object with the following values
 
 Sample call to the `introspection_endpoint`.
 
-Extra line breaks for display purposes only.  
 ```
 POST /api/token/introspect HTTP/1.1
 Host: demo.kheops.online
