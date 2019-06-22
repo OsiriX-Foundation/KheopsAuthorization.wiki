@@ -28,6 +28,9 @@ The Configuration URL, the `redirect_uri`, and the `jwks_uri` must all share the
 ### Example
 The configuration returned by https://reportprovider.kheops.online is:
 ```json
+HTTP/1.1 200 OK
+Content-Type: application/json
+
 {
     "redirect_uri":"https://reportprovider.kheops.online/report.html",
     "response_type":"code",
@@ -122,6 +125,9 @@ grant_type=authorization_code&code=ey...DUszcU&client_id=Ya7IHXuubSsv9PJy9GXifx
 Sample response.
 
 ```json
+HTTP/1.1 200 OK
+Content-Type: application/json
+
 {
     "access_token": "eyJ0e...r90EZTAU",
     "token_type": "bearer",
@@ -180,6 +186,9 @@ The conf_uri is a URL string provided either as a query parameter (Authorization
 ### Example
 
 ```json
+HTTP/1.1 200 OK
+Content-Type: application/json
+
 {
     "issuer": "https://demo.kheops.online",
     "dicomweb_endpoint": "https://demo.kheops.online/api",
@@ -237,6 +246,9 @@ token=ey...DUszcU
 Sample response.
 
 ```json
+HTTP/1.1 200 OK
+Content-Type: application/json
+
 {
     "active": true,
     "iss": "https://demo.kheops.online",
@@ -253,3 +265,8 @@ Sample response.
     "studyUID": "2.16.840.1.113669.632.20.121711.10000158860"
 }
 ```
+
+## UserInfo
+
+The `userinfo_endpoint` can be used to get identifying information about the user who activated the Report Provider.
+
