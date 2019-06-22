@@ -239,18 +239,17 @@ Sample response.
 ```json
 {
     "active": true,
-    "iss": "https://demo.kheops.online"
-    "sub": "9a1d2d5d-30af-4d06-851f-54d705ade65a"
-    "aud": "https://demo.kheops.online"
-    "exp": 1561226205
-    "iat": 1561222605
-    "nbf": 1561222605
+    "iss": "https://demo.kheops.online",
+    "sub": "9a1d2d5d-30af-4d06-851f-54d705ade65a",
+    "aud": "https://demo.kheops.online",
+    "exp": 1561226205,
+    "iat": 1561222605,
+    "nbf": 1561222605,
     "redirect_uri": "https://reportprovider.kheops.online/report.html",
-    "azp": "Ya7IHXuubSsv9PJy9GXifx"
+    "azp": "Ya7IHXuubSsv9PJy9GXifx",
     "client_id": "Ya7IHXuubSsv9PJy9GXifx",  
     "album_id": "w0QzsXub6f",
     "scope": "read write",
     "studyUID": "2.16.840.1.113669.632.20.121711.10000158860"
 }
-
 ```
