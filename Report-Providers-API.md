@@ -155,6 +155,7 @@ Decoded JWT
 {
     "typ": "JWT",
     "alg": "RS256"
+    "kid": "0"
 }
 {
     "iss": "Ya7IHXuubSsv9PJy9GXifx",
