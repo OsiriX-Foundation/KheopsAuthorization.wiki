@@ -199,18 +199,41 @@ The conf_uri is a URL string provided either as a query parameter (Authorization
 
 ## Introspection
 
-Report Providers can call the `introspection_endpoint` to find if an Access Token is valid or not. Implicit flow (token) Report Providers should use the introspection endpoint to verify the `redirect_uri ` of the provided Access Token to guard against token substitution attacks.
-
+Report Providers can call the `introspection_endpoint` to find if an Access Token is valid or not. Implicit flow (token) Report Providers should use the introspection endpoint to verify the `redirect_uri` of the provided Access Token to guard against token substitution attacks. Implicit flow (token) Report Providers do not need to authenticate to the `introspection_endpoint`.
 
 The following parameter must be sent to the `introspection_endpoint` using the application/x-www-form-urlencoded content-type.
 
-'token`: The Access Token to be inspected.  
+'token`: The Access Token to be inspected.
 
-
-
+The `introspection_endpoint` will return a JSON object with the following values.
 
 `active`: True if the token is valid. False otherwise. If False, no other information is returned.  
 `redirect_uri`: The `redirect_uri` for the Report Provider for which this Access Token was issued.  
 `album_id`: The album ID of the album the Report Provider is attached too.  
 `client_id`: The client ID of the Report Provider.  
 `scope`: Scope of the Access Token. For example `'read'` or `'read write`'.  
+
+### Example
+
+Sample call to the `introspection_endpoint`.
+
+Extra line breaks for display purposes only.  
+```
+POST /api/token/introspect HTTP/1.1
+Host: demo.kheops.online
+Content-Type: application/x-www-form-urlencoded
+
+token=ey...DUszcU
+```
+
+Sample response.
+
+```json
+{
+    "active": true,
+    "redirect_uri": "https://reportprovider.kheops.online/report.html",
+    "client_id": "Ya7IHXuubSsv9PJy9GXifx",  
+    "album_id": "w0QzsXub6f",
+    "scope": "read write"
+}
+```
