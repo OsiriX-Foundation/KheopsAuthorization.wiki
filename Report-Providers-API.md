@@ -50,7 +50,10 @@ When the user activates the Report Provider, the user will be redirected to the 
 `scope`: Scope of the Access Token. For example `'read'` or `'read write`'. Note that if the user activating the Report Provider does not have write access to the album, the scope will not include `write`.  
 `conf_uri`: URL string that points to the configuration of the Report Provider on the Kheops instance.  
 `client_id`: The client ID of the Report Provider on the Kheops instance.  
+`return_uri`: URL to which to send the user when returning the user's user agent to Kheops.  
 `studyUID`: The Study Instance UID of the study for which a report was generated.
+
+To prevent token substitution attacks, the Report Provider should use the `introspection_endpoint` to validate that the `redirect_uri` associated with the Access Token matches the called URL.
 
 ### Example
 
@@ -61,6 +64,7 @@ https://reportprovider.kheops.online/report.html#access_token=ey...DUszcU
 &token_type=Bearer&expires_in=3600&scope=read%20write
 &conf_uri=https%3A%2F%2Fdemo.kheops.online%2Fapi%2Freportproviders%2FYa7IHXuubSsv9PJy9GXifx%2Fconfiguration
 &client_id=Ya7IHXuubSsv9PJy9GXifx
+&return_uri:"https://demo.kheops.online/albums/M1qJb98LJe"  
 &studyUID=1.3.6.1.4.1.5962.1.2.0.1175775772.5729.0
 ```
 
@@ -71,6 +75,7 @@ When the user activates the Report Provider, the user will be redirected to the 
 `code`: The Authorization Code.  
 `conf_uri`: URL string that points to the configuration of the Report Provider on the Kheops instance.  
 `client_id`: The client ID of the Report Provider on the Kheops instance.  
+`return_uri`: URL to which to send the user when returning the user's user agent to Kheops.  
 `studyUID`: The Study Instance UID of the study for which a report was generated.
 
 ### Example
@@ -81,6 +86,7 @@ Extra line breaks for display purposes only.
 https://reportprovider.kheops.online/report.html?code=ey...DUszcU
 &conf_uri=https%3A%2F%2Fdemo.kheops.online%2Fapi%2Freportproviders%2FYa7IHXuubSsv9PJy9GXifx%2Fconfiguration
 &client_id=Ya7IHXuubSsv9PJy9GXifx
+&return_uri:"https://demo.kheops.online/albums/M1qJb98LJe"  
 &studyUID=1.3.6.1.4.1.5962.1.2.0.1175775772.5729.0
 ```
 
@@ -160,7 +166,6 @@ The conf_uri is a URL string provided either as a query parameter (Authorization
 `album_id`: The album ID of the album the Report Provider is attached too.  
 `client_id`: The client ID of the Report Provider.  
 `issuer`: The value set as the `iss` claim of JWTs signed by the Kheops instance. For security reasons, do not use this value as the `aud` claim when signing a `private_key_jwt` token. Instead use the scheme and host the conf_uri even though in most cases the two should be identical.  
-`return_uri`: URL to which to send the user when returning the user's user agent to Kheops.  
 `dicomweb_endpoint`: URL string for DICOMweb WADO-RS, QIDO-RS and STOW-RS.  
 `dicomweb_uri_endpoint`: URL string for DICOMweb WADO-URI.  
 `token_endpoint`: URL string for the token endpoint.  
@@ -178,10 +183,7 @@ The conf_uri is a URL string provided either as a query parameter (Authorization
 
 ```json
 {
-    "album_id": "M1qJb98LJe",
-    "client_id": "Ya7IHXuubSsv9PJy9GXifx",
     "issuer": "https://demo.kheops.online",
-    "return_uri": "https://demo.kheops.online/albums/M1qJb98LJe",
     "dicomweb_endpoint": "https://demo.kheops.online/api",
     "dicomweb_uri_endpoint": "https://demo.kheops.online/api/wado",
     "token_endpoint": "https://demo.kheops.online/api/token",
