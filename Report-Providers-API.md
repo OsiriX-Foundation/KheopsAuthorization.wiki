@@ -124,7 +124,7 @@ Sample response.
 ```json
 {
     "access_token": "eyJ0e...r90EZTAU",
-    "token_type": "Bearer",
+    "token_type": "bearer",
     "expires_in": 3600
 }
 ```
