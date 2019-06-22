@@ -307,7 +307,7 @@ Content-Type: application/json
 
 While it is currently possible to register a Report Provider with Kheops that uses non-secure http connections, this is unacceptable for systems that transmit data that is not already publicly available, and is only currently enabled to ease the development of Report Providers. 
 
-Given that the Report Provider API is largely based on OAuth 2.0, developers should become be familiar with the [OAuth 2.0 Security Considerations](https://tools.ietf.org/html/rfc6749#section-10), the [OAuth 2.0 Threat Model and Security Considerations](https://tools.ietf.org/html/rfc6819), and the draft [OAuth 2.0 Security Best Current Practice](https://datatracker.ietf.org/doc/draft-ietf-oauth-security-topics/).
+Given that the Report Provider API is largely based on OAuth 2.0, developers should become familiar with the [OAuth 2.0 Security Considerations](https://tools.ietf.org/html/rfc6749#section-10), the [OAuth 2.0 Threat Model and Security Considerations](https://tools.ietf.org/html/rfc6819), and the draft [OAuth 2.0 Security Best Current Practice](https://datatracker.ietf.org/doc/draft-ietf-oauth-security-topics/).
 
 The Following items are also of interest:
 - [OpenID Connect Security Considerations](https://www.nds.ruhr-uni-bochum.de/media/ei/veroeffentlichungen/2017/01/13/OIDCSecurity_1.pdf)
