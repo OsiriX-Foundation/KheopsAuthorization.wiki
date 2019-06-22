@@ -152,7 +152,7 @@ Decoded JWT
 {
     "iss": "Ya7IHXuubSsv9PJy9GXifx",
     "sub": "Ya7IHXuubSsv9PJy9GXifx",
-    "aud": "https://demo.kheops.online",
+    "aud": "https://demo.kheops.online/api/token",
     "jti": 1001,
     "exp": 1560964511,
     "iat": 1560960911
