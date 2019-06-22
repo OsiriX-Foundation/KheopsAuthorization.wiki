@@ -66,7 +66,7 @@ Line breaks for display purposes only.
 ```url
 https://reportprovider.kheops.online/report.html#access_token=ey...DUszcU
 &token_type=bearer&expires_in=3600&scope=read%20write
-&conf_uri=https%3A%2F%2Fdemo.kheops.online%2Fapi%2Freportproviders%2FYa7IHXuubSsv9PJy9GXifx%2Fconfiguration
+&conf_uri=https%3A%2F%2Fdemo.kheops.online%2F.well-known%2Freportprovider-configuration
 &client_id=Ya7IHXuubSsv9PJy9GXifx
 &return_uri:"https://demo.kheops.online/albums/M1qJb98LJe"  
 &studyUID=1.3.6.1.4.1.5962.1.2.0.1175775772.5729.0
