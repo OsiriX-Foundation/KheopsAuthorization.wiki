@@ -189,10 +189,10 @@ The conf_uri is a URL string provided either as a query parameter (Authorization
     "token_endpoint": "https://demo.kheops.online/api/token",
     "introspection_endpoint": "https://demo.kheops.online/api/token/introspect",
     "userinfo_endpoint": "https://demo.kheops.online/api/userinfo",
-    "grant_types_supported": ["authorization_code"],
+    "grant_types_supported": ["authorization_code", "implicit"],
     "token_endpoint_auth_methods_supported": ["private_key_jwt"],
     "token_endpoint_auth_signing_alg_values_supported": ["RS256"],
-    "introspection_endpoint_auth_methods_supported": ["private_key_jwt"],
+    "introspection_endpoint_auth_methods_supported": ["private_key_jwt", "none"],
     "introspection_endpoint_auth_signing_alg_values_supported": ["RS256"],
     "response_types_supported": ["code", "token"],
     "response_modes_supported": ["query", "fragment"]
