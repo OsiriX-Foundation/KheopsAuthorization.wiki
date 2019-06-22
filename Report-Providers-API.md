@@ -199,7 +199,7 @@ The conf_uri is a URL string provided either as a query parameter (Authorization
 
 ## Access Token Introspection
 
-Report Providers can call the `introspection_endpoint` to find if an Access Token is valid or not. Implicit flow (token) Report Providers should use the introspection endpoint to verify the `redirect_uri` of the provided Access Token to guard against token substitution attacks. Implicit flow (token) Report Providers do not need to authenticate to the `introspection_endpoint`.
+Report Providers can call the `introspection_endpoint` to find if an Access Token is valid or not. Implicit (token) flow Report Providers should use the introspection endpoint to verify the `redirect_uri` of the provided Access Token to guard against token substitution attacks. Implicit flow (token) Report Providers do not need to authenticate to the `introspection_endpoint`.
 
 The following parameter must be sent to the `introspection_endpoint` using the application/x-www-form-urlencoded content-type.
 
