@@ -208,10 +208,18 @@ The following parameter must be sent to the `introspection_endpoint` using the a
 The `introspection_endpoint` will return a JSON object with the following values.
 
 `active`: True if the token is valid. False otherwise. If False, no other information is returned.  
+`iss `: Issuer. Identifies the Kheops instance that issued the Access Token.  
+`sub`: Subject. Identifies the user who initiated the transaction with the Report Provider.  
+`aud`: Audience. Identifies the Kheops instance at which the Access Token is meant to be used. This may be an array of string is there are multiple audiences.  
+`exp`: Expires Time. The time expressed in "Seconds Since the Epoch" at which the Access Token will no longer be valid.  
+`iat`: Issued At. The time when the Access Token was issued expressed in "Seconds Since the Epoch".   
+`nbf`: Not Before. The time expressed in "Seconds Since the Epoch" at which the Access Token will begin to be valid. 
 `redirect_uri`: The `redirect_uri` for the Report Provider for which this Access Token was issued.  
 `album_id`: The album ID of the album the Report Provider is attached too.  
+`azp`: Authorized Party. The client ID of the Report Provider.  
 `client_id`: The client ID of the Report Provider.  
 `scope`: Scope of the Access Token. For example `'read'` or `'read write`'.  
+`studyUID`: The Study Instance UID that the Report Provider was requested to work on. May be an array if the Report Provider was requested to work with multiple studies.
 
 ### Example
 
@@ -231,9 +239,18 @@ Sample response.
 ```json
 {
     "active": true,
+    "iss":"https://demo.kheops.online"
+    "sub":"9a1d2d5d-30af-4d06-851f-54d705ade65a"
+    "aud":"https://demo.kheops.online"
+    "exp":1561226205
+    "iat":1561222605
+    "nbf":1561222605
     "redirect_uri": "https://reportprovider.kheops.online/report.html",
+    "azp":"Ya7IHXuubSsv9PJy9GXifx"
     "client_id": "Ya7IHXuubSsv9PJy9GXifx",  
     "album_id": "w0QzsXub6f",
-    "scope": "read write"
+    "scope": "read write",
+    "studyUID":"2.16.840.1.113669.632.20.121711.10000158860"
 }
+
 ```
