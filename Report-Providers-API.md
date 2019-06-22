@@ -297,11 +297,11 @@ Content-Type: application/json
 
 {
     "sub": "9a1d2d5d-30af-4d06-851f-54d705ade65a",
-    "name": "test test",
-    "given_name": "test",
-    "family_name": "test",
-    "email": "test@test.com",
-    "preferred_username": "test"
+    "name": "Joël Spaltenstein",
+    "given_name": "Joël",
+    "family_name": "Spaltenstein",
+    "email": "spalte@naturalimage.ch",
+    "preferred_username": "spalte"
 }
 ```
 
