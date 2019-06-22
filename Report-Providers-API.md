@@ -45,7 +45,7 @@ The configuration returned by https://reportprovider.kheops.online is:
 When the user activates the Report Provider, the user will be redirected to the `redirect_uri` with the following additional query parameters.
 
 `access_token`: The Access Token.  
-`token_type`: Will always be `Bearer`.  
+`token_type`: Will always be `bearer`.  
 `expires_in`: Time in seconds that the Access Token will be valid.  
 `scope`: Scope of the Access Token. For example `'read'` or `'read write`'. Note that if the user activating the Report Provider does not have write access to the album, the scope will not include `write`.  
 `conf_uri`: URL string that points to the configuration of the Report Provider on the Kheops instance.  
@@ -61,7 +61,7 @@ Line breaks for display purposes only.
 
 ```url
 https://reportprovider.kheops.online/report.html#access_token=ey...DUszcU
-&token_type=Bearer&expires_in=3600&scope=read%20write
+&token_type=bearer&expires_in=3600&scope=read%20write
 &conf_uri=https%3A%2F%2Fdemo.kheops.online%2Fapi%2Freportproviders%2FYa7IHXuubSsv9PJy9GXifx%2Fconfiguration
 &client_id=Ya7IHXuubSsv9PJy9GXifx
 &return_uri:"https://demo.kheops.online/albums/M1qJb98LJe"  
