@@ -15,7 +15,7 @@ The Configuration URL is an http or https endpoint on standard ports (80, 443) t
 `contacts`: **OPTIONAL** Array of strings representing ways to contact people responsible for this Report Provider, typically email addresses.  
 `tos_uri`: **OPTIONAL** URL string that points to a human-readable terms of service document for the Report Provider that describes a contractual relationship between the end-user and the Report Provider that the end-user accepts when using the Report Provider.  
 `policy_uri`: **OPTIONAL** URL string that points to a human-readable privacy policy document that describes how the deployment organization collects, uses, retains, and discloses personal data.  
-`software_version`: A version identifier string for the Report Provider software.  
+`software_version`: **OPTIONAL** A version identifier string for the Report Provider software.  
 
 
 #### If the `response_type` is set to `'code'` the following additional parameters are required.
