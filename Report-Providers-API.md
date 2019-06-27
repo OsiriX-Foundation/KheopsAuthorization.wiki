@@ -9,8 +9,8 @@ The Configuration URL is an http or https endpoint on standard ports (80, 443) t
 `redirect_uri`: **REQUIRED** Where the user will be redirected when the report provider is selected.  
 `response_type`: **REQUIRED** Can be set to `'token'` or `'code'` in order to determine which flow to use, Implicit or Authorization Code, respectively.
 
-`scope`: **OPTIONAL** Can be used to request a limited scope. For example, `'read'` to only receive readonly tokens. Default is `'read write'`.  
-`study_multiplicity`: **OPTIONAL** Can be used to signal that the Report Provider can process multiple studies at once. Can be set to `'single'`, `'multiple'`, or `'album'`. Default is `'single'`.  
+`scope`: **OPTIONAL** Can be used to request a limited scope. For example, `'read'` to only receive readonly tokens. Default is `'read write'`. *not implemented yet*  
+`study_multiplicity`: **OPTIONAL** Can be used to signal that the Report Provider can process multiple studies at once. Can be set to `'single'`, `'multiple'`, or `'album'`. Default is `'single'`. *not implemented yet*  
 `client_name`: **OPTIONAL** Human-readable string name of the Report Provider to be presented to the end-user.  
 `client_uri`: **OPTIONAL** URL string of a web page providing information about the Report Provider.  
 `contacts`: **OPTIONAL** Array of strings representing ways to contact people responsible for this Report Provider, typically email addresses.  
