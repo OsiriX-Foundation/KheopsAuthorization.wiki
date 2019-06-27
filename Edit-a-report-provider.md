@@ -15,7 +15,6 @@ Used to edit a report provider for an album. The user must be an admin.
 
 * `name={name}` (Optional)
 * `url={url}` (Optional)
-* `new_client_id={boolean}` (Optional)
 
 **Success Response**
 
