@@ -214,7 +214,7 @@ Report Providers can call the `introspection_endpoint` to find if an Access Toke
 
 The following parameter must be sent to the `introspection_endpoint` using the application/x-www-form-urlencoded content-type.
 
-'token`: The Access Token to be inspected.
+`token`: The Access Token to be inspected.
 
 The `introspection_endpoint` will return a JSON object with the following values.
 
