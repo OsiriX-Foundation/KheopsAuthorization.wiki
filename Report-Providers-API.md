@@ -56,7 +56,7 @@ When the user activates the Report Provider, the user will be redirected to the 
 `conf_uri`: URL string that points to the configuration of the Report Provider on the Kheops instance.  
 `client_id`: The client ID of the Report Provider on the Kheops instance.  
 `return_uri`: URL to which to send the user when returning the user's user agent to Kheops.  
-`studyUID`: The Study Instance UID of the study for which a report was generated.
+`studyUID`: The Study Instance UID of the study for which a report is to be generated. Will appear once for each study selected if `study_multiplicity` is `multiple`, or not at all if `study_multiplicity` is `album`.
 
 To prevent token substitution attacks, the Report Provider should use the `introspection_endpoint` to validate that the `redirect_uri` associated with the Access Token matches the called URL.
 
@@ -81,7 +81,7 @@ When the user activates the Report Provider, the user will be redirected to the 
 `conf_uri`: URL string that points to the configuration of the Report Provider on the Kheops instance.  
 `client_id`: The client ID of the Report Provider on the Kheops instance.  
 `return_uri`: URL to which to send the user when returning the user's user agent to Kheops.  
-`studyUID`: The Study Instance UID of the study for which a report was generated.
+`studyUID`: The Study Instance UID of the study for which a report is to be generated. Will appear once for each study selected if `study_multiplicity` is `multiple`, or not at all if `study_multiplicity` is `album`.
 
 ### Example
 
@@ -231,7 +231,7 @@ The `introspection_endpoint` will return a JSON object with the following values
 `azp`: Authorized Party. The client ID of the Report Provider.  
 `client_id`: The client ID of the Report Provider.  
 `scope`: Scope of the Access Token. For example `'read'` or `'read write`'.  
-`studyUID`: The Study Instance UID that the Report Provider was requested to work on. May be an array if the Report Provider was requested to work with multiple studies.
+`studyUID`: The Study Instance UID that the Report Provider was requested to work on. May be an array if the Report Provider was requested to work with multiple studies. May be absent if `study_multiplicity` is set to `album`.
 
 ### Example
 
