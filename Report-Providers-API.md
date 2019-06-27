@@ -10,7 +10,7 @@ The Configuration URL is an http or https endpoint on standard ports (80, 443) t
 `response_type`: **REQUIRED** Can be set to `'token'` or `'code'` in order to determine which flow to use, Implicit or Authorization Code, respectively.
 
 `scope`: **OPTIONAL** Can be used to request a limited scope. For example, `'read'` to only receive readonly tokens. Default is `'read write'`.  
-`study_multiplicity`: **OPTIONAL** Can be used to signal that the Report Provider can process multiple studies at once. Can be set to `single`, `multiple`, or `album`. Default is `single`.  
+`study_multiplicity`: **OPTIONAL** Can be used to signal that the Report Provider can process multiple studies at once. Can be set to `'single'`, `'multiple'`, or `'album'`. Default is `'single'`.  
 `client_name`: **OPTIONAL** Human-readable string name of the Report Provider to be presented to the end-user.  
 `client_uri`: **OPTIONAL** URL string of a web page providing information about the Report Provider.  
 `contacts`: **OPTIONAL** Array of strings representing ways to contact people responsible for this Report Provider, typically email addresses.  
@@ -56,7 +56,7 @@ When the user activates the Report Provider, the user will be redirected to the 
 `conf_uri`: URL string that points to the configuration of the Report Provider on the Kheops instance.  
 `client_id`: The client ID of the Report Provider on the Kheops instance.  
 `return_uri`: URL to which to send the user when returning the user's user agent to Kheops.  
-`studyUID`: The Study Instance UID of the study for which a report is to be generated. Will appear once for each study selected if `study_multiplicity` is `multiple`, or not at all if `study_multiplicity` is `album`.
+`studyUID`: The Study Instance UID of the study for which a report is to be generated. Will appear once for each study selected if `study_multiplicity` is `'multiple'`, or not at all if `study_multiplicity` is `'album'`.
 
 To prevent token substitution attacks, the Report Provider should use the `introspection_endpoint` to validate that the `redirect_uri` associated with the Access Token matches the called URL.
 
@@ -81,7 +81,7 @@ When the user activates the Report Provider, the user will be redirected to the 
 `conf_uri`: URL string that points to the configuration of the Report Provider on the Kheops instance.  
 `client_id`: The client ID of the Report Provider on the Kheops instance.  
 `return_uri`: URL to which to send the user when returning the user's user agent to Kheops.  
-`studyUID`: The Study Instance UID of the study for which a report is to be generated. Will appear once for each study selected if `study_multiplicity` is `multiple`, or not at all if `study_multiplicity` is `album`.
+`studyUID`: The Study Instance UID of the study for which a report is to be generated. Will appear once for each study selected if `study_multiplicity` is `'multiple'`, or not at all if `study_multiplicity` is `'album'`.
 
 ### Example
 
@@ -231,7 +231,7 @@ The `introspection_endpoint` will return a JSON object with the following values
 `azp`: Authorized Party. The client ID of the Report Provider.  
 `client_id`: The client ID of the Report Provider.  
 `scope`: Scope of the Access Token. For example `'read'` or `'read write`'.  
-`studyUID`: The Study Instance UID that the Report Provider was requested to work on. May be an array if the Report Provider was requested to work with multiple studies. May be absent if `study_multiplicity` is set to `album`.
+`studyUID`: The Study Instance UID that the Report Provider was requested to work on. May be an array if the Report Provider was requested to work on multiple studies. Will be absent if `'study_multiplicity'` is set to `album`.
 
 ### Example
 
