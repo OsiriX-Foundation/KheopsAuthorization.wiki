@@ -11,6 +11,7 @@ The Configuration URL is an http or https endpoint on standard ports (80, 443) t
 
 `scope`: **OPTIONAL** Can be used to request a limited scope. For example, `'read'` to only receive readonly tokens. Default is `'read write'`. *not implemented yet*  
 `study_multiplicity`: **OPTIONAL** Can be used to signal that the Report Provider can process multiple studies at once. Can be set to `'single'`, `'multiple'`, or `'album'`. Default is `'single'`. *not implemented yet*  
+`supported_modalities`: **OPTIONAL** Array of modality strings. The report provider will only be displayed for studies that contain at least one of the supported modalities. *not implemented yet*  
 `client_name`: **OPTIONAL** Human-readable string name of the Report Provider to be presented to the end-user.  
 `client_uri`: **OPTIONAL** URL string of a web page providing information about the Report Provider.  
 `contacts`: **OPTIONAL** Array of strings representing ways to contact people responsible for this Report Provider, typically email addresses.  
@@ -39,6 +40,7 @@ Content-Type: application/json
     "jwks_uri":"https://reportprovider.kheops.online/certs",
     "token_endpoint_auth_method":"private_key_jwt",
     "token_endpoint_auth_signing_alg":"RS256",
+    "supported_modalities":["CT", "MR", "PET"],
     "client_name":"Kheops Report Provider",
     "client_uri":"https://kheops.online",
     "contacts":["contact@kheops.online"]
