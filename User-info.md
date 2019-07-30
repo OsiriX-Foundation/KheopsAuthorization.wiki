@@ -1,4 +1,5 @@
-Used to know if an user name or user email is valid.
+Used to know if an user email or an user id is valid and if he can access to a specific study or a specific album.
+This resource can be used to get a list of users for autocompletion.
 
 ***URL*** : `/users`
 
@@ -13,22 +14,28 @@ Used to know if an user name or user email is valid.
 
 **Query Parameters**
 
-* `reference={reference}` 
-   * `{reference}` can be **email** or **sub**
+* `reference={reference}` can be **email** or **sub**
 * `album={albumId}` (optional)
 * `studyInstanceUID={studyInstanceUID}` (optional)
+
+or
+
+* `search={search}` (minimum 3 characters)
+* `limit={limit}`
+* `offset={offset}`
 
 **Success Response**
 
 * **Status** : `200 OK`
 
+if using `reference`
 ```json
 {
     "email": "user@domain.com",
     "sub": "3685d976-f1d6-443c-95d4-95ee4b749878"
 }
 ```
-or
+if using `reference` and `albumId`
 ```json
 {
     "email": "user@domain.com",
@@ -36,13 +43,26 @@ or
     "album_access": true
 }
 ```
-or
+if using `reference` and `studyInstanceUID`
 ```json
 {
     "email": "user@domain.com",
     "sub": "3685d976-f1d6-443c-95d4-95ee4b749878",
-    "study_access": true
+    "study_access": false
 }
+```
+if using `search`
+```json
+[
+    {
+        "email": "user1@domain.com",
+        "sub": "3685d976-f1d6-443c-95d4-95ee4b749878"
+    },
+    {
+        "email": "user2@domain.com",
+        "sub": "34df87gg-he398-guz-guvc-wiq4vfvc894f"
+    },
+]
 ```
 
 **Error Response**
