@@ -198,6 +198,9 @@ Albums are groups of series.
 * [[User info|user info]] : `GET /users` <br>
 *Requires an Access Token with user access.*
 
+* [[Inbox info|inbox info]] : `GET /inboxinfo` <br>
+*Requires an Access Token with user access.*
+
 ## Report Providers
 
 * [[Report Providers API|Report Providers API]]  
