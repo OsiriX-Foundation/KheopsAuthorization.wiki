@@ -44,6 +44,7 @@
      * [[Get a list of events (comments and mutations)|Get a list of events (comments and mutations)]]
 * [Others][others]
      * [[User info|user info]]
+     * [[Inbox info|inbox info]]
 * [Report Providers][report-providers]
      * [[Report Providers API|Report Providers API]]
      * [[New Report Provider|New Report Provider]]
