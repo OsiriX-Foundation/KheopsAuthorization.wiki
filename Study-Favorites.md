@@ -8,7 +8,7 @@ Used to add a study to favorites. For adding a study, the calling user must have
 
 **URL Parameters**
 
-* `album={album_pk}` (Optional)
+* `album={album_id}` (Optional)
 * `inbox={boolean}` (Optional)<br>
 `album` or `inbox` must be set.
 
