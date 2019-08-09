@@ -8,7 +8,7 @@ Used to remove a series from favorites. For removing a series, the calling user 
 
 **URL Parameters**
 
-* `album={album_pk}` (Optional)
+* `album={album_id}` (Optional)
 * `inbox={boolean}` (Optional)<br>
 `album` or `inbox` must be set.
 
