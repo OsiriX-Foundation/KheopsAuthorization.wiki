@@ -19,7 +19,7 @@ Used to remove a series from favorites. For removing a series, the calling user 
 **Error Response**
 
 If the user is not found.<br>
-If the seriesis not found.<br>
+If the series is not found.<br>
 
 
 * **Status** : `404 Not Found`
