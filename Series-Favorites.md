@@ -8,7 +8,7 @@ Used to add a series to favorites. For adding a series, the calling user must ha
 
 **URL Parameters**
 
-* `album={album_pk}` (Optional)
+* `album={album_id}` (Optional)
 * `inbox={boolean}` (Optional)<br>
 `album` or `inbox` must be set.
 
