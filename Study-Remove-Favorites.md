@@ -8,7 +8,7 @@ Used to remove a study from favorites. For removing a study, the calling user mu
 
 **URL Parameters**
 
-* `album={album_pk}` (Optional)
+* `album={album_id}` (Optional)
 * `inbox={boolean}` (Optional)<br>
 `album` or `inbox` must be set.
 
