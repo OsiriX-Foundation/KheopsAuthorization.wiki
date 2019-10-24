@@ -6,6 +6,10 @@ This resource can be used by a user to claim access to a series UID that is unkn
 
 **Auth Required** : Requires an Access Token with a sub claim of a user that has access to the specified series, or an Access Token with the user as the sub claim.
 
+**Headers**
+
+* `X-Token-Source` : `album_capability_token` (Optional) Can be used for a self appropriate with an _album capability token_ with Appropriate permission
+
 **Success Response**
 
 If the user bearer Access Token has a *sub* claim for a user with access to the series and the series was shared successfully.
