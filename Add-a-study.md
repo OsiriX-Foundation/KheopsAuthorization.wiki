@@ -7,6 +7,10 @@ Used to add a study. For adding a study, the user must be an admin or an user wi
 **Auth Required** : Authorization with a JWT Bearer token with the user as the *sub* claim.
 The user must an admin or an user with "addSeries" permission.
 
+**Headers**
+
+* `X-Token-Source` : `album_capability_token` (Optional) Can be used for send study from the album attached to the token to another album. The album capability token must have Appropriate permission. The URL parameter `album` mustn't be set.
+
 **URL Parameters**
 
 * `album={from_album_id}` (Optional)
