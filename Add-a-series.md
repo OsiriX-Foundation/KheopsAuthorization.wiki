@@ -7,6 +7,10 @@ Used to add a series. For adding a series, the user must be an admin or an user 
 **Auth Required** : Authorization with a JWT Bearer token with the user as the *sub* claim.
 The user must an admin or an user with "addSeries" permission.
 
+**Headers**
+
+* `X-Token-Source` : `album_capability_token` (Optional) Can be used for send series from the album attached to the token to another album. The album capability token must have Appropriate permission.
+
 **Success Response**
 
 * **Status** : `201 Created`
