@@ -30,17 +30,37 @@ Events are sorted by descending date.
 [
     {
         "event_type": "Comment",
-        "origin_name": "user1@domain.com",
+        "origin": {
+            "email": "user1@domaine.com",
+            "last_name": "user1 last name",
+            "first_name": "user1 first name",
+            "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+        },
         "comment": "second comment",
         "post_date": "2018-09-23T06:59:01",
         "is_private": true,
-        "target_name": "user2@domain.com"
+        "target": {
+            "email": "user2@domaine.com",
+            "last_name": "user2 last name",
+            "first_name": "user2 first name",
+            "sub": "d4f3b303bd4e-4b98-dac4-9341-c2fd0b66"
+        }
     },
     {
         "event_type": "Mutation",
-        "origin_name": "user1@domain.com",
+        "origin": {
+            "email": "user1@domaine.com",
+            "last_name": "user1 last name",
+            "first_name": "user1 first name",
+            "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+        },
         "post_date": "2018-09-22T06:59:42",
-        "target_name": "user2@domain.com",
+        "target": {
+            "email": "user2@domaine.com",
+            "last_name": "user2 last name",
+            "first_name": "user2 first name",
+            "sub": "d4f3b303bd4e-4b98-dac4-9341-c2fd0b66"
+        },
         "mutation_type": "ADD_USER"
     },
     {
@@ -52,7 +72,12 @@ Events are sorted by descending date.
     },
     {
         "event_type": "Mutation",
-        "origin_name": "user1@domain.com",
+        "origin": {
+            "email": "user1@domaine.com",
+            "last_name": "user1 last name",
+            "first_name": "user1 first name",
+            "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+        },
         "post_date": "2018-09-20T06:58:28",
         "mutation_type": "CREATE_ALBUM"
     },
@@ -65,7 +90,12 @@ Public comment :
 ```json
 {
     "event_type": "Comment",
-    "origin_name": "user1@domain.com",
+    "origin": {
+        "email": "user1@domaine.com",
+        "last_name": "user1 last name",
+        "first_name": "user1 first name",
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+    },
     "comment": "first comment",
     "post_date": "2018-09-21T06:59:02",
     "is_private": false
@@ -75,11 +105,21 @@ Private comment :
 ```json
 {
     "event_type": "Comment",
-    "origin_name": "user1@domain.com",
+    "origin": {
+        "email": "user1@domaine.com",
+        "last_name": "user1 last name",
+        "first_name": "user1 first name",
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+    },
     "comment": "second comment",
     "post_date": "2018-09-23T06:59:01",
     "is_private": true,
-    "target_name": "user2@domain.com"
+    "target": {
+        "email": "user2@domaine.com",
+        "last_name": "user2 last name",
+        "first_name": "user2 first name",
+        "sub": "d4f3b303bd4e-4b98-dac4-9341-c2fd0b66"
+    }
 }
 ```
 Mutations events can be : ADD_USER, ADD_ADMIN, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN, CREATE_ALBUM, LEAVE_ALBUM, IMPORT_STUDY, IMPORT_SERIES, REMOVE_STUDY, REMOVE_SERIES, EDIT_ALBUM, CREATE_REPORT_PROVIDER, EDIT_REPORT_PROVIDER, DELETE_REPORT_PROVIDER or NEW_REPORT<br><br>
@@ -88,7 +128,12 @@ by a user :
 ```json
 {
     "event_type": "Mutation",
-    "origin_name": "user1@domain.com",
+    "origin": {
+        "email": "user1@domaine.com",
+        "last_name": "user1 last name",
+        "first_name": "user1 first name",
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+    },
     "post_date": "2018-09-25T07:35:41",
     "mutation_type": "IMPORT_STUDY",
     "study": {
@@ -118,7 +163,12 @@ by a user :
 ```json
 {
     "event_type": "Mutation",
-    "origin_name": "user1@domain.com",
+    "origin": {
+        "email": "user1@domaine.com",
+        "last_name": "user1 last name",
+        "first_name": "user1 first name",
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+    },
     "post_date": "2018-09-25T07:35:41",
     "mutation_type": "IMPORT_SERIES",
     "study": {
@@ -155,9 +205,19 @@ ADD_USER, ADD_ADMIN, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN :
 ```json
 {
     "event_type": "Mutation",
-    "origin_name": "user1@domain.com",
+    "origin": {
+        "email": "user1@domaine.com",
+        "last_name": "user1 last name",
+        "first_name": "user1 first name",
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+    },
     "post_date": "2018-09-22T06:59:42",
-    "target_name": "user2@domain.com",
+    "target": {
+        "email": "user2@domaine.com",
+        "last_name": "user2 last name",
+        "first_name": "user2 first name",
+        "sub": "d4f3b303bd4e-4b98-dac4-9341-c2fd0b66"
+    }
     "mutation_type": "ADD_USER"
 }
 ```
@@ -165,7 +225,12 @@ LEAVE_ALBUM :
 ```json
 {
     "event_type": "Mutation",
-    "origin_name": "titi@gmail.com",
+    "origin": {
+        "email": "user1@domaine.com",
+        "last_name": "user1 last name",
+        "first_name": "user1 first name",
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+    },
     "post_date": "2018-09-25T07:02:31",
     "mutation_type": "LEAVE_ALBUM"
 }
@@ -174,7 +239,12 @@ CREATE_ALBUM :
 ```json
 {
     "event_type": "Mutation",
-    "origin_name": "user1@domain.com",
+    "origin": {
+        "email": "user1@domaine.com",
+        "last_name": "user1 last name",
+        "first_name": "user1 first name",
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+    },
     "post_date": "2018-09-20T06:58:28",
     "mutation_type": "CREATE_ALBUM"
 }
@@ -183,7 +253,12 @@ EDIT_ALBUM:
 ```json
 {
     "event_type": "Mutation",
-    "origin_name": "user1@domain.com",
+    "origin": {
+        "email": "user1@domaine.com",
+        "last_name": "user1 last name",
+        "first_name": "user1 first name",
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+    },
     "post_date": "2018-09-20T06:58:28",
     "mutation_type": "EDIT_ALBUM",
     "..." : ...coming soon
@@ -193,7 +268,12 @@ CREATE_REPORT_PROVIDER, EDIT_REPORT_PROVIDER, DELETE_REPORT_PROVIDER:
 ```json
 {
     "event_type": "Mutation",
-    "origin_name": "user1@domain.com",
+    "origin": {
+        "email": "user1@domaine.com",
+        "last_name": "user1 last name",
+        "first_name": "user1 first name",
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+    },
     "post_date": "2018-09-20T06:58:28",
     "mutation_type": "CREATE_REPORT_PROVIDER",
     "report_provider": {
@@ -207,7 +287,12 @@ If the report provider has been removed :
 ```json
 {
     "event_type": "Mutation",
-    "origin_name": "user1@domain.com",
+    "origin": {
+        "email": "user1@domaine.com",
+        "last_name": "user1 last name",
+        "first_name": "user1 first name",
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+    },
     "post_date": "2018-09-20T06:58:28",
     "mutation_type": "DELETE_REPORT_PROVIDER",
     "report_provider": {
@@ -220,7 +305,12 @@ NEW_REPORT:
 ```json
 {
     "event_type": "Mutation",
-    "origin_name": "user1@domain.com",
+    "origin": {
+        "email": "user1@domaine.com",
+        "last_name": "user1 last name",
+        "first_name": "user1 first name",
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+    },
     "post_date": "2018-09-20T06:58:28",
     "mutation_type": "NEW_REPORT",
     "report_provider": {
@@ -242,7 +332,12 @@ If the report provider has been removed :
 ```json
 {
     "event_type": "Mutation",
-    "origin_name": "user1@domain.com",
+    "origin": {
+        "email": "user1@domaine.com",
+        "last_name": "user1 last name",
+        "first_name": "user1 first name",
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+    },
     "post_date": "2018-09-20T06:58:28",
     "mutation_type": "NEW_REPORT",
     "report_provider": {
