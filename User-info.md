@@ -39,6 +39,8 @@ if using `reference` and `albumId`
 ```json
 {
     "email": "user@domain.com",
+    "last_name": "user last name",
+    "first_name": "user first name",
     "sub": "3685d976-f1d6-443c-95d4-95ee4b749878",
     "album_access": true
 }
@@ -47,6 +49,8 @@ if using `reference` and `studyInstanceUID`
 ```json
 {
     "email": "user@domain.com",
+    "last_name": "user last name",
+    "first_name": "user first name",
     "sub": "3685d976-f1d6-443c-95d4-95ee4b749878",
     "study_access": false
 }
@@ -56,10 +60,14 @@ if using `search`
 [
     {
         "email": "user1@domain.com",
+        "last_name": "user1 last name",
+        "first_name": "user1 first name",
         "sub": "3685d976-f1d6-443c-95d4-95ee4b749878"
     },
     {
         "email": "user2@domain.com",
+        "last_name": "user2 last name",
+        "first_name": "user2 first name",
         "sub": "34df87gg-he398-guz-guvc-wiq4vfvc894f"
     },
 ]
