@@ -32,6 +32,8 @@ if using `reference`
 ```json
 {
     "email": "user@domain.com",
+    "last_name": "user last name",
+    "first_name": "user first name",
     "sub": "3685d976-f1d6-443c-95d4-95ee4b749878"
 }
 ```
