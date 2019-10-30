@@ -222,7 +222,7 @@ ADD_USER, ADD_ADMIN, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN :
         "last_name": "user2 last name",
         "first_name": "user2 first name",
         "sub": "d4f3b303bd4e-4b98-dac4-9341-c2fd0b66"
-    }
+    },
     "mutation_type": "ADD_USER"
 }
 ```
