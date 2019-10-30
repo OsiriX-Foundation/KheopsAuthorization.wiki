@@ -65,7 +65,12 @@ Events are sorted by descending date.
     },
     {
         "event_type": "Comment",
-        "origin_name": "user1@domain.com",
+        "origin": {
+            "email": "user1@domaine.com",
+            "last_name": "user1 last name",
+            "first_name": "user1 first name",
+            "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+        },
         "comment": "first comment",
         "post_date": "2018-09-21T06:59:02",
         "is_private": false
