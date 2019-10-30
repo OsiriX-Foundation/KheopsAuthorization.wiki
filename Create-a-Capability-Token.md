@@ -51,12 +51,12 @@ If the token was created successfully.
     "write_permission": false,
     "download_permission": true,
     "appropriate_permission": false,
-        "created_by": {
-            "email": "user@domain.com",
-            "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
-            "last_name": "user last name",
-            "first_name": "user first name"
-        },
+    "created_by": {
+        "email": "user@domain.com",
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+        "last_name": "user last name",
+        "first_name": "user first name"
+    },
 ```
 or
 ```json
