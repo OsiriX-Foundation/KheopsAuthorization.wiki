@@ -31,13 +31,17 @@ If `includeUsers={true}`
     "number_of_users": 1,
     "users": [
         {
-            "user_name": "user1@domaine.com",
-            "user_id": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+            "email": "user1@domaine.com",
+            "last_name": "user1 last name",
+            "first_name": "user1 first name",
+            "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
             "is_admin": true
         },
         {
-            "user_name": "user2@domaine.com",
-            "user_id": "baa88921-db53-4a59-80d3-7853da25e7f0",
+            "email": "user2@domaine.com",
+            "last_name": "user2 last name",
+            "first_name": "user2 first name",
+            "sub": "baa88921-db53-4a59-80d3-7853da25e7f0",
             "is_admin": false
         }
     ],
