@@ -26,6 +26,8 @@ The user must be a member of the album.
 
 Events are sorted by descending date.
 
+`can_access={boolean}` is if the user is still or not a member of the album or if he still hase access to the study.
+
 ```json
 [
     {
@@ -34,7 +36,8 @@ Events are sorted by descending date.
             "email": "user1@domaine.com",
             "last_name": "user1 last name",
             "first_name": "user1 first name",
-            "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+            "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+            "can_access": true
         },
         "comment": "second comment",
         "post_date": "2018-09-23T06:59:01",
@@ -43,7 +46,8 @@ Events are sorted by descending date.
             "email": "user2@domaine.com",
             "last_name": "user2 last name",
             "first_name": "user2 first name",
-            "sub": "d4f3b303bd4e-4b98-dac4-9341-c2fd0b66"
+            "sub": "d4f3b303bd4e-4b98-dac4-9341-c2fd0b66",
+            "can_access": true
         }
     },
     {
@@ -52,14 +56,16 @@ Events are sorted by descending date.
             "email": "user1@domaine.com",
             "last_name": "user1 last name",
             "first_name": "user1 first name",
-            "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+            "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+            "can_access": true
         },
         "post_date": "2018-09-22T06:59:42",
         "target": {
             "email": "user2@domaine.com",
             "last_name": "user2 last name",
             "first_name": "user2 first name",
-            "sub": "d4f3b303bd4e-4b98-dac4-9341-c2fd0b66"
+            "sub": "d4f3b303bd4e-4b98-dac4-9341-c2fd0b66",
+            "can_access": true
         },
         "mutation_type": "ADD_USER"
     },
@@ -69,7 +75,8 @@ Events are sorted by descending date.
             "email": "user1@domaine.com",
             "last_name": "user1 last name",
             "first_name": "user1 first name",
-            "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+            "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+            "can_access": true
         },
         "comment": "first comment",
         "post_date": "2018-09-21T06:59:02",
@@ -81,7 +88,8 @@ Events are sorted by descending date.
             "email": "user1@domaine.com",
             "last_name": "user1 last name",
             "first_name": "user1 first name",
-            "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+            "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+            "can_access": true
         },
         "post_date": "2018-09-20T06:58:28",
         "mutation_type": "CREATE_ALBUM"
@@ -99,7 +107,8 @@ Public comment :
         "email": "user1@domaine.com",
         "last_name": "user1 last name",
         "first_name": "user1 first name",
-        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+        "can_access": true
     },
     "comment": "first comment",
     "post_date": "2018-09-21T06:59:02",
@@ -114,7 +123,8 @@ Private comment :
         "email": "user1@domaine.com",
         "last_name": "user1 last name",
         "first_name": "user1 first name",
-        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+        "can_access": true
     },
     "comment": "second comment",
     "post_date": "2018-09-23T06:59:01",
@@ -123,7 +133,8 @@ Private comment :
         "email": "user2@domaine.com",
         "last_name": "user2 last name",
         "first_name": "user2 first name",
-        "sub": "d4f3b303bd4e-4b98-dac4-9341-c2fd0b66"
+        "sub": "d4f3b303bd4e-4b98-dac4-9341-c2fd0b66",
+        "can_access": true
     }
 }
 ```
@@ -137,7 +148,8 @@ by a user :
         "email": "user1@domaine.com",
         "last_name": "user1 last name",
         "first_name": "user1 first name",
-        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+        "can_access": true
     },
     "post_date": "2018-09-25T07:35:41",
     "mutation_type": "IMPORT_STUDY",
@@ -172,7 +184,8 @@ by a user :
         "email": "user1@domaine.com",
         "last_name": "user1 last name",
         "first_name": "user1 first name",
-        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+        "can_access": true
     },
     "post_date": "2018-09-25T07:35:41",
     "mutation_type": "IMPORT_SERIES",
@@ -214,14 +227,16 @@ ADD_USER, ADD_ADMIN, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN :
         "email": "user1@domaine.com",
         "last_name": "user1 last name",
         "first_name": "user1 first name",
-        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+        "can_access": true
     },
     "post_date": "2018-09-22T06:59:42",
     "target": {
         "email": "user2@domaine.com",
         "last_name": "user2 last name",
         "first_name": "user2 first name",
-        "sub": "d4f3b303bd4e-4b98-dac4-9341-c2fd0b66"
+        "sub": "d4f3b303bd4e-4b98-dac4-9341-c2fd0b66",
+        "can_access": true
     },
     "mutation_type": "ADD_USER"
 }
@@ -234,7 +249,8 @@ LEAVE_ALBUM :
         "email": "user1@domaine.com",
         "last_name": "user1 last name",
         "first_name": "user1 first name",
-        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+        "can_access": true
     },
     "post_date": "2018-09-25T07:02:31",
     "mutation_type": "LEAVE_ALBUM"
@@ -248,7 +264,8 @@ CREATE_ALBUM :
         "email": "user1@domaine.com",
         "last_name": "user1 last name",
         "first_name": "user1 first name",
-        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+        "can_access": true
     },
     "post_date": "2018-09-20T06:58:28",
     "mutation_type": "CREATE_ALBUM"
@@ -262,7 +279,8 @@ EDIT_ALBUM:
         "email": "user1@domaine.com",
         "last_name": "user1 last name",
         "first_name": "user1 first name",
-        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+        "can_access": true
     },
     "post_date": "2018-09-20T06:58:28",
     "mutation_type": "EDIT_ALBUM",
@@ -277,7 +295,8 @@ CREATE_REPORT_PROVIDER, EDIT_REPORT_PROVIDER, DELETE_REPORT_PROVIDER:
         "email": "user1@domaine.com",
         "last_name": "user1 last name",
         "first_name": "user1 first name",
-        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+        "can_access": true
     },
     "post_date": "2018-09-20T06:58:28",
     "mutation_type": "CREATE_REPORT_PROVIDER",
@@ -296,7 +315,8 @@ If the report provider has been removed :
         "email": "user1@domaine.com",
         "last_name": "user1 last name",
         "first_name": "user1 first name",
-        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+        "can_access": true
     },
     "post_date": "2018-09-20T06:58:28",
     "mutation_type": "DELETE_REPORT_PROVIDER",
@@ -314,7 +334,8 @@ NEW_REPORT:
         "email": "user1@domaine.com",
         "last_name": "user1 last name",
         "first_name": "user1 first name",
-        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+        "can_access": true
     },
     "post_date": "2018-09-20T06:58:28",
     "mutation_type": "NEW_REPORT",
@@ -341,7 +362,8 @@ If the report provider has been removed :
         "email": "user1@domaine.com",
         "last_name": "user1 last name",
         "first_name": "user1 first name",
-        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e"
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+        "can_access": true
     },
     "post_date": "2018-09-20T06:58:28",
     "mutation_type": "NEW_REPORT",
