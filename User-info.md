@@ -20,9 +20,11 @@ This resource can be used to get a list of users for autocompletion.
 
 or
 
-* `search={search}` (minimum 3 characters)
+* `search={search}` (minimum 1 character)
 * `limit={limit}`
 * `offset={offset}`
+* `album={albumId}` (optional)
+* `studyInstanceUID={studyInstanceUID}` (optional)
 
 **Success Response**
 
