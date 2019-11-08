@@ -83,6 +83,11 @@ If the calling user is a capability token with album scope
 
 * **Status** : `403 Forbidden`
 
+If the calling user is not a member of the album.<br>
+If the calling user can not see the study.
+
+* **Status** : `404 Not Found`
+
 If the user reference is unknow.<br>
 
 * **Status** : `204 No Content`
