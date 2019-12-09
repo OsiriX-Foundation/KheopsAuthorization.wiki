@@ -229,11 +229,11 @@ The `introspection_endpoint` will return a JSON object with the following values
 `iat`: Issued At. The time when the Access Token was issued expressed in "Seconds Since the Epoch".   
 `nbf`: Not Before. The time expressed in "Seconds Since the Epoch" at which the Access Token will begin to be valid.  
 `redirect_uri`: The `redirect_uri` for the Report Provider for which this Access Token was issued.  
-`album_id`: **OPTIONAL** On KHEOPS, the album ID of the album the Report Provider is attached too.  
 `azp`: Authorized Party. The client ID of the Report Provider.  
 `client_id`: The client ID of the Report Provider.  
 `scope`: Scope of the Access Token. For example `'read'` or `'read write`'.  
 `studyUID`: The Study Instance UID that the Report Provider was requested to work on. May be an array if the Report Provider was requested to work on multiple studies. Will be absent if `'study_multiplicity'` is set to `all`.
+`album_id`: **OPTIONAL** On KHEOPS, the album ID of the album the Report Provider is attached to.  
 
 ### Example
 
