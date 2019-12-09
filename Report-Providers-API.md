@@ -232,8 +232,8 @@ The `introspection_endpoint` will return a JSON object with the following values
 `azp`: Authorized Party. The client ID of the Report Provider.  
 `client_id`: The client ID of the Report Provider.  
 `scope`: Scope of the Access Token. For example `'read'` or `'read write`'.  
-`studyUID`: The Study Instance UID that the Report Provider was requested to work on. May be an array if the Report Provider was requested to work on multiple studies. Will be absent if `'study_multiplicity'` is set to `all`.
-`album_id`: **OPTIONAL** On KHEOPS, the album ID of the album the Report Provider is attached to.  
+`studyUID`: The Study Instance UID that the Report Provider was requested to work on. May be an array if the Report Provider was requested to work on multiple studies. Will be absent if `'study_multiplicity'` is set to `all`.  
+`album_id`: **OPTIONAL** On KHEOPS, the album ID of the album the Report Provider is attached to.
 
 ### Example
 
