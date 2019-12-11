@@ -8,7 +8,7 @@ This resource can be used by a user to claim access to a series UID that is unkn
 
 **Headers**
 
-* `X-Authorization-Source` : Bearer: `album_capability_token` (Optional) Can be used for a self appropriate with an _album capability token_ with Appropriate permission
+* `X-Authorization-Source` : Bearer `album_capability_token` (Optional) Can be used for a self appropriate with an _album capability token_ with Appropriate permission
 
 **Success Response**
 
