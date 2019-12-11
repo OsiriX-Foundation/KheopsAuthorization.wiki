@@ -9,7 +9,7 @@ The user must an admin or an user with "addSeries" permission.
 
 **Headers**
 
-* `X-Token-Source` : `album_capability_token` (Optional) Can be used for send study from the album attached to the token to another album. The album capability token must have Appropriate permission. The URL parameter `album` mustn't be set.
+* `X-Authorization-Source` : Bearer `album_capability_token` (Optional) Can be used for send study from the album attached to the token to another album. The album capability token must have Appropriate permission. The URL parameter `album` mustn't be set.
 
 **URL Parameters**
 
