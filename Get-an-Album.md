@@ -47,6 +47,7 @@ If `includeUsers={true}`
     ],
     "number_of_comments": 0,
     "number_of_studies": 0,
+    "number_of_series": 0,
     "add_user": false,
     "download_series": true,
     "send_series": true,
@@ -70,6 +71,7 @@ If `includeUsers={false}`
     "number_of_users": 1,
     "number_of_comments": 0,
     "number_of_studies": 0,
+    "number_of_series": 0,
     "add_user": false,
     "download_series": true,
     "send_series": true,
@@ -80,6 +82,16 @@ If `includeUsers={false}`
     "notification_new_series": true,
     "notification_new_comment": true,
     "is_admin": true
+}
+```
+If authorization is an album capability token
+```json
+{
+    "album_id": "37bs6GW5cR",
+    "name": "album name",
+    "description": "some description",
+    "number_of_studies": 0,
+    "number_of_series": 0
 }
 ```
 
