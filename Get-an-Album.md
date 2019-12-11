@@ -45,6 +45,7 @@ If `includeUsers={true}`
             "is_admin": false
         }
     ],
+    "modalities" : ["CT","MR"],
     "number_of_comments": 0,
     "number_of_studies": 0,
     "number_of_series": 0,
@@ -69,6 +70,7 @@ If `includeUsers={false}`
     "created_time": "2018-09-21T11:50:23",
     "last_event_time": "2018-09-21T11:50:23",
     "number_of_users": 1,
+    "modalities" : ["CT","MR"],
     "number_of_comments": 0,
     "number_of_studies": 0,
     "number_of_series": 0,
@@ -90,6 +92,7 @@ If authorization is an album capability token
     "album_id": "37bs6GW5cR",
     "name": "album name",
     "description": "some description",
+    "modalities" : ["CT","MR"],
     "number_of_studies": 0,
     "number_of_series": 0
 }
