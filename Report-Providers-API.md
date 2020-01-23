@@ -319,6 +319,8 @@ The Following items are also of interest:
 - [OpenID Connect Security Considerations](https://www.nds.ruhr-uni-bochum.de/media/ei/veroeffentlichungen/2017/01/13/OIDCSecurity_1.pdf)
 - [Mozilla wiki Security/Guidelines/OpenID connect](https://wiki.mozilla.org/Security/Guidelines/OpenID_connect)
 - [OWASP Threats and Vulnerabilities in Federation Protocols and Products](https://www.owasp.org/images/9/99/Helsinki_meeting_30_-_Threats_and_Vulnerabilities_in_Federation_Protocols_and_Products.pdf)
+- [Draft OAuth 2.0 for Browser-Based Apps](https://tools.ietf.org/html/draft-ietf-oauth-browser-based-apps-00)
+- [Proof Key for Code Exchange by OAuth Public Clients](https://tools.ietf.org/html/rfc7636)
 
 
 A major difference between the OpenID Connect/OAuth 2.0 and the Report Provider API is that with the former it is the Client (Report Provider) which initiates the connection, whereas in the later it is the Authorization Server (Kheops instance) which initiates the connection. This has several implications, amongst the most important of which is that the OAuth 2.0 strategy to defend against CSRF attacks by including a `state` parameter when initiating an authorization request is not possible. For this reason, Report Providers must find other means to secure their `redirect_uri` against CSRF attacks.
