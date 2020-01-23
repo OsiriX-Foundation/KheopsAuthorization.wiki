@@ -39,8 +39,7 @@ Used to create a new webhook to an album. The user must be an admin.
 ```
 **Error Response**
 
-If the user is not found
-
+If the user is not found<br>
 If the album is not found
 
 * **Status** : `404 Not Found`
