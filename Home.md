@@ -142,7 +142,7 @@ The *Authentication Server* will need to implement webhooks in order to accompli
 * [[Edit a webhook|Edit a webhook]] : `PATCH /albums/{album_id}/webhooks/{webhook_id}` <br>
 
 * [[Delete a webhook|Delete a webhook]] : `DELETE /albums/{album_id}/webhooks/{webhook_id}` <br>
-
+*Requires an Access Token with admin access to the album.*
 
 ## Working with *Albums*
 
