@@ -16,8 +16,8 @@ Used to create a new webhook to an album. The user must be an admin.
 * `url={url}`
 * `name={description}`
 * `secret={secret}` (Optional)
-* `new_series={true/false}` by default : false(Optional)
-* `new_user={true/false}` by default : false(Optional)
+* `new_series={true/false}` by default : false (Optional)
+* `new_user={true/false}` by default : false (Optional)
 * `enable={true/false}` by default : true (Optional)
 
 **Success Response**
@@ -33,8 +33,7 @@ Used to create a new webhook to an album. The user must be an admin.
     "new_user": true,
     "enable": true,
     "last_history": [],
-    "number_of_history": 0,
-    "history": []
+    "number_of_history": 0
 }
 ```
 **Error Response**
