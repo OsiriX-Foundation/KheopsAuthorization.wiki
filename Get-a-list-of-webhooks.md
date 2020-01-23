@@ -57,7 +57,6 @@ Header `X-Total-Count` contains the total number of webhooks for the album
 **Error Response**
 
 If the user is not found
-
 If the album is not found
 
 * **Status** : `404 Not Found`
