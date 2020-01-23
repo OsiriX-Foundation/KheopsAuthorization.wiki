@@ -144,6 +144,8 @@ The *Authentication Server* will need to implement webhooks in order to accompli
 * [[Delete a webhook|Delete a webhook]] : `DELETE /albums/{album_id}/webhooks/{webhook_id}` <br>
 *Requires an Access Token with admin access to the album.*
 
+ * [[Webhook request|Webhook request]] : `POST {webhook_url}` <br>
+
 ## Working with *Albums*
 
 
