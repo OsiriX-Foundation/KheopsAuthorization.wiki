@@ -130,6 +130,20 @@ A DICOMweb proxy will provide access to a specific user's content using a servic
 
 The *Authentication Server* will need to implement webhooks in order to accomplish tasks such as providing notifications when new series are available for a user. This will be done by implementing an IANSCP that will respond to updates from the DICOM server. The *Authentication Server* will also need to respond to these notifications in order to know to query the DICOM database to update series metadata. Until this is implemented, the *Authorization Server* will poll the DICOMweb server at regular intervals to retrieve study and series metadata.
 
+* [[Create a webhook|Create a webhook]] : `POST /albums/{album_id}/webhooks` <br>
+*Requires an Access Token with admin access to the album.*
+
+* [[Get a list of webhooks|Get a list of webhooks]] : `GET /albums/{album_id}/webhooks` <br>
+
+* [[Get a webhook|Get a webhook]] : `Get /albums/{album_id}/webhooks/{webhook_id}` <br>
+
+* [[Trigger a webhook|Trigger a webhook]] : `POST /albums/{album_id}/webhooks/{webhook_id}/trigger` <br>
+
+* [[Edit a webhook|Edit a webhook]] : `PATCH /albums/{album_id}/webhooks/{webhook_id}` <br>
+
+* [[Delete a webhook|Delete a webhook]] : `DELETE /albums/{album_id}/webhooks/{webhook_id}` <br>
+
+
 ## Working with *Albums*
 
 
