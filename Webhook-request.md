@@ -9,6 +9,7 @@ Request send by KHEOPS when a new series or a new study is add to an album or wh
 * `X-Kheops-Signature` : The HMAC hex digest of the `X-Kheops-Delivery`but will be a digest of the request body in the future. This header will be sent if the webhook is configured with a secret. The HMAC hex digest is generated using the sha1 hash function and the secret as the HMAC key.
 * `X-Kheops-Attempt` : The request number `n/x`. `n` is the actual attempt and `x` is the maximum number of attempts.
 * `X-Kheops-Delivery` : An ID to identify the delivery.
+* `X-Kheops-Event` : The webhook type. Can be : `new_series`, `new_user`
 
 **Request body**
 
@@ -17,7 +18,6 @@ New user
 {
   "host": "https://demo.kheops.online",
   "album_id": "reHZU15WLi",
-  "event_type": "NEW_USER",
   "event_time": "2020-01-24T10:13:13.360389300",
   "source": {
     "email": "user1@domain.com",
@@ -42,8 +42,8 @@ New series
 {
   "host": "https://demo.kheops.online",
   "album_id": "cqir6dUDBC",
-  "event_type": "NEW_SERIES",
   "event_time": "2020-01-24T09:23:06.912",
+  "import_source": "upload",
   "source": {
     "email": "user1@domain.com",
     "last_name": "user",
@@ -52,20 +52,30 @@ New series
     "is_admin": true
   },
   "is_manual_trigger": false,
-  "new_series": [
-    {
-      "modality": "CT",
-      "series_description": "LL",
-      "series_uid": "1.3.6.1.4.1.19291.2.1.2.2413568109772100001",
-      "number_of_series_related_instance": 922
-    }
-  ],
-  "new_study": {
+  "updated_study": {
     "patient_name": "ANEURIX",
+    "patient_ID": "FhM2hk",
     "study_uid": "2.16.840.1.113669.632.20.1211.10000744858",
     "study_date": "20080821",
+    "study_time": "150122.906000",
+    "timezone_offset_from_utc": "-0200",
     "study_description": "Vasculaire^Angio_MI (Adulte)",
-    "patient_ID": "FhM2hk"
+    "study_id": "A10048724269",
+    "accession_number": "1234",
+    "referring_physician_name": "NuvOKz90RcTFE0oW",
+    "patient_birth_date": "19450201",
+    "patient_sex": "F",
+    "series": [
+       {
+         "modality": "CT",
+         "series_description": "LL",
+         "series_uid": "1.3.6.1.4.1.19291.2.1.2.2413568109772100001",
+         "number_of_series_related_instance": 922,
+         "body_part_examined": "chest",
+         "timezone_offset_from_utc": "-0200",
+         "series_number": 12345
+       }
+    ]
   }
 }
 ```
@@ -74,8 +84,8 @@ New study
 {
   "host": "https://demo.kheops.online",
   "album_id": "cqir6dUDBC",
-  "event_type": "NEW_SERIES",
   "event_time": "2020-01-24T09:25:51.746",
+  "import_source": "send",
   "source": {
     "email": "user1@domain.com",
     "last_name": "user",
@@ -84,33 +94,49 @@ New study
     "is_admin": true
   },
   "is_manual_trigger": false,
-  "new_series": [
-    {
-      "modality": "CT",
-      "series_description": "\"LL - Calibrated\"",
-      "series_uid": "1.2.276.0.7238010.5.1.3.0.36848.1378230634.93",
-      "number_of_series_related_instance": 1
-    },
-    {
-      "modality": "CT",
-      "series_description": "\"LL - Calibrated\"",
-      "series_uid": "1.2.276.0.7238010.5.1.3.0.41064.1378234874.1",
-      "number_of_series_related_instance": 1
-    },
-    {
-      "modality": "CT",
-      "series_description": "LL",
-      "series_uid": "1.3.6.1.4.1.19291.2.1.2.2413568109772100001",
-      "number_of_series_related_instance": 922
-    },
-    {...}
-  ],
-  "new_study": {
-    "patient_name": "ANEURIX",
-    "study_uid": "2.16.840.1.113669.632.20.1211.10000744858",
-    "study_date": "20080821",
-    "study_description": "Vasculaire^Angio_MI (Adulte)",
-    "patient_ID": "FhM2hk"
+  "updated_study": {
+     "patient_name": "ANEURIX",
+     "patient_ID": "FhM2hk",
+     "study_uid": "2.16.840.1.113669.632.20.1211.10000744858",
+     "study_date": "20080821",
+     "study_time": "150122.906000",
+     "timezone_offset_from_utc": "-0200",
+     "study_description": "Vasculaire^Angio_MI (Adulte)",
+     "study_id": "A10048724269",
+     "accession_number": "1234",
+     "referring_physician_name": "NuvOKz90RcTFE0oW",
+     "patient_birth_date": "19450201",
+     "patient_sex": "F",
+     "series": [
+       {
+          "modality": "CT",
+          "series_description": "\"LL - Calibrated\"",
+          "series_uid": "1.2.276.0.7238010.5.1.3.0.36848.1378230634.93",
+          "number_of_series_related_instance": 1,
+          "body_part_examined": "chest",
+          "timezone_offset_from_utc": "-0200",
+          "series_number": 2734568347
+        },
+        {
+          "modality": "CT",
+          "series_description": "\"LL - Calibrated\"",
+          "series_uid": "1.2.276.0.7238010.5.1.3.0.41064.1378234874.1",
+          "number_of_series_related_instance": 1,
+          "body_part_examined": "chest",
+          "timezone_offset_from_utc": "-0200",
+          "series_number": 90789
+        },
+        {
+          "modality": "CT",
+          "series_description": "LL",
+          "series_uid": "1.3.6.1.4.1.19291.2.1.2.2413568109772100001",
+          "number_of_series_related_instance": 922,
+          "body_part_exaamined": "chest",
+          "timezone_offset_from_utc": "-0200",
+          "series_number": 67876876
+        },
+        {...}
+     ],
   }
 }
 ```
