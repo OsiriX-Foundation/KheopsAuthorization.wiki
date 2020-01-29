@@ -57,7 +57,7 @@ When the user activates the Report Provider, the user will be redirected to the 
 `scope`: Scope of the Access Token. For example `'read'` or `'read write`'. Note that if the user activating the Report Provider does not have write access, the scope will not include `write`.  
 `conf_uri`: URL string that points to the configuration of the Report Provider on the Kheops instance.  
 `client_id`: The client ID of the Report Provider on the Kheops instance.  
-`return_uri`: URL to which to send the user when returning the user's user agent to Kheops.  
+`return_uri`: URL to which to send the user when returning the user's user agent to Kheops. The Report Provider MUST verify the value of the RPs MUST verify the value of the target_link_uri to prevent being used as an open redirector to external sites to prevent it being used as an open redirector.  
 `studyUID`: The Study Instance UID of the study for which a report is to be generated. Will appear once for each study selected if `study_multiplicity` is `'multiple'`, or not at all if `study_multiplicity` is `'all'`.
 
 To prevent token substitution attacks, the Report Provider should use the `introspection_endpoint` to validate that the `redirect_uri` associated with the Access Token matches the called URL.
@@ -82,7 +82,7 @@ When the user activates the Report Provider, the user will be redirected to the 
 `code`: The Authorization Code.  
 `conf_uri`: URL string that points to the configuration of the Report Provider on the Kheops instance.  
 `client_id`: The client ID of the Report Provider on the Kheops instance.  
-`return_uri`: URL to which to send the user when returning the user's user agent to Kheops.  
+`return_uri`: URL to which to send the user when returning the user's user agent to Kheops. The Report Provider MUST verify the value of the RPs MUST verify the value of the target_link_uri to prevent being used as an open redirector to external sites to prevent it being used as an open redirector.  
 `studyUID`: The Study Instance UID of the study for which a report is to be generated. Will appear once for each study selected if `study_multiplicity` is `'multiple'`, or not at all if `study_multiplicity` is `'all'`.
 
 ### Example
