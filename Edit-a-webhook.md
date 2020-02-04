@@ -28,8 +28,7 @@ Used to edit a webhook to an album. The user must be an admin.
     "url": "https://webhook.site/123456",
     "name": "the name of the webhook",
     "use_secret": false,
-    "new_series": true,
-    "new_user": true,
+    "events": ["new_series","new_user"],
     "enable": true,
     "last_history": [
         "pass",
