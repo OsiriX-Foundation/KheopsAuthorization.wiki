@@ -30,8 +30,8 @@ Used to create a new webhook to an album. The user must be an admin.
     "use_secret": false,
     "events": ["new_series","new_user"],
     "enabled": true,
-    "last_history": [],
-    "number_of_history": 0
+    "last_triggers": [],
+    "number_of_triggers": 0
 }
 ```
 **Error Response**
