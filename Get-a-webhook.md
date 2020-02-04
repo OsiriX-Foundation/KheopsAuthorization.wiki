@@ -27,15 +27,14 @@ Used to get a webhook for an album.
     "url": "https://webhook.site/123456",
     "name": "a name",
     "use_secret": false,
-    "new_series": true,
-    "new_user": true,
-    "enable": true,
+    "events": ["new_series","new_user"],
+    "enabled": true,
     "last_history": [
-        "Pass",
-        "Pass",
-        "Fail",
-        "Pass",
-        "Fail"
+        "pass",
+        "pass",
+        "fail",
+        "pass",
+        "fail"
     ],
     "number_of_history": 11,
     "history": [
