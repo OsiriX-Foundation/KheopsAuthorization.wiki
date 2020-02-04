@@ -45,7 +45,7 @@ Header `X-Total-Count` contains the total number of webhooks for the album
         "name": "another name",
         "use_secret": true,
         "events": ["new_series"],
-        "enable": true,
+        "enabled": true,
         "last_history": [],
         "number_of_history": 0
     },
