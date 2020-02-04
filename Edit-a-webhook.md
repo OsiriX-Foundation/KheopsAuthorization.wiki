@@ -16,8 +16,7 @@ Used to edit a webhook to an album. The user must be an admin.
 * `url={url}` (Optional)
 * `name={name}` (Optional)
 * `secret={secret}` (Optional)
-* `new_series={true/false}` (Optional)
-* `new_user={true/false}` (Optional)
+* `events=[array of events]` possible events : new_series, new_user
 * `enable={true/false}` (Optional)
 
 **Success Response**
@@ -33,11 +32,11 @@ Used to edit a webhook to an album. The user must be an admin.
     "new_user": true,
     "enable": true,
     "last_history": [
-        "Pass",
-        "Pass",
-        "Pass",
-        "Fail",
-        "Pass"
+        "pass",
+        "pass",
+        "pass",
+        "fail",
+        "pass"
     ],
     "number_of_history": 13
 }
