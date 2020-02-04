@@ -37,20 +37,40 @@ Used to get a webhook for an album.
         "fail"
     ],
     "number_of_triggers": 11,
-    "history": [
+    "triggers": [
         {
             "id": "tHjsRP7tCHl2L8TilXe08pmEJYikj0",
-            "attempt": 5,
-            "status": 404,
             "is_manual_trigger": false,
-            "type": "NEW_USER"
+            "type": "new_user",
+            "attempts": [
+                {
+                    "status": 404,
+                    "time": "2020-02-04T15:15:07.737893",
+                    "attempt": 1
+                },
+                {
+                    "status": 404,
+                    "time": "2020-02-04T15:15:12.889536",
+                    "attempt": 2
+                },
+                {
+                    "status": 404,
+                    "time": "2020-02-04T15:15:18.030232",
+                    "attempt": 3
+                }
+            ]
         },
         {
             "id": "GOj8EwCfKRtNb8NxkMbCwYBH5aZY58",
-            "attempt": 1,
-            "status": 200,
             "is_manual_trigger": false,
-            "type": "NEW_SERIES"
+            "type": "new_series",
+            "attempts": [
+                {
+                    "status": 204,
+                    "time": "2020-02-04T15:15:07.737893",
+                    "attempt": 1
+                }
+            ]
         },
         {...}
     ]
