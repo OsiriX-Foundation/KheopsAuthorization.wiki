@@ -29,13 +29,6 @@ Used to get a webhook for an album.
     "use_secret": false,
     "events": ["new_series","new_user"],
     "enabled": true,
-    "last_triggers": [
-        "pass",
-        "pass",
-        "fail",
-        "pass",
-        "fail"
-    ],
     "number_of_triggers": 11,
     "triggers": [
         {
@@ -45,8 +38,8 @@ Used to get a webhook for an album.
             "attempts": [
                 {
                     "status": 404,
-                    "time": "2020-02-04T15:15:07.737893",
-                    "attempt": 1
+                    "time": "2020-02-04T15:15:18.737893",
+                    "attempt": 3
                 },
                 {
                     "status": 404,
@@ -55,8 +48,8 @@ Used to get a webhook for an album.
                 },
                 {
                     "status": 404,
-                    "time": "2020-02-04T15:15:18.030232",
-                    "attempt": 3
+                    "time": "2020-02-04T15:15:07.030232",
+                    "attempt": 1
                 }
             ]
         },
@@ -67,7 +60,7 @@ Used to get a webhook for an album.
             "attempts": [
                 {
                     "status": 204,
-                    "time": "2020-02-04T15:15:07.737893",
+                    "time": "2019-12-30T11:12:13.737893",
                     "attempt": 1
                 }
             ]
