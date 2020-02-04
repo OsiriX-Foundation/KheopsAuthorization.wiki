@@ -29,14 +29,14 @@ Used to get a webhook for an album.
     "use_secret": false,
     "events": ["new_series","new_user"],
     "enabled": true,
-    "last_history": [
+    "last_triggers": [
         "pass",
         "pass",
         "fail",
         "pass",
         "fail"
     ],
-    "number_of_history": 11,
+    "number_of_triggers": 11,
     "history": [
         {
             "id": "tHjsRP7tCHl2L8TilXe08pmEJYikj0",
