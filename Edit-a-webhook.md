@@ -30,14 +30,14 @@ Used to edit a webhook to an album. The user must be an admin.
     "use_secret": false,
     "events": ["new_series","new_user"],
     "enabled": true,
-    "last_history": [
+    "last_triggers": [
         "pass",
         "pass",
         "pass",
         "fail",
         "pass"
     ],
-    "number_of_history": 13
+    "number_of_triggers": 13
 }
 ```
 **Error Response**
