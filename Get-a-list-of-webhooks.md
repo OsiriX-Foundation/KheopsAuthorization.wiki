@@ -30,14 +30,14 @@ Header `X-Total-Count` contains the total number of webhooks for the album
         "use_secret": false,
         "events": ["new_series","new_user"],
         "enabled": true,
-        "last_history": [
+        "last_triggers": [
             "pass",
             "pass",
             "fail",
             "pass",
             "fail"
         ],
-        "number_of_history": 11
+        "number_of_triggers": 11
     },
     {
         "id": "kCMP3HU3GvcLOl8rNCLQ",
@@ -46,8 +46,8 @@ Header `X-Total-Count` contains the total number of webhooks for the album
         "use_secret": true,
         "events": ["new_series"],
         "enabled": true,
-        "last_history": [],
-        "number_of_history": 0
+        "last_triggers": [],
+        "number_of_triggers": 0
     },
     {...}
 ]
