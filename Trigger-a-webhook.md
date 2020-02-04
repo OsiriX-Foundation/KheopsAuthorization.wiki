@@ -20,7 +20,7 @@ Used to trig manualy a webhook. The user must be an admin.
 
 **Success Response**
 
-* **Status** : `204 No Content`
+* **Status** : `202 Accepted`
 
 **Error Response**
 
