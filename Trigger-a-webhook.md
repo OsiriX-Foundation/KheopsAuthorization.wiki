@@ -13,10 +13,12 @@ Used to trig manualy a webhook. The user must be an admin.
 
 **Parameters**
 
-* `SeriesInstanceUID={SeriesInstanceUID}`
-* `StudyInstanceUID={StudyInstanceUID}`
-<br>or
-* `user={user_id/user_mail}`
+* `event={event}`
+  * if event is new_series
+    * `SeriesInstanceUID={SeriesInstanceUID}`
+    * `StudyInstanceUID={StudyInstanceUID}`
+  * if event is new_user 
+    * `user={user_id/user_mail}`
 
 **Success Response**
 
