@@ -52,6 +52,8 @@ Header `X-Total-Count` contains the total number of webhooks for the album
     {...}
 ]
 ```
+`last_triggers` are sorted from most recent to oldest.
+
 **Error Response**
 
 If the user is not found<br>
