@@ -34,7 +34,7 @@ Used to get a webhook for an album.
         {
             "id": "tHjsRP7tCHl2L8TilXe08pmEJYikj0",
             "is_manual_trigger": false,
-            "type": "new_user",
+            "event": "new_user",
             "attempts": [
                 {
                     "status": 404,
@@ -56,7 +56,7 @@ Used to get a webhook for an album.
         {
             "id": "GOj8EwCfKRtNb8NxkMbCwYBH5aZY58",
             "is_manual_trigger": false,
-            "type": "new_series",
+            "event": "new_series",
             "attempts": [
                 {
                     "status": 204,
