@@ -69,6 +69,9 @@ Used to get a webhook for an album.
     ]
 }
 ```
+`triggers` are sorted from most recent to oldest.<br>
+`attempts` are sorted from last attempt to first attempt.
+
 **Error Response**
 
 If the user is not found<br>
