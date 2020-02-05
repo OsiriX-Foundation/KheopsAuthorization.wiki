@@ -15,11 +15,22 @@ Used to edit a webhook to an album. The user must be an admin.
 
 * `url={url}` (Optional)
 * `name={name}` (Optional)
-* `secret={secret}` (Optional)
+* `secret={secret}` (Optional)<br>
+if empty the preview secret will be removed
 * `event={event}` 
   * event : new_series, new_user.<br>
-    `event` can be send multiple times.
+    `event` can be send multiple times.(Optional) 
+* `add_event={event}`
+  * event : new_series, new_user.<br>
+    `event` can be send multiple times.(Optional)
+* `remove_event={event}`
+  * event : new_series, new_user.<br>
+    `event` can be send multiple times.(Optional)
 * `enabled={true/false}` (Optional)
+
+`event` rewrite all the events list.<br>
+`add_event` and `remove_event` update the events list<br>
+Do not use `event` and `add/remove_event` at the same time
 
 **Success Response**
 
