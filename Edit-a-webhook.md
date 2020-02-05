@@ -40,6 +40,7 @@ Used to edit a webhook to an album. The user must be an admin.
     "number_of_triggers": 13
 }
 ```
+`last_triggers` are sorted from most recent to oldest.
 **Error Response**
 
 If the user is not found<br>
