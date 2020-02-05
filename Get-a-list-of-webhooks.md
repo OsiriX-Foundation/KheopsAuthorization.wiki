@@ -52,6 +52,7 @@ Header `X-Total-Count` contains the total number of webhooks for the album
     {...}
 ]
 ```
+`webhooks` are sorted by creation date from most recent to oldest.<br>
 `last_triggers` are sorted from most recent to oldest.
 
 **Error Response**
