@@ -13,9 +13,9 @@ Used to create a new webhook to an album. The user must be an admin.
 
 **Parameters**
 
-* `url={url}`
-* `name={description}`
-* `secret={secret}` (Optional)
+* `url={url}` max 1024 characters
+* `name={description}` min 1, max 255 characters
+* `secret={secret}` (Optional) min 1, max 1024 characters
 * `event={event}` 
   * event : new_series, new_user.<br>
     `event` can be send multiple times.
