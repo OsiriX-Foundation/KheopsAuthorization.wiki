@@ -16,7 +16,8 @@ Used to create a new webhook to an album. The user must be an admin.
 * `url={url}`
 * `name={description}`
 * `secret={secret}` (Optional)
-* `events=[array of events]` possible events : new_series, new_user
+* `events=[array of events]` 
+  * events : new_series, new_user
 * `enabled={true/false}` by default : true (Optional)
 
 **Success Response**
