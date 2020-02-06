@@ -93,8 +93,9 @@ If authorization is an album capability token
     "name": "album name",
     "description": "some description",
     "modalities" : ["CT","MR"],
-    "number_of_studies": 0,
-    "number_of_series": 0
+    "number_of_studies": 3,
+    "number_of_series": 7,
+    "number_of_instances": 67
 }
 ```
 
