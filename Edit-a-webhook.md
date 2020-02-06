@@ -30,6 +30,7 @@ if empty the preview secret will be removed
 
 `event` rewrite all the events list.<br>
 `add_event` and `remove_event` update the events list<br>
+If a event is in `add_event` and `remove_event`. He wille be removed<br>
 Do not use `event` and `add/remove_event` at the same time
 
 **Success Response**
