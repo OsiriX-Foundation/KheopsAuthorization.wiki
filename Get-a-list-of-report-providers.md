@@ -34,6 +34,7 @@ Header `X-Total-Count` contains the total number of report providers
     {...}
 ]
 ```
+`report provider`are sorted by creation date from most recent to oldest.
 
 **Error Response**
 
