@@ -14,6 +14,7 @@ Used to get the list of webhooks for an album.
 
 * `limit={limit}` (Optional)
 * `offset={offset}` (Optional)
+* `url={url}` (Optional) Can be used for search if a webhook with the same url already exist. 
 
 
 **Success Response**
