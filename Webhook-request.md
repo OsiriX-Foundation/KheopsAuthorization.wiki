@@ -153,3 +153,11 @@ If the new series come from a report provider, the following part is added to th
     "client_id": "OOjTXlQdrFwyi1vJfOh1na"
   }
 ```
+
+If the new series come from an album capability token, the following part is added to the json inside the `source` field.
+```json
+    "capability_token": {
+      "id": "x3zYcA6wjn",
+      "title": "the name of the token"
+    }
+```
