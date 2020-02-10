@@ -65,6 +65,7 @@ New series
     "referring_physician_name": "NuvOKz90RcTFE0oW",
     "patient_birth_date": "19450201",
     "patient_sex": "F",
+    "retrieve_url": "https://demo.kheops.online/api/studies/2.16.840.1.113669.632.20.1211.10000744858"
     "series": [
        {
          "modality": "CT",
@@ -107,6 +108,7 @@ New study
      "referring_physician_name": "NuvOKz90RcTFE0oW",
      "patient_birth_date": "19450201",
      "patient_sex": "F",
+     "retrieve_url": "https://demo.kheops.online/api/studies/2.16.840.1.113669.632.20.1211.10000744858"
      "series": [
        {
           "modality": "CT",
@@ -115,7 +117,8 @@ New study
           "number_of_series_related_instance": 1,
           "body_part_examined": "chest",
           "timezone_offset_from_utc": "-0200",
-          "series_number": 2734568347
+          "series_number": 2734568347,
+          "retrieve_url": "https://demo.kheops.online/api/studies/2.16.840.1.113669.632.20.1211.10000744858/series/1.2.276.0.7238010.5.1.3.0.36848.1378230634.93"
         },
         {
           "modality": "CT",
