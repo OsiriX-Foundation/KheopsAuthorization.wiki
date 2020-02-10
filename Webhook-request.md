@@ -131,7 +131,7 @@ New study
           "series_description": "LL",
           "series_uid": "1.3.6.1.4.1.19291.2.1.2.2413568109772100001",
           "number_of_series_related_instance": 922,
-          "body_part_exaamined": "chest",
+          "body_part_examined": "chest",
           "timezone_offset_from_utc": "-0200",
           "series_number": 67876876
         },
