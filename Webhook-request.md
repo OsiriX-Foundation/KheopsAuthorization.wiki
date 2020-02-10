@@ -141,7 +141,7 @@ New study
 }
 ```
 
-If the new series come from a report provider, the following part is added to the json
+If the new series come from a report provider, the following part is added to the json inside the `source` field.
 ```json
   "report_provider": {
     "name": "report provider name",
