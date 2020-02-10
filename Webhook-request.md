@@ -74,7 +74,8 @@ New series
          "number_of_series_related_instance": 922,
          "body_part_examined": "chest",
          "timezone_offset_from_utc": "-0200",
-         "series_number": 12345
+         "series_number": 12345,
+         "retrieve_url": "https://demo.kheops.online/api/studies/2.16.840.1.113669.632.20.1211.10000744858/series/1.3.6.1.4.1.19291.2.1.2.2413568109772100001"
        }
     ]
   }
