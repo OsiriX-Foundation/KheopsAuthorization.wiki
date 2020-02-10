@@ -1,4 +1,4 @@
-Request send by KHEOPS when a new series or a new study is add to an album or when a new user is add to the album.
+The request send by KHEOPS when a new series or a new study is added to an album or when a new user is added to the album.
 
 ***URL*** : `webhook url`
 
@@ -7,7 +7,7 @@ Request send by KHEOPS when a new series or a new study is add to an album or wh
 **Header**
 
 * `X-Kheops-Signature` : The HMAC hex digest of the request body. This header will be sent if the webhook is configured with a secret. The HMAC hex digest is generated using the sha2 hash function and the secret as the HMAC key.
-* `X-Kheops-Attempt` : The request number `n/x`. `n` is the actual attempt and `x` is the maximum number of attempts.
+* `X-Kheops-Attempt` : The request number `n/x`. `n` is the number of the attempt and `x` is the maximum number of attempts the will be made.
 * `X-Kheops-Delivery` : An ID to identify the delivery.
 * `X-Kheops-Event` : The webhook type. Can be : `new_series`, `new_user`
 
@@ -147,7 +147,7 @@ New study
 }
 ```
 
-If the new series come from a report provider, the following part is added to the json inside the `source` field.
+If the new series comes from a report provider, the following json parameter is added to the `source` parameter.
 ```json
   "report_provider": {
     "name": "report provider name",
@@ -155,7 +155,7 @@ If the new series come from a report provider, the following part is added to th
   }
 ```
 
-If the new series come from an album capability token, the following part is added to the json inside the `source` field.
+If the new series come from an album capability token, the following json parameter is added to the `source` parameter.
 ```json
     "capability_token": {
       "id": "x3zYcA6wjn",
