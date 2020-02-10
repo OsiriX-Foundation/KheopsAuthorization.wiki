@@ -7,7 +7,7 @@ The request send by KHEOPS when a new series or a new study is added to an album
 **Header**
 
 * `X-Kheops-Signature` : The HMAC hex digest of the request body. This header will be sent if the webhook is configured with a secret. The HMAC hex digest is generated using the sha2 hash function and the secret as the HMAC key.
-* `X-Kheops-Attempt` : The request number `n/x`. `n` is the number of the attempt and `x` is the maximum number of attempts the will be made.
+* `X-Kheops-Attempt` : The request number `n/x`. `n` is the number of the attempt and `x` is the maximum number of attempts that will be made.
 * `X-Kheops-Delivery` : An ID to identify the delivery.
 * `X-Kheops-Event` : The webhook type. Can be : `new_series`, `new_user`
 
