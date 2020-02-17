@@ -13,7 +13,7 @@ Used to create an new album. When a user create a new album, he is automatically
 
 **Parameters**
 
-* `name={name}` (Optional)
+* `name={name}`
 * `description={description}` (Optional)
 * `addUser={true/false}` by default : false (Optional)
 * `downloadSeries={true/false}` by default : true (Optional)
