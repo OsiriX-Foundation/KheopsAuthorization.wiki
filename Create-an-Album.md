@@ -14,7 +14,7 @@ Used to create an new album. When a user create a new album, he is automatically
 **Parameters**
 
 * `name={name}` max 255 characters
-* `description={description}` by default empty string (Optional) max 2048 characters
+* `description={description}` by default : empty string (Optional) max 2048 characters
 * `addUser={true/false}` by default : false (Optional)
 * `downloadSeries={true/false}` by default : true (Optional)
 * `sendSeries={true/false}` by default : true (Optional)
