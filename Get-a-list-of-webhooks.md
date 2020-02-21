@@ -32,11 +32,26 @@ Header `X-Total-Count` contains the total number of webhooks for the album
         "events": ["new_series","new_user"],
         "enabled": true,
         "last_triggers": [
-            "pass",
-            "pass",
-            "fail",
-            "pass",
-            "fail"
+            {
+                "id": "peasMs9OIgbBnIA1na4ANnDj2b4ebl",
+                "status": "pass"
+            },
+            {
+                "id": "j3gbeiu78gI78GI87G2WIU278FGbbm",
+                "status": "fail"
+            },
+            {
+                "id": "bmnbmBU78gHizFGgvfi78fvUJzfFZu",
+                "status": "pass"
+            },
+            {
+                "id": "jhUIGHiugBIUgvZI8t7g87FVUzfv78",
+                "status": "fail"
+            },
+            {
+                "id": "iugiGi7g7zIGVujzfgG8f67JIup0uj9",
+                "status": "fail"
+            }
         ],
         "number_of_triggers": 11
     },
@@ -47,7 +62,6 @@ Header `X-Total-Count` contains the total number of webhooks for the album
         "use_secret": true,
         "events": ["new_series"],
         "enabled": true,
-        "last_triggers": [],
         "number_of_triggers": 0
     },
     {...}
