@@ -41,7 +41,7 @@
      * [[Remove a study|Remove a study]]
      * [[Remove a series|Remove a series]]
      * [[Add a User|Add a User]]
-     * [[Remove an User|Remove an User]]
+     * [[Remove a User|Remove a User]]
      * [[Get the list of Users|Get the list of Users]]
      * [[Upgrade an user to Admin|Upgrade an user to Admin]]
      * [[Downgrade an admin to User|Downgrade an admin to User]]
