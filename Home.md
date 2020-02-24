@@ -178,7 +178,7 @@ Albums are groups of series.
 
 * Retrieve studies using the study list resource. [here](https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#study-list)
 
-* [[Add an user|Add an User]] : `PUT /albums/{album_id}/users/{user}` <br>
+* [[Add a user|Add a User]] : `PUT /albums/{album_id}/users/{user}` <br>
 *Requires an Access Token with admin access to the album or with "addUser" permission.*
 
 * [[Remove an user|Remove an User]] : `DELETE /albums/{album_id}/users/{user}` <br>
