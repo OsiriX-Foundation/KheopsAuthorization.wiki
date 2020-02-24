@@ -181,7 +181,7 @@ Albums are groups of series.
 * [[Add a user|Add a User]] : `PUT /albums/{album_id}/users/{user}` <br>
 *Requires an Access Token with admin access to the album or with "addUser" permission.*
 
-* [[Remove an user|Remove an User]] : `DELETE /albums/{album_id}/users/{user}` <br>
+* [[Remove a user|Remove a User]] : `DELETE /albums/{album_id}/users/{user}` <br>
 *Requires an Access Token with admin access to the album, or an Access Token with the **user** as the sub claim.*
 
 * [[Get the list of users|Get the list of Users]] : `GET /albums/{album_id}/users` <br>
