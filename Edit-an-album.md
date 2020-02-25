@@ -51,6 +51,10 @@ Used to edit an album (only for an admin).
 ```
 **Error Response**
 
+If the calling user is not an admin.
+
+* **Status** : `403 Forbidden`
+
 If the user is not found.<br>
 If the album id does not exist.<br>
 If the user is not a member of the album.
