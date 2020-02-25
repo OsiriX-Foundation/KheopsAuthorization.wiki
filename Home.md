@@ -187,7 +187,7 @@ Albums are groups of series.
 * [[Get the list of users|Get the list of Users]] : `GET /albums/{album_id}/users` <br>
 *Requires an Access Token with access to the album.*
 
-* [[Upgrade an user to admin|Upgrade an user to Admin]] : `PUT /albums/{album_id}/users/{user}/admin` <br>
+* [[Add and upgrade an user to Admin|Add and upgrade an user to Admin]] : `PUT /albums/{album_id}/users/{user}/admin` <br>
 *Requires an Access Token with admin access to the album.*
 
 * [[Downgrade an admin to User|Downgrade an admin to User]] : `DELETE /albums/{album_id}/users/{user}/admin` <br>
