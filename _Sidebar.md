@@ -43,7 +43,7 @@
      * [[Add a User|Add a User]]
      * [[Remove a User|Remove a User]]
      * [[Get the list of Users|Get the list of Users]]
-     * [[Upgrade an user to Admin|Upgrade an user to Admin]]
+     * [[Add and upgrade an user to Admin|Add and upgrade an user to Admin]]
      * [[Downgrade an admin to User|Downgrade an admin to User]]
      * [[Add an album to favorites|Add an album to favorites]]
      * [[Remove an album from favorites|Remove an album from favorites]]
