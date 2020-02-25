@@ -37,10 +37,6 @@ Header `X-Total-Count` contains the total number of users
 
 **Error Response**
 
-If the user is not a member of the album.
-
-* **Status** : `403 Forbidden`
-
 If the user is not found.<br>
 If the album id does not exist.<br>
 If the user is not a member of the album.
