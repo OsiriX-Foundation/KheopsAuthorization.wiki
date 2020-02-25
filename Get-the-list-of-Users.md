@@ -37,7 +37,7 @@ Header `X-Total-Count` contains the total number of users
 
 **Error Response**
 
-If the calling user is not an admin or if he have not "addUser" permission.
+If the user is not a member of the album.
 
 * **Status** : `403 Forbidden`
 
