@@ -22,10 +22,10 @@ if empty the preview secret will be removed
     `event` can be send multiple times.(Optional) 
 * `add_event={event}`
   * event : new_series, new_user.<br>
-    `event` can be send multiple times.(Optional)
+    `add_event` can be send multiple times.(Optional)
 * `remove_event={event}`
   * event : new_series, new_user.<br>
-    `event` can be send multiple times.(Optional)
+    `remove_event` can be send multiple times.(Optional)
 * `enabled={true/false}` (Optional)
 
 `event` rewrite all the events list.<br>
