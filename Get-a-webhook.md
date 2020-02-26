@@ -40,7 +40,7 @@ Used to get a webhook for an album.
                 "last_name": "user",
                 "first_name": "two",
                 "sub": "baa88921-db53-4a59-80d3-7853da25e7f0"
-            }
+            },
             "attempts": [
                 {
                     "status": 204,
@@ -68,6 +68,13 @@ Used to get a webhook for an album.
             "id": "GOj8EwCfKRtNb8NxkMbCwYBH5aZY58",
             "is_manual_trigger": false,
             "event": "new_series",
+            "study" : {
+                "study_uid" : "1.2.276.0.7238010.5.1.3.0.36848.1378230634.93",
+                "series" : [
+                    {"series_uid" : "1.2.276.0.7238010.5.1.3.0.36848.1378230634.9999"},
+                    {"series_uid" : "1.2.276.0.7238010.5.1.3.0.36848.1378230634.8888"},
+                    {"series_uid" : "1.2.276.0.7238010.5.1.3.0.36848.1378230634.7777"}
+                ],
             "attempts": [
                 {
                     "status": 204,
