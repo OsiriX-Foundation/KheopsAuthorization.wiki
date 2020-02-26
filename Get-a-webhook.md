@@ -35,7 +35,18 @@ Used to get a webhook for an album.
             "id": "tHjsRP7tCHl2L8TilXe08pmEJYikj0",
             "is_manual_trigger": false,
             "event": "new_user",
+            "user": {
+                "email": "user2@domain.com",
+                "last_name": "user",
+                "first_name": "two",
+                "sub": "baa88921-db53-4a59-80d3-7853da25e7f0"
+            }
             "attempts": [
+                {
+                    "status": 204,
+                    "time": "2020-02-04T15:15:22.826354",
+                    "attempt": 4
+                },
                 {
                     "status": 404,
                     "time": "2020-02-04T15:15:18.737893",
