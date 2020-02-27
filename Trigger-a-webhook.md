@@ -15,8 +15,9 @@ Used to trig manualy a webhook. The user must be an admin.
 
 * `event={event}`
   * if event is new_series
-    * `SeriesInstanceUID={SeriesInstanceUID}`
     * `StudyInstanceUID={StudyInstanceUID}`
+    * `SeriesInstanceUID={SeriesInstanceUID}`
+        * `SeriesInstanceUID` can be send multiple times.(Optional) 
   * if event is new_user 
     * `user={user_id/user_mail}`
 
