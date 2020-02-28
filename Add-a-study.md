@@ -13,8 +13,10 @@ The user must an admin or an user with "addSeries" permission.
 
 **URL Parameters**
 
-* `album={from_album_id}` (Optional)
-* `inbox=true` (Optional)
+* `album={from_album_id}`
+
+or 
+* `inbox=true` 
 
 Use **only one** of these two parameters for specify the source of the study.
 
