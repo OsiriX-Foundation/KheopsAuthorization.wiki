@@ -158,7 +158,7 @@ by a user :
     } 
 }
 ```
-with a capability token
+with a capability token (the user in the field `source` is the user who created the capability token, not the user who made the mutation)
 ```json
 {
     "event_type": "Mutation",
@@ -205,7 +205,7 @@ by a user :
     } 
 }
 ```
-with a capability token :
+with a capability token (the user in the field `source` is the user who created the capability token, not the user who made the mutation) :
 ```json
 {
     "event_type": "Mutation",
