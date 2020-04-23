@@ -232,6 +232,33 @@ with a capability token :
     } 
 }
 ```
+import series with a report provider
+```json
+{
+    "event_type": "Mutation",
+    "source": {
+        "email": "user1@domaine.com",
+        "name": "user1 name",
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+        "can_access": true,
+        "report_provider": {
+            "name": "name",
+            "is_removed": false,
+            "id": "dhiuGD29Hhbniu"
+        }
+    },
+    "post_date": "2018-09-20T06:58:28",
+    "mutation_type": "NEW_SERIES",
+    "study": {
+       "UID": "2.16.840.1.113669.632.20.1211.10000314223",
+       "description": "PET^PETCT_WB_apc (Adult)"
+    },
+    "series": {
+       "UID": "3.14.840.5.751489.471.55.1218.14752314753",
+       "description": "report description"
+    } 
+}
+```
 ADD_USER, ADD_ADMIN, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN :
 ```json
 {
@@ -337,60 +364,6 @@ If the report provider has been removed :
         "is_removed": true,
         "id": "dhiuGD29Hhbniu"
     }
-}
-```
-NEW_REPORT:
-```json
-{
-    "event_type": "Mutation",
-    "source": {
-        "email": "user1@domaine.com",
-        "name": "user1 name",
-        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
-        "can_access": true,
-        "report_provider": {
-            "name": "name",
-            "is_removed": false,
-            "id": "dhiuGD29Hhbniu"
-        }
-    },
-    "post_date": "2018-09-20T06:58:28",
-    "mutation_type": "NEW_REPORT",
-    "study": {
-       "UID": "2.16.840.1.113669.632.20.1211.10000314223",
-       "description": "PET^PETCT_WB_apc (Adult)"
-    },
-    "series": {
-       "UID": "3.14.840.5.751489.471.55.1218.14752314753",
-       "description": "report description"
-    } 
-}
-```
-If the report provider has been removed :
-```json
-{
-    "event_type": "Mutation",
-    "source": {
-        "email": "user1@domaine.com",
-        "name": "user1 name",
-        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
-        "can_access": true,
-        "report_provider": {
-            "name": "name",
-            "is_removed": true,
-            "id": "dhiuGD29Hhbniu"
-        }
-    },
-    "post_date": "2018-09-20T06:58:28",
-    "mutation_type": "NEW_REPORT",
-    "study": {
-       "UID": "2.16.840.1.113669.632.20.1211.10000314223",
-       "description": "PET^PETCT_WB_apc (Adult)"
-    },
-    "series": {
-       "UID": "3.14.840.5.751489.471.55.1218.14752314753",
-       "description": "report description"
-    } 
 }
 ```
 
