@@ -28,15 +28,30 @@ Comments are sorted by descending date.
 [
     {
         "event_type": "Comment",
-        "origin_name": "user1@domain.com",
+         "source": {
+            "email": "user1@domaine.com",
+            "name": "user1 name",
+            "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+            "can_access": true
+        },
         "comment": "second comment",
         "post_date": "2018-09-23T06:59:01",
         "is_private": true,
-        "target_name": "user2@domain.com"
+        "target": {
+            "email": "user2@domaine.com",
+            "name": "user2 name",
+            "sub": "d4f3b303bd4e-4b98-dac4-9341-c2fd0b66",
+            "can_access": true
+        }
     },
     {
         "event_type": "Comment",
-        "origin_name": "user1@domain.com",
+         "source": {
+            "email": "user1@domaine.com",
+            "name": "user1 name",
+            "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+            "can_access": true
+        },
         "comment": "first comment",
         "post_date": "2018-09-21T06:59:02",
         "is_private": false
@@ -50,7 +65,12 @@ Public comment :
 ```json
 {
     "event_type": "Comment",
-    "origin_name": "user1@domain.com",
+    "source": {
+        "email": "user1@domaine.com",
+        "name": "user1 name",
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+        "can_access": true
+    },
     "comment": "first comment",
     "post_date": "2018-09-21T06:59:02",
     "is_private": false
@@ -60,11 +80,21 @@ Private comment :
 ```json
 {
     "event_type": "Comment",
-    "origin_name": "user1@domain.com",
+    "source": {
+        "email": "user1@domaine.com",
+        "name": "user1 name",
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+        "can_access": true
+    },
     "comment": "second comment",
     "post_date": "2018-09-23T06:59:01",
     "is_private": true,
-    "target_name": "user2@domain.com"
+    "target": {
+        "email": "user1@domaine.com",
+        "name": "user1 name",
+        "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+        "can_access": true
+    }
 }
 ```
 
