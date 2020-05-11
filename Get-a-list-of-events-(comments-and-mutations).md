@@ -154,7 +154,19 @@ by a user :
     "mutation_type": "IMPORT_STUDY",
     "study": {
        "UID": "2.16.840.1.113669.632.20.1211.10000314223",
-       "description": "PET^PETCT_WB_apc (Adult)"
+       "description": "PET^PETCT_WB_apc (Adult)",
+       "series": [
+          {
+             "UID": "1.3.12.2.1107.5.1.4.48545.30000006091906505451500001282",
+             "description": "PET WB1",
+             "is_present_in_album": true
+          },
+          {
+             "UID": "1.3.12.2.1107.5.1.4.48545.30000006091906505451500001283",
+             "description": "PET WB2",
+             "is_present_in_album": true
+          }
+       ]
     } 
 }
 ```
@@ -177,7 +189,19 @@ with a capability token (the user in the field `source` is the user who created 
     "mutation_type": "IMPORT_STUDY",
     "study": {
        "UID": "2.16.840.1.113669.632.20.1211.10000314223",
-       "description": "PET^PETCT_WB_apc (Adult)"
+       "description": "PET^PETCT_WB_apc (Adult)",
+       "series": [
+          {
+             "UID": "1.3.12.2.1107.5.1.4.48545.30000006091906505451500001282",
+             "description": "PET WB1",
+             "is_present_in_album": true
+          },
+          {
+             "UID": "1.3.12.2.1107.5.1.4.48545.30000006091906505451500001283",
+             "description": "PET WB2",
+             "is_present_in_album": true
+          }
+       ]
     } 
 }
 ```
@@ -197,12 +221,15 @@ by a user :
     "mutation_type": "IMPORT_SERIES",
     "study": {
        "UID": "2.16.840.1.113669.632.20.1211.10000314223",
-       "description": "PET^PETCT_WB_apc (Adult)"
-    },
-    "series": {
-       "UID": "3.14.840.5.751489.471.55.1218.14752314753",
-       "description": "CT WB_Native_2mm"
-    } 
+       "description": "PET^PETCT_WB_apc (Adult)",
+       "series": [
+          {
+             "UID": "1.3.12.2.1107.5.1.4.48545.30000006091906505451500001282",
+             "description": "PET WB1",
+             "is_present_in_album": true
+          }
+       ]
+    }
 }
 ```
 with a capability token (the user in the field `source` is the user who created the capability token, not the user who made the mutation) :
@@ -224,12 +251,15 @@ with a capability token (the user in the field `source` is the user who created 
     "mutation_type": "IMPORT_SERIES",
     "study": {
        "UID": "2.16.840.1.113669.632.20.1211.10000314223",
-       "description": "PET^PETCT_WB_apc (Adult)"
-    },
-    "series": {
-       "UID": "3.14.840.5.751489.471.55.1218.14752314753",
-       "description": "CT WB_Native_2mm"
-    } 
+       "description": "PET^PETCT_WB_apc (Adult)",
+       "series": [
+          {
+             "UID": "1.3.12.2.1107.5.1.4.48545.30000006091906505451500001282",
+             "description": "PET WB1",
+             "is_present_in_album": true
+          }
+       ]
+    }
 }
 ```
 import series with a report provider
@@ -251,12 +281,15 @@ import series with a report provider
     "mutation_type": "NEW_SERIES",
     "study": {
        "UID": "2.16.840.1.113669.632.20.1211.10000314223",
-       "description": "PET^PETCT_WB_apc (Adult)"
-    },
-    "series": {
-       "UID": "3.14.840.5.751489.471.55.1218.14752314753",
-       "description": "report description"
-    } 
+       "description": "PET^PETCT_WB_apc (Adult)",
+       "series": [
+          {
+             "UID": "1.3.12.2.1107.5.1.4.48545.30000006091906505451500001282",
+             "description": "PET WB1",
+             "is_present_in_album": true
+          }
+       ]
+    }
 }
 ```
 ADD_USER, ADD_ADMIN, REMOVE_USER, PROMOTE_ADMIN, DEMOTE_ADMIN :
