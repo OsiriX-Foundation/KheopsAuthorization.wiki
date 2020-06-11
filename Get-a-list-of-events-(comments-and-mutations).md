@@ -24,7 +24,6 @@ The user must be a member of the album.
   * filter by date
   * filter by seriesUID
   * filter by studyUID
-  * filter by webhook
   * filter by capability token
   * filter by user
 
