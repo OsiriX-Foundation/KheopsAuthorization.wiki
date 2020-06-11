@@ -51,7 +51,7 @@ if using `reference` and `studyInstanceUID`
 ```json
 {
     "email": "user@domain.com",
-    "name": "user name"
+    "name": "user name",
     "sub": "3685d976-f1d6-443c-95d4-95ee4b749878",
     "study_access": false
 }
