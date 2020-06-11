@@ -19,6 +19,14 @@ The user must be a member of the album.
   * "mutations" return all events about the album like : AddUser, AddAdmin, RemoveUser, PromoteAdmin, DemoteAdmin, CreateAlbum, LeaveAlbum, ImportStudy, ImportSeries, RemoveStudy, RemoveSeries, EditAlbum, CreateReportProvider, EditReportProvider, DeleteReportProvider, NewReport
 * `limit={limit}` (Optional)
 * `offset={offset}` (Optional)
+* Mutations filter (comming soon)
+  * filter by mutation type of family
+  * filter by date
+  * filter by seriesUID
+  * filter by studyUID
+  * filter by webhook
+  * filter by capability token
+  * filter by user
 
 **Success Response**
 
