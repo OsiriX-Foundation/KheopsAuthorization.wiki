@@ -1,8 +1,10 @@
 # Authentication Server API Documentation
 
-Documentation of the Authentication Server REST API to be used as functional specification.
+Documentation of the KHEOPS REST API. Most of this API is implemented within the *Authorization Server*
 
-The authentication server APIs are based on the following RFCs.
+The following API's are available to clients at the `/api` root
+
+The APIs are based on the following speifications.
 
 **Relevant RFCs**
 
@@ -26,34 +28,32 @@ Other
 * [RFC 7520: Examples of Protecting Content Using JSON Object Signing and Encryption (JOSE)](https://dx.doi.org/10.17487/rfc7520)
 * [RFC 7515: JSON Web Signature (JWS)](https://dx.doi.org/10.17487/rfc7515)
 
-
 **Relevant DICOMweb Specifications**
 
 * [DICOMweb](http://dicom.nema.org/medical/dicom/current/output/html/part18.html)
-* [WADO-RS Request/Response](http://dicom.nema.org/medical/dicom/current/output/html/part18.html#sect_6.5)
-* [STOW-RS Request/Response](http://dicom.nema.org/medical/dicom/current/output/html/part18.html#sect_6.6)
-* [QIDO-RS Request/Response](http://dicom.nema.org/medical/dicom/current/output/html/part18.html#sect_6.7)
 * [Registry of DICOM Data Elements](http://dicom.nema.org/medical/dicom/current/output/html/part06.html#chapter_6)
 
-## Authentication API
 
-User authentication is out of the scope of the *Authorization Server*. The *Authentication Server* will assume that the client has already been authenticated and is in possession of a SAML assertion or a JWT token provided by an authentication service.
 
-Based on this assertion, or an *Authorization Server* provided *Capability Token*, the user can use this API to obtain *Access Tokens* that can then be used to access secured resources on this server and on the DICOMweb server.
+## OpenID Connect / OAuth2
+
+KHEOPS behaves as an OpenID Connect (OIDC) Relying Party (RP) and delegates user authentication to an OpenID Connect Provider (OP).
+
+In the context of the [[Report Providers API|Report Providers API]] KHEOPS behaves as an OP and issues tokens to *Report Providers* using OIDC APIs.
+
+Kheops front-ends can use the OAuth2 `/token` endpoint to issue `viewer` tokens, which are Access Tokens that serve to encrypt, encapsulate, and reduce the priviledges of another Access Token. These tokens are meant to be transmitted to third-party viewer applications, for example, to provide tokens that can be used only to access a specific study within a specific album.
 
 * [[Request an Access Token|Request an Access Token]] : `POST /token`
 
 ## Study List
 
-Since the DICOMWeb server doesnot keep a stateful representation of which users have access to which studies/series, it is the responsibility of the *Authorization Server* to provide both query, and study-level metadata resources.
-
-APIs used to request a list of studies are based on QIDO-RS. Only subset of the QIDO specification is implemented.
+KHEOPS implements the DICOMweb API. It is possible to pass additional query parameters to the following DICOMweb resources to specify whether it is a specific album or the inbox that should be queried.
 
 * [[Get a list of studies|Study List]] : `GET /studies` <br>
 *Requires an Access Token with the user as the sub claim.*
 
     Without specific non-QIDO parameters, this resource will return all studies the user has access to, including the user's *Inbox*, and all studies within *Albums* the user has access to.
-    
+
 Study-level metadata WADO-RS queries follow the WADO-RS specification.
 
 * [[Get metadata for a study|Study Metadata]] : `GET /studies/{studyInstanceUID}/metadata` <br>
