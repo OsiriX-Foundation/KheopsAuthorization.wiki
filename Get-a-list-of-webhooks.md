@@ -60,7 +60,7 @@ Header `X-Total-Count` contains the total number of webhooks for the album
         "url": "https://webhook.site/abcdef",
         "name": "another name",
         "use_secret": true,
-        "events": ["new_series"],
+        "events": ["new_series", "remove_series"],
         "enabled": true,
         "number_of_triggers": 0
     },
