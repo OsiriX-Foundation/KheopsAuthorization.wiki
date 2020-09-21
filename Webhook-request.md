@@ -9,7 +9,7 @@ The request send by KHEOPS when a new series or a new study is added to an album
 * `X-Kheops-Signature` : The HMAC hex digest of the request body. This header will be sent if the webhook is configured with a secret. The HMAC hex digest is generated using the sha2 hash function and the secret as the HMAC key.
 * `X-Kheops-Attempt` : The request number `n/x`. `n` is the number of the attempt and `x` is the maximum number of attempts that will be made.
 * `X-Kheops-Delivery` : An ID to identify the delivery.
-* `X-Kheops-Event` : The webhook type. Can be : `new_series`, `new_user`, `remove_series`
+* `X-Kheops-Event` : The webhook type. Can be : `new_series`, `new_user`, `remove_series`, `delete_album`
 
 **Request body**
 
@@ -274,4 +274,22 @@ If the series is removed by an album capability token, the following json parame
       "id": "x3zYcA6wjn",
       "title": "the name of the token"
     }
+```
+
+Delete album
+```json
+{
+  "host": "https://demo.kheops.online",
+  "album_id": "cqir6dUDBC",
+  "event_time": "2020-01-24T09:25:51.746",
+  "source": {
+    "email": "user1@domain.com",
+    "last_name": "user",
+    "first_name": "one",
+    "sub": "c2fd0b66-dac4-4b98-9341-d4f3b303bd4e",
+    "is_admin": true
+  },
+  "is_manual_trigger": false
+  }
+}
 ```
