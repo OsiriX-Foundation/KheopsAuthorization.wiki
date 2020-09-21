@@ -21,7 +21,7 @@ min 1, max 255 characters
 * `secret={secret}` (Optional) <br>
 min 1, max 1024 characters
 * `event={event}` 
-  * event : new_series, new_user, remove_series.<br>
+  * event : new_series, new_user, remove_series, delete_album.<br>
     `event` can be send multiple times.
 * `enabled={true/false}` by default : true (Optional)
 
