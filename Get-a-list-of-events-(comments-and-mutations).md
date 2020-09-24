@@ -26,7 +26,7 @@ The user must be a member of the album.
   * filter by studyUID `studies`
   * filter by capability token `capabilityToken`
   * filter by user `user`
-  * filter by report provider`reportProvider`
+  * filter by report provider `reportProvider`
 
 **Success Response**
 
