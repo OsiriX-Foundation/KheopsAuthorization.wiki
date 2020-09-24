@@ -19,7 +19,7 @@ The user must be a member of the album.
   * "mutations" return all events about the album like : AddUser, AddAdmin, RemoveUser, PromoteAdmin, DemoteAdmin, CreateAlbum, LeaveAlbum, ImportStudy, ImportSeries, RemoveStudy, RemoveSeries, EditAlbum, CreateReportProvider, EditReportProvider, DeleteReportProvider, NewReport
 * `limit={limit}` (Optional)
 * `offset={offset}` (Optional)
-* Mutations filter (comming soon)
+* Mutations filter (comming soon) only if `types={mutations}`
   * filter by mutation type of family `family={WEBHOOKS, SENDING, USERS, REPORT_PROVIDER}`
   * filter by date `startDate` `endDate` format : `yyyy-MM-dd HH:mm:ss` or `yyyy-MM-dd`
   * filter by seriesUID `series`
