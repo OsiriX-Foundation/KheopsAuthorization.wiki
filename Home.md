@@ -92,12 +92,12 @@ While these resources are very similar in appearance to STOR-RS resources, they 
     This resource can be used by a user to claim access to a series UID that is unknown to the authorization server. The user will then be able to get an Access Token that can be used to do an STOW-RS to the DICOMweb server.
 
 
-* [[Remove a study from the Inbox|Delete study]]  : `DELETE /studies/{StudyInstanceIUD}` <br>
+* [[Remove a study from the Inbox|Delete study]]  : `DELETE /studies/{StudyInstanceUID}` <br>
 *Requires an Access Token with the user as the sub claim.*
 
     Relinquishes access to all series in the specified study.
 
-* [[Remove a specific series from the Inbox|Delete Series]] : `DELETE /studies/{StudyInstanceIUD}/series/{SeriesInstanceUID}` <br>
+* [[Remove a specific series from the Inbox|Delete Series]] : `DELETE /studies/{StudyInstanceUID}/series/{SeriesInstanceUID}` <br>
 *Requires an Access Token with the user as the sub claim.*
 
     Relinquishes access to the specified series.
@@ -164,16 +164,16 @@ Albums are groups of series.
 * [[Delete an album|Delete an Album]] : `DELETE /albums/{album_id}` <br>
 *Requires an Access Token with admin access to the album.*
 
-* [[Add a study|Add a study]] : `PUT/studies/{StudyInstanceIUD}/albums/{album_id}` <br>
+* [[Add a study|Add a study]] : `PUT/studies/{StudyInstanceUID}/albums/{album_id}` <br>
 *Requires an Access Token with admin access to the album or with write permission.*
 
-* [[Add a series|Add a series]] : `PUT/studies/{StudyInstanceIUD}/series/{SeriesInstanceIUD}/albums/{album_id}` <br>
+* [[Add a series|Add a series]] : `PUT/studies/{StudyInstanceUID}/series/{SeriesInstanceUID}/albums/{album_id}` <br>
 *Requires an Access Token with admin access to the album or with write permission.*
 
-* [[Remove a study|Remove a study]] : `DELETE /studies/{StudyInstanceIUD}/albums/{album_id}` <br>
+* [[Remove a study|Remove a study]] : `DELETE /studies/{StudyInstanceUID}/albums/{album_id}` <br>
 *Requires an Access Token with admin access to the album or with write permission.*
 
-* [[Remove a series|Remove a series]] : `DELETE /studies/{StudyInstanceIUD}/series/{SeriesInstanceIUD}/albums/{album_id}` <br>
+* [[Remove a series|Remove a series]] : `DELETE /studies/{StudyInstanceUID}/series/{SeriesInstanceUID}/albums/{album_id}` <br>
 *Requires an Access Token with admin access to the album or with write permission.*
 
 * Retrieve studies using the study list resource. [here](https://github.com/OsiriX-Foundation/KheopsAuthorization/wiki#study-list)
