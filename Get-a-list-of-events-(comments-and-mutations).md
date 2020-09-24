@@ -22,11 +22,11 @@ The user must be a member of the album.
 * Mutations filter (comming soon) only if `types={mutations}`
   * filter by mutation type of family `family={WEBHOOKS, SENDING, USERS, REPORT_PROVIDER}`
   * filter by date `startDate` `endDate` format : `yyyy-MM-dd HH:mm:ss` or `yyyy-MM-dd`
-  * filter by seriesUID `series`
-  * filter by studyUID `studies`
-  * filter by capability token `capabilityToken`
-  * filter by user `user`
-  * filter by report provider `reportProvider`
+  * filter by seriesUID `series={seriesUID}`
+  * filter by studyUID `studies={studyUID}`
+  * filter by capability token `capabilityToken={capability token id}`
+  * filter by user `user={sub}`
+  * filter by report provider `reportProvider={reportprovider id}`
 
 **Success Response**
 
