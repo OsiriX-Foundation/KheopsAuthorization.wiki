@@ -170,7 +170,7 @@ Remove series
   "host": "https://demo.kheops.online",
   "album_id": "cqir6dUDBC",
   "event_time": "2020-01-24T09:23:06.912",
-  "remove_all_series": false,
+  "remove_all_series": false, 
   "source": {
     "email": "user1@domain.com",
     "last_name": "user",
@@ -192,6 +192,7 @@ Remove series
     "referring_physician_name": "NuvOKz90RcTFE0oW",
     "patient_birth_date": "19450201",
     "patient_sex": "F",
+    "retrieve_url": "https://demo.kheops.online/api/studies/2.16.840.1.113669.632.20.1211.10000744858",
     "series": [
        {
          "modality": "CT",
