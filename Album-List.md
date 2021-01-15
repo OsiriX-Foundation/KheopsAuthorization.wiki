@@ -16,6 +16,7 @@ Used to get a list of albums for a given user.
    * \*{name} : end with
    * {name}\* : start with
    * \*{name}\* : contain
+* `modality`={modality}
 * `favorite={true/false}` by default : false
 * `created_time={date}` 
 * `last_event_time={date}` 
